@@ -1,0 +1,1 @@
+- group nodes by state, e.g. online, unreachable, timed out, etc.
