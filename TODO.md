@@ -1,3 +1,2 @@
 - group nodes by state, e.g. online, unreachable, timed out, etc.
 - remove seeds without adjacent nodes
-- include parent_node in nodes table
