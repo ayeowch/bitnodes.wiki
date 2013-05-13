@@ -1,2 +1,5 @@
 - group nodes by state, e.g. online, unreachable, timed out, etc.
 - remove seeds without adjacent nodes
+- visualize:
+  - http://d3js.org/
+  - http://egweb.bcgsc.ca/
