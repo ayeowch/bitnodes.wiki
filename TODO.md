@@ -1,4 +1,15 @@
+- group nodes by ASN, network range, owner
+- show concentration at city level on the world map
+- isTorExitNode(), see http://exitlist.torproject.org/exit-addresses
 - group nodes by state, e.g. online, unreachable, timed out, etc.
 - visualize:
   - http://d3js.org/
   - http://egweb.bcgsc.ca/
+- graph metrics
+  - nodes
+  - possible_edges
+  - avg_possible_edges
+  - edges
+  - avg_edges
+  - density = edges / possible_edges
+  - diameter = 0.35 + 2.06log(nodes), should be close to reached depth
