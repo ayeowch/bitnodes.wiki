@@ -1,4 +1,3 @@
-
 # Scheduled Tasks
 
 ## 1. bitnodes.py
@@ -46,6 +45,7 @@
 - propagation time
   - block
   - transaction
+  - http://homepages.gsd.inesc-id.pt/~ler/docencia/rcs1213/papers/P2P2013_041.pdf
 
 # Misc. Tasks
 
