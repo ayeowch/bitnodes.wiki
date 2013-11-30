@@ -1,6 +1,18 @@
+# 2013/14
+- [Q1] Dec 1, 2013 - Feb 28, 2014
+- [Q2] Mar 1, 2014 - May 31, 2014
+- [Q3] Jun 1, 2014 - Aug 31, 2014
+- [Q4] Sep 1, 2014 - Nov 30, 2014
+
+# 2014/15
+- [Q1] Dec 1, 2014 - Feb 28, 2015
+- [Q2] Mar 1, 2015 - May 31, 2015
+- [Q3] Jun 1, 2015 - Aug 31, 2015
+- [Q4] Sep 1, 2015 - Nov 30, 2015
+
 # Scheduled Tasks
 
-## 1. bitnodes.py
+## 1. bitnodes.py (2013-11-24 - 2013-12-07) (2 weeks)
 - switch to greenlets
 - switch to redis store; hosted on frontend server
 - connect to nodes concurrently checking verack response
