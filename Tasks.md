@@ -18,7 +18,7 @@
 - switch to redis store; hosted on frontend server
 - connect to nodes concurrently checking verack response
 
-## 2. host (2013-12-08 - 2013-12-14) (1 week) (completed)
+## 2. host (2013-12-08 - 2013-12-14) (1 week)
 - stage 1 provisioning of crawler/seeder
    - US
    - NL
