@@ -12,12 +12,13 @@
 
 # Scheduled Tasks
 
-## 1. bitnodes.py (2013-11-24 - 2013-12-07) (2 weeks)
+## 1. khepri.py (2013-11-24 - 2013-12-07) (2 weeks) (completed)
+- second generation Bitcoin network crawler
 - switch to greenlets
 - switch to redis store; hosted on frontend server
 - connect to nodes concurrently checking verack response
 
-## 2. host
+## 2. host (2013-12-08 - 2013-12-14) (1 week) (completed)
 - stage 1 provisioning of crawler/seeder
    - US
    - NL
