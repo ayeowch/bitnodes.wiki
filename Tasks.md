@@ -24,26 +24,29 @@
    - NL
    - SG
 
-## 3. chart
+## 3. ipv6
+- add ipv6 support for khepri.py (update protocol.py)
+
+## 4. chart
 - live graph of nodes count vs. time; timestamp <= 24h
   - tornadoweb
 - country growth chart
 - treemap of ASN > network prefixes
   - e.g. http://internetcensus2012.bitbucket.org/images/hilbert_icmp_map_lowquality.jpg
 
-## 4. map
+## 5. map
 - show concentration at city level on the world map
 
-## 5. host
+## 6. host
 - stage 2 provisioning of crawler/seeder
    - US
    - NL
    - SG
 
-## 6. survey
+## 7. survey
 - protocol agnostic survey using masscan on port 8333 0.0.0.0/0
 
-## 7. stats
+## 8. stats
 - isTorExitNode()
   - http://exitlist.torproject.org/exit-addresses
   - http://torstatus.blutmagie.de/ip_list_exit.php/Tor_ip_list_EXIT.csv
