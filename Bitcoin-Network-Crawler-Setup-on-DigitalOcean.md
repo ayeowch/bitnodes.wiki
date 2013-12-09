@@ -1,4 +1,4 @@
-The steps below were taken to setup a droplet on DigitalOcean to run [khepri.py](https://github.com/ayeowch/bitnodes/blob/master/khepri.py) continuously.
+The steps below were taken to setup a droplet on DigitalOcean to run [khepri.py](https://github.com/ayeowch/bitnodes/blob/master/khepri.py) continuously. As of December 9, 2013, the setup together with the default [khepri.conf](https://github.com/ayeowch/bitnodes/blob/master/khepri.conf) is capable of completing full crawl (first iteration) of the entire Bitcoin network in less than 5 minutes.
 
 ## instance
 
