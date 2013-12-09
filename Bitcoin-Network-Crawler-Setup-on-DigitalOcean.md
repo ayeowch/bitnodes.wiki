@@ -1,3 +1,5 @@
+The steps below were taken to setup a droplet on DigitalOcean to run khepri.py continuously.
+
 ## instance
 
     512MB Ram, 20GB SSD Disk, New York 2, Debian 7.0 x64
