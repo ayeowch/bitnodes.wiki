@@ -1,4 +1,4 @@
-The steps below were taken to setup a droplet on DigitalOcean to run khepri.py continuously.
+The steps below were taken to setup a droplet on DigitalOcean to run [khepri.py](https://github.com/ayeowch/bitnodes/blob/master/khepri.py) continuously.
 
 ## instance
 
