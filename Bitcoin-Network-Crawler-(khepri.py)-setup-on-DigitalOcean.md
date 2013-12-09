@@ -1,0 +1,106 @@
+## instance
+
+    512MB Ram, 20GB SSD Disk, New York 2, Debian 7.0 x64
+
+## login
+
+    ssh -i <ROOT_SSH_KEY> root@<IP_ADDRESS>
+
+## user
+
+    adduser <USERNAME>
+    adduser <USERNAME> sudo
+    mkdir -p /home/<USERNAME>/.ssh
+    chmod 700 /home/<USERNAME>/.ssh
+    vi /home/<USERNAME>/.ssh/authorized_keys
+    chmod 600 /home/<USERNAME>/.ssh/authorized_keys
+    chown -R <USERNAME>:<USERNAME> /home/<USERNAME>/.ssh
+
+## /etc/ssh/sshd_config
+
+    Port <PORT>
+    LoginGraceTime 60
+    PermitRootLogin no
+    AllowUsers <USERNAME>
+    PasswordAuthentication no
+
+## /etc/sysctl.conf
+
+    fs.file-max=1000000
+
+## /etc/security/limits.conf
+
+    * soft nofile 1000000
+    * hard nofile 1000000
+
+## update
+
+    apt-get update
+    apt-get upgrade
+
+## swap
+
+    swapon -s
+    dd if=/dev/zero of=/swapfile bs=1024 count=4096k
+    mkswap /swapfile
+    swapon /swapfile
+    vi /etc/fstab
+        /swapfile none swap sw 0 0
+    swapon -s
+    chown root:root /swapfile
+    chmod 0600 /swapfile
+
+## reboot
+
+    reboot
+
+## packages
+
+    sudo apt-get -y install build-essential python-dev tcl
+
+## redis
+
+    wget http://download.redis.io/releases/redis-2.8.2.tar.gz
+    tar xzf redis-2.8.2.tar.gz
+    cd redis-2.8.2
+    make
+    make test
+    sudo make install
+    cd utils
+    sudo ./install_server.sh
+    sudo vi /etc/redis/6379.conf
+        bind 127.0.0.1
+        rdbcompression no
+        rdbchecksum no
+
+## requests
+
+    wget https://pypi.python.org/packages/source/r/requests/requests-2.1.0.tar.gz
+    tar xzf requests-2.1.0.tar.gz
+    cd requests-2.1.0
+    python setup.py build
+    sudo python setup.py install
+
+## gevent
+
+    wget https://pypi.python.org/packages/source/g/gevent/gevent-1.0.tar.gz
+    tar xzf gevent-1.0.tar.gz
+    cd gevent-1.0
+    python setup.py build
+    sudo python setup.py install
+
+## greenlet
+
+    wget https://pypi.python.org/packages/source/g/greenlet/greenlet-0.4.1.zip
+    unzip greenlet-0.4.1.zip
+    cd greenlet-0.4.1
+    python setup.py build
+    sudo python setup.py install
+
+## redis python package
+
+    wget https://pypi.python.org/packages/source/r/redis/redis-2.8.0.tar.gz
+    tar xzf redis-2.8.0.tar.gz
+    cd redis-2.8.0
+    python setup.py build
+    sudo python setup.py install
