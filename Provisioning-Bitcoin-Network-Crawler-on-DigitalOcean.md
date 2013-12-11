@@ -1,14 +1,14 @@
 The steps below were taken to setup a droplet on DigitalOcean to run [khepri.py](https://github.com/ayeowch/bitnodes/blob/master/khepri.py) continuously. As of December 9, 2013, the setup together with the default [khepri.conf](https://github.com/ayeowch/bitnodes/blob/master/khepri.conf) is capable of completing full crawl (first iteration) of the entire Bitcoin network in less than 5 minutes and captures close to 10,000 reachable Bitcoin nodes.
 
-## instance
+## Create Droplet
 
     512MB Ram, 20GB SSD Disk, New York 2, Debian 7.0 x64
 
-## login
+## Initial Login
 
     ssh -i <ROOT_SSH_KEY> root@<IP_ADDRESS>
 
-## user
+## Add User
 
     adduser <USERNAME>
     adduser <USERNAME> sudo
@@ -18,7 +18,7 @@ The steps below were taken to setup a droplet on DigitalOcean to run [khepri.py]
     chmod 600 /home/<USERNAME>/.ssh/authorized_keys
     chown -R <USERNAME>:<USERNAME> /home/<USERNAME>/.ssh
 
-## /etc/ssh/sshd_config
+## Update /etc/ssh/sshd_config
 
     Port <PORT>
     LoginGraceTime 60
@@ -26,21 +26,21 @@ The steps below were taken to setup a droplet on DigitalOcean to run [khepri.py]
     AllowUsers <USERNAME>
     PasswordAuthentication no
 
-## /etc/sysctl.conf
+## Update /etc/sysctl.conf
 
     fs.file-max=1000000
 
-## /etc/security/limits.conf
+## Update /etc/security/limits.conf
 
     * soft nofile 1000000
     * hard nofile 1000000
 
-## update
+## Update Packages
 
     apt-get update
     apt-get upgrade
 
-## swap
+## Create Swap
 
     swapon -s
     dd if=/dev/zero of=/swapfile bs=1024 count=4096k
@@ -52,15 +52,15 @@ The steps below were taken to setup a droplet on DigitalOcean to run [khepri.py]
     chown root:root /swapfile
     chmod 0600 /swapfile
 
-## reboot
+## Reboot Droplet
 
     reboot
 
-## packages
+## Install Packages
 
     sudo apt-get -y install build-essential python-dev tcl
 
-## redis
+## Install Redis
 
     wget http://download.redis.io/releases/redis-2.8.2.tar.gz
     tar xzf redis-2.8.2.tar.gz
@@ -75,7 +75,7 @@ The steps below were taken to setup a droplet on DigitalOcean to run [khepri.py]
         rdbcompression no
         rdbchecksum no
 
-## requests
+## Install Requests
 
     wget https://pypi.python.org/packages/source/r/requests/requests-2.1.0.tar.gz
     tar xzf requests-2.1.0.tar.gz
@@ -83,7 +83,7 @@ The steps below were taken to setup a droplet on DigitalOcean to run [khepri.py]
     python setup.py build
     sudo python setup.py install
 
-## gevent
+## Install Gevent
 
     wget https://pypi.python.org/packages/source/g/gevent/gevent-1.0.tar.gz
     tar xzf gevent-1.0.tar.gz
@@ -91,7 +91,7 @@ The steps below were taken to setup a droplet on DigitalOcean to run [khepri.py]
     python setup.py build
     sudo python setup.py install
 
-## greenlet
+## Install Greenlet
 
     wget https://pypi.python.org/packages/source/g/greenlet/greenlet-0.4.1.zip
     unzip greenlet-0.4.1.zip
@@ -99,7 +99,7 @@ The steps below were taken to setup a droplet on DigitalOcean to run [khepri.py]
     python setup.py build
     sudo python setup.py install
 
-## redis python package
+## Install Redis Python Package
 
     wget https://pypi.python.org/packages/source/r/redis/redis-2.8.0.tar.gz
     tar xzf redis-2.8.0.tar.gz
