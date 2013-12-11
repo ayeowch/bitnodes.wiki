@@ -36,6 +36,8 @@
 
 ## 5. map
 - show concentration at city level on the world map
+- http://cartodb.github.io/tweets_mtvhottest/
+- http://tweetping.net/
 
 ## 6. host
 - stage 2 provisioning of crawler/seeder
