@@ -18,13 +18,13 @@
 - switch to redis store; hosted on frontend server
 - connect to nodes concurrently checking verack response
 
-## 2. host (2013-12-08 - 2013-12-14) (1 week)
+## 2. host (2013-12-08 - 2013-12-21) (1 week)
 - stage 1 provisioning of crawler/seeder
    - US
    - NL
    - SG
 
-## 3. ipv6
+## 3. ipv6 (2013-12-15) (1 day) (completed)
 - add ipv6 support for khepri.py (update protocol.py)
 
 ## 4. chart
