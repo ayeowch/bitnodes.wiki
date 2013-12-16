@@ -58,7 +58,7 @@
     readonly TMOUT
     export TMOUT
 
-## Update /home/ayeowch/.bashrc
+## Update /home/<USERNAME>/.bashrc
 
     #HISTCONTROL=ignoreboth
     #HISTSIZE=1000
