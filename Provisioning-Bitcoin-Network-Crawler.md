@@ -4,13 +4,13 @@
 
 ## Initial Login
 
-    ssh root@_IP_ADDRESS_
-        _PASSWORD_
+    ssh root@[IP_ADDRESS]
+        [PASSWORD]
 
 ## Change Password
 
     passwd
-        _PASSWORD_
+        [PASSWORD]
 
 ## Configure Locales
 
@@ -33,13 +33,13 @@
     apt-get install vim lsof sudo unzip
 
 ## Add User
-    adduser _USERNAME_
-        _PASSWORD_
-    adduser _USERNAME_ sudo
-    mkdir -p /home/_USERNAME/.ssh; chmod 700 /home/_USERNAME/.ssh
-    vi /home/_USERNAME/.ssh/authorized_keys
-        _PUBLICKEY_
-    chmod 600 /home/_USERNAME/.ssh/authorized_keys; chown -R _USERNAME:_USERNAME /home/_USERNAME/.ssh
+    adduser [USERNAME]
+        [PASSWORD]
+    adduser [USERNAME] sudo
+    mkdir -p /home/[USERNAME]/.ssh; chmod 700 /home/[USERNAME]/.ssh
+    vi /home/[USERNAME]/.ssh/authorized_keys
+        [PUBLICKEY]
+    chmod 600 /home/[USERNAME]/.ssh/authorized_keys; chown -R [USERNAME]:[USERNAME] /home/[USERNAME]/.ssh
 
 ## Update /etc/profile
 
@@ -58,7 +58,7 @@
     readonly TMOUT
     export TMOUT
 
-## Update /home/_USERNAME_/.bashrc
+## Update /home/[USERNAME]/.bashrc
 
     #HISTCONTROL=ignoreboth
     #HISTSIZE=1000
@@ -69,10 +69,10 @@
 
 ## Update /etc/ssh/sshd_config
 
-    Port _PORT_
+    Port [PORT]
     LoginGraceTime 60
     PermitRootLogin no
-    AllowUsers _USERNAME_
+    AllowUsers [USERNAME]
     PasswordAuthentication no
 
 ## Update /etc/sysctl.conf
@@ -103,7 +103,7 @@
 
 ## Normal User Login
 
-    ssh -p _PORT_ -i _PRIVATEKEY_ _USERNAME_@_IP_ADDRESS_
+    ssh -p [PORT] -i [PRIVATEKEY] [USERNAME]@[IP_ADDRESS]
 
 ## Install Packages
 
@@ -178,3 +178,7 @@
 
     cd; wget --no-check-certificate https://pypi.python.org/packages/source/r/redis/redis-2.8.0.tar.gz
     tar xzf redis-2.8.0.tar.gz; cd redis-2.8.0; python setup.py build; sudo python setup.py install
+
+## Launch khepri.py
+
+    python -u khepri.py khepri.conf > out 2>&1 &
