@@ -4,13 +4,13 @@
 
 ## Initial Login
 
-    ssh root@<IP_ADDRESS>
-        <PASSWORD>
+    ssh root@_IP_ADDRESS_
+        _PASSWORD_
 
 ## Change Password
 
     passwd
-        <PASSWORD>
+        _PASSWORD_
 
 ## Configure Locales
 
@@ -33,13 +33,13 @@
     apt-get install vim lsof sudo unzip
 
 ## Add User
-    adduser <USERNAME>
-        <PASSWORD>
-    adduser <USERNAME> sudo
-    mkdir -p /home/<USERNAME/.ssh; chmod 700 /home/<USERNAME/.ssh
-    vi /home/<USERNAME/.ssh/authorized_keys
-        <PUBLICKEY>
-    chmod 600 /home/<USERNAME/.ssh/authorized_keys; chown -R <USERNAME:<USERNAME /home/<USERNAME/.ssh
+    adduser _USERNAME_
+        _PASSWORD_
+    adduser _USERNAME_ sudo
+    mkdir -p /home/_USERNAME/.ssh; chmod 700 /home/_USERNAME/.ssh
+    vi /home/_USERNAME/.ssh/authorized_keys
+        _PUBLICKEY_
+    chmod 600 /home/_USERNAME/.ssh/authorized_keys; chown -R _USERNAME:_USERNAME /home/_USERNAME/.ssh
 
 ## Update /etc/profile
 
@@ -58,7 +58,7 @@
     readonly TMOUT
     export TMOUT
 
-## Update /home/<USERNAME>/.bashrc
+## Update /home/_USERNAME_/.bashrc
 
     #HISTCONTROL=ignoreboth
     #HISTSIZE=1000
@@ -69,10 +69,10 @@
 
 ## Update /etc/ssh/sshd_config
 
-    Port <PORT>
+    Port _PORT_
     LoginGraceTime 60
     PermitRootLogin no
-    AllowUsers <USERNAME>
+    AllowUsers _USERNAME_
     PasswordAuthentication no
 
 ## Update /etc/sysctl.conf
@@ -103,7 +103,7 @@
 
 ## Normal User Login
 
-    ssh -p <PORT> -i <PRIVATEKEY> <USERNAME>@<IP_ADDRESS>
+    ssh -p _PORT_ -i _PRIVATEKEY_ _USERNAME_@_IP_ADDRESS_
 
 ## Install Packages
 
