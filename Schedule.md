@@ -18,35 +18,35 @@
 - switch to redis store; hosted on frontend server
 - connect to nodes concurrently checking verack response
 
-## 2. host (2013-12-08 - 2013-12-21) (2 weeks)
+## 2. ipv6 (2013-12-15) (1 day) (completed)
+- add ipv6 support for khepri.py (update protocol.py)
+
+## 3. persistent connection (2013-12-08 - 2013-12-28) (3 weeks)
+- maintain open connection to reachable nodes
+
+## 4. host
 - stage 1 provisioning of crawler/seeder
    - US
    - NL
    - SG
 
-## 3. ipv6 (2013-12-15) (1 day) (completed)
-- add ipv6 support for khepri.py (update protocol.py)
-
-## 4. chart
+## 5. chart
 - live graph of nodes count vs. time; timestamp <= 24h
   - tornadoweb
 - country growth chart
 - treemap of ASN > network prefixes
   - e.g. http://internetcensus2012.bitbucket.org/images/hilbert_icmp_map_lowquality.jpg
 
-## 5. map
+## 6. map
 - show concentration at city level on the world map
 - http://cartodb.github.io/tweets_mtvhottest/
 - http://tweetping.net/
 
-## 6. host
+## 7. host
 - stage 2 provisioning of crawler/seeder
    - US
    - NL
    - SG
-
-## 7. survey
-- protocol agnostic survey using masscan on port 8333 0.0.0.0/0
 
 ## 8. stats
 - isTorExitNode()
