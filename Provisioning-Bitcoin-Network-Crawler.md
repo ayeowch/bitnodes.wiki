@@ -158,6 +158,7 @@
         bind 127.0.0.1
         rdbcompression no
         rdbchecksum no
+        maxclients 50000
 
 ## Install Requests
 
