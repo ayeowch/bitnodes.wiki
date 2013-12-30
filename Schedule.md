@@ -21,34 +21,35 @@
 ## 2. ipv6 (2013-12-15) (1 day) (completed)
 - add ipv6 support for khepri.py (update protocol.py)
 
-## 3. persistent connection (2013-12-08 - 2013-12-28) (3 weeks)
+## 3. persistent connection (2013-12-08 - 2013-12-28) (3 weeks) (completed)
 - maintain open connection to reachable nodes
 
-## 4. host
-- stage 1 provisioning of crawler/seeder
+## 4. host (2013-12-30) (1 day) (completed)
+- stage 1 provisioning of crawler
    - US
-   - NL
-   - SG
 
-## 5. chart
-- live graph of nodes count vs. time; timestamp <= 24h
+## 5. chart (2013-12-31 - 2014-01-20) (3 weeks)
+- new host (US)
+- live graph of nodes count vs. time (today, this month, this year, all time)
   - tornadoweb
+  - redis pubsub
 - country growth chart
-- treemap of ASN > network prefixes
-  - e.g. http://internetcensus2012.bitbucket.org/images/hilbert_icmp_map_lowquality.jpg
+- version growth chart
+- map
+  - show concentration at city level on the world map
+  - http://www.akamai.com/html/technology/dataviz5.html
+  - http://cartodb.github.io/tweets_mtvhottest/
+  - http://tweetping.net/
+- treemap of ASN/network prefixes
+  - http://internetcensus2012.bitbucket.org/images/hilbert_icmp_map_lowquality.jpg
 
-## 6. map
-- show concentration at city level on the world map
-- http://cartodb.github.io/tweets_mtvhottest/
-- http://tweetping.net/
-
-## 7. host
-- stage 2 provisioning of crawler/seeder
+## 6. host
+- stage 2 provisioning of crawler
    - US
    - NL
    - SG
 
-## 8. stats
+## 7. stats
 - isTorExitNode()
   - http://exitlist.torproject.org/exit-addresses
   - http://torstatus.blutmagie.de/ip_list_exit.php/Tor_ip_list_EXIT.csv
