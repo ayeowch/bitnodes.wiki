@@ -37,6 +37,7 @@
 - version growth chart
 - map
   - show concentration at city level on the world map
+  - http://bost.ocks.org/mike/map/
   - http://www.akamai.com/html/technology/dataviz5.html
   - http://cartodb.github.io/tweets_mtvhottest/
   - http://tweetping.net/
@@ -51,7 +52,6 @@
 
 ## 7. stats
 - isTorExitNode()
-  - http://exitlist.torproject.org/exit-addresses
   - http://torstatus.blutmagie.de/ip_list_exit.php/Tor_ip_list_EXIT.csv
 - graph metrics
   - nodes
