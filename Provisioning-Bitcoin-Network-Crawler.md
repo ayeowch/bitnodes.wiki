@@ -180,6 +180,15 @@
     cd; wget --no-check-certificate https://pypi.python.org/packages/source/r/redis/redis-2.8.0.tar.gz
     tar xzf redis-2.8.0.tar.gz; cd redis-2.8.0; python setup.py build; sudo python setup.py install
 
+## Install GeoIP Python Package
+
+    cd; wget --no-check-certificate https://pypi.python.org/packages/source/p/pygeoip/pygeoip-0.3.0.tar.gz
+    tar xzf pygeoip-0.3.0.tar.gz; cd pygeoip-0.3.0; python setup.py build; sudo python setup.py install
+
 ## Launch khepri.py
 
-    python -u khepri.py khepri.conf > out 2>&1 &
+    python -u khepri.py khepri.conf > khepri.out 2>&1 &
+
+## Launch horus.py
+
+    python -u horus.py horus.conf > horus.out 2>&1 &
