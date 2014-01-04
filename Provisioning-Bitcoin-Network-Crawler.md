@@ -160,27 +160,19 @@
         rdbchecksum no
         maxclients 50000
 
-## Install requests
+## Install Python Packages
 
     cd; wget --no-check-certificate https://pypi.python.org/packages/source/r/requests/requests-2.1.0.tar.gz
     tar xzf requests-2.1.0.tar.gz; cd requests-2.1.0; python setup.py build; sudo python setup.py install
 
-## Install gevent
-
     cd; wget --no-check-certificate https://pypi.python.org/packages/source/g/gevent/gevent-1.0.tar.gz
     tar xzf gevent-1.0.tar.gz; cd gevent-1.0; python setup.py build; sudo python setup.py install
-
-## Install greenlet
 
     cd; wget --no-check-certificate https://pypi.python.org/packages/source/g/greenlet/greenlet-0.4.1.zip
     unzip greenlet-0.4.1.zip; cd greenlet-0.4.1; python setup.py build; sudo python setup.py install
 
-## Install redis (python package)
-
     cd; wget --no-check-certificate https://pypi.python.org/packages/source/r/redis/redis-2.8.0.tar.gz
     tar xzf redis-2.8.0.tar.gz; cd redis-2.8.0; python setup.py build; sudo python setup.py install
-
-## Install pygeoip
 
     cd; wget --no-check-certificate https://pypi.python.org/packages/source/p/pygeoip/pygeoip-0.3.0.tar.gz
     tar xzf pygeoip-0.3.0.tar.gz; cd pygeoip-0.3.0; python setup.py build; sudo python setup.py install
