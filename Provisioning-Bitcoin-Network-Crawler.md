@@ -1,6 +1,6 @@
 ## Launch VPS
 
-    RamNode OpenVZ VPS 1024MB SVZ Debian 7 32-bit (Atlanta, US)
+    RamNode OpenVZ SSD VPS (SVZ v2) 2048MB SVZ Debian 7 32-bit  (Atlanta, US)
 
 ## Initial Login
 
@@ -112,7 +112,8 @@
 ## Install Redis
 
     cd; wget http://download.redis.io/releases/redis-2.8.3.tar.gz
-    tar xzf redis-2.8.3.tar.gz; cd redis-2.8.3; make; make test; sudo make install
+    tar xzf redis-2.8.3.tar.gz; cd redis-2.8.3; make; make test
+    cd utils; sudo bash install_server.sh
     sudo vi /etc/init.d/redis_6379
     *******************************************************************************
     #/bin/sh
@@ -177,10 +178,17 @@
     cd; wget --no-check-certificate https://pypi.python.org/packages/source/p/pygeoip/pygeoip-0.3.0.tar.gz
     tar xzf pygeoip-0.3.0.tar.gz; cd pygeoip-0.3.0; python setup.py build; sudo python setup.py install
 
-## Launch khepri.py
+## Reboot VPS
 
+    sudo reboot
+
+## Normal User Login
+
+    ssh -p [PORT] -i [PRIVATEKEY] [USERNAME]@[IP_ADDRESS]
+
+## Launch khepri.py and horus.py
+
+    cd; wget --no-check-certificate https://github.com/ayeowch/bitnodes/archive/master.zip
+    unzip master.zip; cd bitnodes-master
     python -u khepri.py khepri.conf > khepri.out 2>&1 &
-
-## Launch horus.py
-
     python -u horus.py horus.conf > horus.out 2>&1 &
