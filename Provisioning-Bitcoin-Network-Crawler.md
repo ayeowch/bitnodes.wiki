@@ -186,9 +186,8 @@
 
     ssh -p [PORT] -i [PRIVATEKEY] [USERNAME]@[IP_ADDRESS]
 
-## Launch khepri.py and horus.py
+## Launch crawler
 
     cd; wget --no-check-certificate https://github.com/ayeowch/bitnodes/archive/master.zip
     unzip master.zip; cd bitnodes-master
-    python -u khepri.py khepri.conf > khepri.out 2>&1 &
-    python -u horus.py horus.conf > horus.out 2>&1 &
+    ./start.sh
