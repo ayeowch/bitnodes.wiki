@@ -12,14 +12,14 @@
 
 # Scheduled Tasks
 
-## 1. khepri.py (2013-11-24 - 2013-12-07) (2 weeks) (completed)
+## 1. crawl.py (2013-11-24 - 2013-12-07) (2 weeks) (completed)
 - second generation Bitcoin network crawler
 - switch to greenlets
 - switch to redis store; hosted on frontend server
 - connect to nodes concurrently checking verack response
 
 ## 2. ipv6 (2013-12-15) (1 day) (completed)
-- add ipv6 support for khepri.py (update protocol.py)
+- add ipv6 support for crawl.py (update protocol.py)
 
 ## 3. persistent connection (2013-12-08 - 2013-12-28) (3 weeks) (completed)
 - maintain open connection to reachable nodes
