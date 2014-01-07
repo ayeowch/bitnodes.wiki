@@ -190,4 +190,5 @@
 
     cd; wget --no-check-certificate https://github.com/ayeowch/bitnodes/archive/master.zip
     unzip master.zip; cd bitnodes-master
-    ./start.sh
+    bash geoip/update.sh
+    bash start.sh
