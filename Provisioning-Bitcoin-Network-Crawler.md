@@ -217,11 +217,13 @@
     bash start.sh
 
     # [CHART_HOST]
-    cd; wget --no-check-certificate https://github.com/[USERNAME]/bitnodes/archive/master.zip
+    cd; wget --no-check-certificate https://github.com/ayeowch/bitnodes/archive/master.zip
     unzip master.zip; cd bitnodes-master
 
     # NFS (client)
     mkdir -p data/export
-    sudo mount [CRAWL_HOST]:/home/[USERNAME]/bitnodes-master/data/export /home/[USERNAME]/bitnodes-master/data/export
+    sudo vi /etc/fstab
+        [CRAWL_HOST]:/home/[USERNAME]/bitnodes-master/data/export /home/[USERNAME]/bitnodes-master/data/export nfs ro 0 0
+    sudo mount -a
 
     bash chart.sh
