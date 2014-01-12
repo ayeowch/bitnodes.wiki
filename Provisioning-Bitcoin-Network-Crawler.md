@@ -1,6 +1,10 @@
 ## Launch VPS
 
-    RamNode OpenVZ SSD VPS (SVZ v2) 2048MB SVZ Debian 7 32-bit  (Atlanta, US)
+    # [CRAWL_HOST]
+    RamNode OpenVZ SSD VPS (SVZ v2) 2048MB SVZ Debian 7 32-bit (Atlanta, US)
+
+    # [CHART_HOST]
+    RamNode OpenVZ SSD VPS (SVZ v2) 2048MB SVZ Debian 7 32-bit (Atlanta, US)
 
 ## Initial Login
 
@@ -30,7 +34,7 @@
 
 ## Install Packages
 
-    apt-get install vim lsof sudo unzip
+    apt-get -y install vim lsof sudo unzip build-essential python-dev tcl rsync nfs-kernel-server nfs-common
 
 ## Add User
     adduser [USERNAME]
@@ -63,9 +67,24 @@
     #HISTCONTROL=ignoreboth
     #HISTSIZE=1000
     #HISTFILESIZE=2000
+
     alias la='ls -la'
     alias cpu="watch -n 3 'ps -eo pid,pcpu,rss,user,args --sort -pcpu | head -n 50'"
     alias c=clear
+
+    # [CRAWL_HOST]
+    export REDIS_HOST=localhost
+    export REDIS_PORT=[PORT]
+    export REDIS_PASSWORD=[PASSWORD]
+
+    # [CHART_HOST]
+    export REDIS_HOST_SRC=[CRAWL_HOST]
+    export REDIS_PORT_SRC=[PORT]
+    export REDIS_PASSWORD_SRC=[PASSWORD]
+
+    export REDIS_HOST_DST=localhost
+    export REDIS_PORT_DST=[PORT]
+    export REDIS_PASSWORD_DST=[PASSWORD]
 
 ## Update /etc/ssh/sshd_config
 
@@ -105,23 +124,20 @@
 
     ssh -p [PORT] -i [PRIVATEKEY] [USERNAME]@[IP_ADDRESS]
 
-## Install Packages
-
-    sudo apt-get -y install build-essential python-dev tcl rsync
-
 ## Install Redis
 
     cd; wget http://download.redis.io/releases/redis-2.8.3.tar.gz
     tar xzf redis-2.8.3.tar.gz; cd redis-2.8.3; make; make test
+    sudo make install
     cd utils; sudo bash install_server.sh
-    sudo vi /etc/init.d/redis_6379
+    sudo vi /etc/init.d/redis_[PORT]
     *******************************************************************************
     #/bin/sh
     EXEC=/usr/local/bin/redis-server
     CLIEXEC=/usr/local/bin/redis-cli
-    PIDFILE=/var/run/redis_6379.pid
-    CONF="/etc/redis/6379.conf"
-    REDISPORT="6379"
+    PIDFILE=/var/run/redis_[PORT].pid
+    CONF="/etc/redis/[PORT].conf"
+    REDISPORT="[PORT]"
 
     case "$1" in
         start)
@@ -154,26 +170,26 @@
             ;;
     esac
     *******************************************************************************
-    sudo update-rc.d redis_6379 defaults
-    sudo vi /etc/redis/6379.conf
-        bind 127.0.0.1
+    sudo update-rc.d redis_[PORT] defaults
+    sudo vi /etc/redis/[PORT].conf
         rdbcompression no
         rdbchecksum no
+        requirepass [PASSWORD]
         maxclients 50000
 
 ## Install Python Packages
 
-    cd; wget --no-check-certificate https://pypi.python.org/packages/source/r/requests/requests-2.1.0.tar.gz
-    tar xzf requests-2.1.0.tar.gz; cd requests-2.1.0; python setup.py build; sudo python setup.py install
+    cd; wget --no-check-certificate https://pypi.python.org/packages/source/r/requests/requests-2.2.0.tar.gz
+    tar xzf requests-2.2.0.tar.gz; cd requests-2.2.0; python setup.py build; sudo python setup.py install
 
     cd; wget --no-check-certificate https://pypi.python.org/packages/source/g/gevent/gevent-1.0.tar.gz
     tar xzf gevent-1.0.tar.gz; cd gevent-1.0; python setup.py build; sudo python setup.py install
 
-    cd; wget --no-check-certificate https://pypi.python.org/packages/source/g/greenlet/greenlet-0.4.1.zip
-    unzip greenlet-0.4.1.zip; cd greenlet-0.4.1; python setup.py build; sudo python setup.py install
+    cd; wget --no-check-certificate https://pypi.python.org/packages/source/g/greenlet/greenlet-0.4.2.zip
+    unzip greenlet-0.4.2.zip; cd greenlet-0.4.2; python setup.py build; sudo python setup.py install
 
-    cd; wget --no-check-certificate https://pypi.python.org/packages/source/r/redis/redis-2.8.0.tar.gz
-    tar xzf redis-2.8.0.tar.gz; cd redis-2.8.0; python setup.py build; sudo python setup.py install
+    cd; wget --no-check-certificate https://pypi.python.org/packages/source/r/redis/redis-2.9.0.tar.gz
+    tar xzf redis-2.9.0.tar.gz; cd redis-2.9.0; python setup.py build; sudo python setup.py install
 
     cd; wget --no-check-certificate https://pypi.python.org/packages/source/p/pygeoip/pygeoip-0.3.0.tar.gz
     tar xzf pygeoip-0.3.0.tar.gz; cd pygeoip-0.3.0; python setup.py build; sudo python setup.py install
@@ -186,9 +202,26 @@
 
     ssh -p [PORT] -i [PRIVATEKEY] [USERNAME]@[IP_ADDRESS]
 
-## Launch crawler
+## Launch
 
+    # [CRAWL_HOST]
     cd; wget --no-check-certificate https://github.com/ayeowch/bitnodes/archive/master.zip
     unzip master.zip; cd bitnodes-master
+
+    # NFS (server)
+    sudo vi /etc/exports
+        /home/[USERNAME]/bitnodes-master/data/export [CHART_HOST](ro,sync,no_subtree_check)
+    sudo /etc/init.d/nfs-kernel-server restart
+
     bash geoip/update.sh
     bash start.sh
+
+    # [CHART_HOST]
+    cd; wget --no-check-certificate https://github.com/[USERNAME]/bitnodes/archive/master.zip
+    unzip master.zip; cd bitnodes-master
+
+    # NFS (client)
+    mkdir -p data/export
+    sudo mount [CRAWL_HOST]:/home/[USERNAME]/bitnodes-master/data/export /home/[USERNAME]/bitnodes-master/data/export
+
+    bash chart.sh
