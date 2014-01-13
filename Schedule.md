@@ -41,6 +41,7 @@
   - http://www.akamai.com/html/technology/dataviz5.html
   - http://cartodb.github.io/tweets_mtvhottest/
   - http://tweetping.net/
+  - http://www.nytimes.com/newsgraphics/2014/01/05/poverty-map/
 - treemap of ASN/network prefixes
   - http://internetcensus2012.bitbucket.org/images/hilbert_icmp_map_lowquality.jpg
 
