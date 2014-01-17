@@ -78,6 +78,10 @@
     export REDIS_PASSWORD=[PASSWORD]
 
     # [CHART_HOST]
+    export REDIS_HOST=localhost
+    export REDIS_PORT=[PORT]
+    export REDIS_PASSWORD=[PASSWORD]
+
     export REDIS_HOST_SRC=[CRAWL_HOST]
     export REDIS_PORT_SRC=[PORT]
     export REDIS_PASSWORD_SRC=[PASSWORD]
@@ -214,7 +218,7 @@
     sudo /etc/init.d/nfs-kernel-server restart
 
     bash geoip/update.sh
-    bash start.sh
+    bash crawl.sh
 
     # [CHART_HOST]
     cd; wget --no-check-certificate https://github.com/ayeowch/bitnodes/archive/master.zip
