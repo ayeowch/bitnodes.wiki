@@ -130,13 +130,13 @@
 
 ## Install Redis
 
-    cd; wget http://download.redis.io/releases/redis-2.8.3.tar.gz
-    tar xzf redis-2.8.3.tar.gz; cd redis-2.8.3; make; make test
+    cd; wget http://download.redis.io/releases/redis-2.8.4.tar.gz
+    tar xzf redis-2.8.4.tar.gz; cd redis-2.8.4; make; make test
     sudo make install
     cd utils; sudo bash install_server.sh
     sudo vi /etc/init.d/redis_[PORT]
     *******************************************************************************
-    #/bin/sh
+    #!/bin/sh
     EXEC=/usr/local/bin/redis-server
     CLIEXEC=/usr/local/bin/redis-cli
     PIDFILE=/var/run/redis_[PORT].pid
