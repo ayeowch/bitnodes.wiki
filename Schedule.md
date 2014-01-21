@@ -15,8 +15,8 @@
 ## 1. crawl.py (2013-11-24 - 2013-12-07) (2 weeks) (completed)
 - second generation Bitcoin network crawler
 - switch to greenlets
-- switch to redis store; hosted on frontend server
-- connect to nodes concurrently checking verack response
+- switch to redis store
+- connect to nodes concurrently checking version response
 
 ## 2. ipv6 (2013-12-15) (1 day) (completed)
 - add ipv6 support for crawl.py (update protocol.py)
@@ -25,14 +25,12 @@
 - maintain open connection to reachable nodes
 
 ## 4. host (2013-12-30) (1 day) (completed)
-- stage 1 provisioning of crawler
-   - US
+- provision host for crawler
+- provision host for chart
 
-## 5. chart (2013-12-31 - 2014-01-20) (3 weeks)
-- new host (US)
+## 5. chart (2013-12-31 - 2014-01-27) (4 weeks)
+- provision new host for public site (getaddr.bitnodes.io)
 - live graph of nodes count vs. time (today, this month, this year, all time)
-  - tornadoweb
-  - redis pubsub
 - country growth chart
 - version growth chart
 - map
@@ -46,10 +44,10 @@
   - http://internetcensus2012.bitbucket.org/images/hilbert_icmp_map_lowquality.jpg
 
 ## 6. host
-- stage 2 provisioning of crawler
-   - US
-   - NL
-   - SG
+- provision additional host(s) for regional crawler(s)
+  - US
+  - EU
+  - AP
 
 ## 7. stats
 - isTorExitNode()
