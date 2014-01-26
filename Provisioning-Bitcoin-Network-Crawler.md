@@ -1,4 +1,4 @@
-## Launch VPS
+## Launch Server
 
     Hetzner EX40-SSD Dedicated Server 32GB Debian 7 64-bit (Nuremberg, DE)
 
@@ -106,7 +106,7 @@
     * soft nofile 1000000
     * hard nofile 1000000
 
-## Reboot VPS
+## Reboot Server
 
     reboot
 
@@ -184,7 +184,7 @@
     cd; wget --no-check-certificate https://pypi.python.org/packages/source/p/pygeoip/pygeoip-0.3.0.tar.gz
     tar xzf pygeoip-0.3.0.tar.gz; cd pygeoip-0.3.0; python setup.py build; sudo python setup.py install
 
-## Reboot VPS
+## Reboot Server
 
     sudo reboot
 
@@ -192,7 +192,7 @@
 
     ssh -p [PORT] -i [PRIVATEKEY] [USERNAME]@[IP_ADDRESS]
 
-## Launch
+## Launch Crawler
 
     cd; wget --no-check-certificate https://github.com/ayeowch/bitnodes/archive/master.zip
     unzip master.zip; cd bitnodes-master
