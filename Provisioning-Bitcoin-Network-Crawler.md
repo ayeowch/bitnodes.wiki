@@ -1,10 +1,6 @@
 ## Launch VPS
 
-    # [CRAWL_HOST]
-    RamNode OpenVZ SSD VPS (SVZ v2) 2048MB SVZ Debian 7 32-bit (Atlanta, US)
-
-    # [CHART_HOST]
-    RamNode OpenVZ SSD VPS (SVZ v2) 2048MB SVZ Debian 7 32-bit (Atlanta, US)
+    Hetzner EX40-SSD Dedicated Server 32GB Debian 7 64-bit (Nuremberg, DE)
 
 ## Initial Login
 
@@ -34,7 +30,7 @@
 
 ## Install Packages
 
-    apt-get -y install vim lsof sudo unzip build-essential python-dev tcl rsync nfs-kernel-server nfs-common
+    apt-get -y install htop sudo unzip build-essential python-dev tcl rsync nfs-kernel-server nfs-common
 
 ## Add User
     adduser [USERNAME]
@@ -72,23 +68,17 @@
     alias cpu="watch -n 3 'ps -eo pid,pcpu,rss,user,args --sort -pcpu | head -n 50'"
     alias c=clear
 
-    # [CRAWL_HOST]
     export REDIS_HOST=localhost
-    export REDIS_PORT=[PORT]
-    export REDIS_PASSWORD=[PASSWORD]
+    export REDIS_PORT=53173
+    export REDIS_PASSWORD=rRd5rLZXjuJD97qChnnOTa0swoMMufeGh604P7iezefHmeimi2
 
-    # [CHART_HOST]
-    export REDIS_HOST=localhost
-    export REDIS_PORT=[PORT]
-    export REDIS_PASSWORD=[PASSWORD]
-
-    export REDIS_HOST_SRC=[CRAWL_HOST]
-    export REDIS_PORT_SRC=[PORT]
-    export REDIS_PASSWORD_SRC=[PASSWORD]
+    export REDIS_HOST_SRC=localhost
+    export REDIS_PORT_SRC=53173
+    export REDIS_PASSWORD_SRC=rRd5rLZXjuJD97qChnnOTa0swoMMufeGh604P7iezefHmeimi2
 
     export REDIS_HOST_DST=localhost
-    export REDIS_PORT_DST=[PORT]
-    export REDIS_PASSWORD_DST=[PASSWORD]
+    export REDIS_PORT_DST=53173
+    export REDIS_PASSWORD_DST=rRd5rLZXjuJD97qChnnOTa0swoMMufeGh604P7iezefHmeimi2
 
 ## Update /etc/ssh/sshd_config
 
@@ -110,10 +100,6 @@
     net.ipv4.tcp_fin_timeout=15
     net.core.somaxconn=8192
     fs.file-max=1000000
-
-## Update /etc/network/interfaces.tail
-
-    up ifconfig venet0 txqueuelen 1000
 
 ## Update /etc/security/limits.conf
 
@@ -208,26 +194,21 @@
 
 ## Launch
 
-    # [CRAWL_HOST]
     cd; wget --no-check-certificate https://github.com/ayeowch/bitnodes/archive/master.zip
     unzip master.zip; cd bitnodes-master
-
-    # NFS (server)
-    sudo vi /etc/exports
-        /home/[USERNAME]/bitnodes-master/data/export [CHART_HOST](ro,sync,no_subtree_check)
-    sudo /etc/init.d/nfs-kernel-server restart
-
     bash geoip/update.sh
     bash crawl.sh
+    bash chart.sh
 
-    # [CHART_HOST]
-    cd; wget --no-check-certificate https://github.com/ayeowch/bitnodes/archive/master.zip
-    unzip master.zip; cd bitnodes-master
+## NFS (optional)
 
-    # NFS (client)
+    # Server
+    sudo vi /etc/exports
+        /home/[USERNAME]/bitnodes-master/data/export [CLIENT_IP](ro,sync,no_subtree_check)
+    sudo /etc/init.d/nfs-kernel-server restart
+
+    # Client
     mkdir -p data/export
     sudo vi /etc/fstab
-        [CRAWL_HOST]:/home/[USERNAME]/bitnodes-master/data/export /home/[USERNAME]/bitnodes-master/data/export nfs ro 0 0
+        [SERVER_IP]:/home/[USERNAME]/bitnodes-master/data/export /home/[USERNAME]/bitnodes-master/data/export nfs ro 0 0
     sudo mount -a
-
-    bash chart.sh
