@@ -30,7 +30,7 @@
 
 ## Install Packages
 
-    apt-get -y install htop sudo unzip build-essential python-dev tcl rsync nfs-kernel-server nfs-common
+    apt-get -y install htop sudo unzip build-essential python-dev tcl rsync
 
 ## Add User
     adduser [USERNAME]
@@ -65,7 +65,6 @@
     #HISTFILESIZE=2000
 
     alias la='ls -la'
-    alias cpu="watch -n 3 'ps -eo pid,pcpu,rss,user,args --sort -pcpu | head -n 50'"
     alias c=clear
 
     export REDIS_HOST=localhost
@@ -191,16 +190,3 @@
     bash geoip/update.sh
     bash crawl.sh
     bash chart.sh
-
-## NFS (optional)
-
-    # Server
-    sudo vi /etc/exports
-        /home/[USERNAME]/bitnodes-master/data/export [CLIENT_IP](ro,sync,no_subtree_check)
-    sudo /etc/init.d/nfs-kernel-server restart
-
-    # Client
-    mkdir -p data/export
-    sudo vi /etc/fstab
-        [SERVER_IP]:/home/[USERNAME]/bitnodes-master/data/export /home/[USERNAME]/bitnodes-master/data/export nfs ro 0 0
-    sudo mount -a
