@@ -7,6 +7,12 @@
     ssh root@[IP_ADDRESS]
         [PASSWORD]
 
+## Update /root/.bash_profile
+
+    #export HISTFILESIZE=99999999
+    #export HISTSIZE=99999999
+    #export HISTCONTROL="ignoreboth"
+
 ## Change Password
 
     passwd
@@ -30,7 +36,7 @@
 
 ## Install Packages
 
-    apt-get -y install htop sudo unzip build-essential python-dev tcl rsync
+    apt-get -y install htop sudo unzip build-essential python-dev tcl
 
 ## Add User
     adduser [USERNAME]
