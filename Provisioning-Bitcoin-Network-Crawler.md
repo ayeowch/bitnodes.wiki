@@ -69,16 +69,8 @@
     alias c=clear
 
     export REDIS_HOST=localhost
-    export REDIS_PORT=53173
-    export REDIS_PASSWORD=rRd5rLZXjuJD97qChnnOTa0swoMMufeGh604P7iezefHmeimi2
-
-    export REDIS_HOST_SRC=localhost
-    export REDIS_PORT_SRC=53173
-    export REDIS_PASSWORD_SRC=rRd5rLZXjuJD97qChnnOTa0swoMMufeGh604P7iezefHmeimi2
-
-    export REDIS_HOST_DST=localhost
-    export REDIS_PORT_DST=53173
-    export REDIS_PASSWORD_DST=rRd5rLZXjuJD97qChnnOTa0swoMMufeGh604P7iezefHmeimi2
+    export REDIS_PORT=[PORT]
+    export REDIS_PASSWORD=[PASSWORD]
 
 ## Update /etc/ssh/sshd_config
 
