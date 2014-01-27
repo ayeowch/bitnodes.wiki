@@ -114,6 +114,17 @@
     sudo vi /etc/init.d/redis_[PORT]
     *******************************************************************************
     #!/bin/sh
+
+    ### BEGIN INIT INFO
+    # Provides:          redis
+    # Required-Start:    $all
+    # Required-Stop:     $all
+    # Default-Start:     2 3 4 5
+    # Default-Stop:      0 1 6
+    # Short-Description: redis server
+    # Description:       Starts redis using start-stop-daemon
+    ### END INIT INFO
+
     EXEC=/usr/local/bin/redis-server
     CLIEXEC=/usr/local/bin/redis-cli
     PIDFILE=/var/run/redis_[PORT].pid
