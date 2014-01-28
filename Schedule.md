@@ -28,13 +28,15 @@
 - provision host for crawler
 - provision host for chart
 
-## 5. chart (2013-12-31 - 2014-01-27) (4 weeks)
-- provision new host for public site (getaddr.bitnodes.io)
-- live graph of nodes count vs. time (today, this month, this year, all time)
+## 5. chart (2013-12-31 - 2014-01-27) (4 weeks) (completed)
+- new public dashboard: http://crawl-88-198-62-174.bitnodes.io/ (to replace getaddr.bitnodes.io)
+- provision new host for public site
+- 24 hours live graph of nodes count
 - country growth chart
-- version growth chart
-- map
-  - show concentration at city level on the world map
+- user agent growth chart
+
+## 6. map (2014-02-03 - 2014-02-16) (2 weeks)
+- show concentration at city level on the world map
   - http://bost.ocks.org/mike/map/
   - http://www.akamai.com/html/technology/dataviz5.html
   - http://cartodb.github.io/tweets_mtvhottest/
@@ -43,23 +45,7 @@
 - treemap of ASN/network prefixes
   - http://internetcensus2012.bitbucket.org/images/hilbert_icmp_map_lowquality.jpg
 
-## 6. host
-- provision additional host(s) for regional crawler(s)
-  - US
-  - EU
-  - AP
-
-## 7. stats
-- isTorExitNode()
-  - http://torstatus.blutmagie.de/ip_list_exit.php/Tor_ip_list_EXIT.csv
-- graph metrics
-  - nodes
-  - possible_edges
-  - avg_possible_edges
-  - edges
-  - avg_edges
-  - density = edges / possible_edges
-  - diameter = 0.35 + 2.06log(nodes), should be close to reached depth
+## 7. advanced stats
 - propagation time
   - block
   - transaction
