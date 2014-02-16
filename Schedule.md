@@ -35,17 +35,13 @@
 - country growth chart
 - user agent growth chart
 
-## 6. map (2014-02-03 - 2014-02-16) (2 weeks)
+## 6. map (2014-02-03 - 2014-02-16) (2 weeks) (completed)
 - show concentration at city level on the world map
-  - http://bost.ocks.org/mike/map/
-  - http://www.akamai.com/html/technology/dataviz5.html
-  - http://cartodb.github.io/tweets_mtvhottest/
-  - http://tweetping.net/
-  - http://www.nytimes.com/newsgraphics/2014/01/05/poverty-map/
-- treemap of ASN/network prefixes
-  - http://internetcensus2012.bitbucket.org/images/hilbert_icmp_map_lowquality.jpg
 
-## 7. advanced stats
+## 7. update getaddr.bitnodes.io (2014-02-17 - 2014-02-23) (1 week)
+- resolve getaddr.bitnodes.io to new server with real-time crawl data
+
+## 8. advanced stats
 - propagation time
   - block
   - transaction
