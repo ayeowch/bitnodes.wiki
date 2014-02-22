@@ -38,7 +38,7 @@
 ## 6. map (2014-02-03 - 2014-02-16) (2 weeks) (completed)
 - show concentration at city level on the world map
 
-## 7. update getaddr.bitnodes.io (2014-02-17 - 2014-02-23) (1 week)
+## 7. update getaddr.bitnodes.io (2014-02-22 - 2014-02-22) (1 day) (completed)
 - resolve getaddr.bitnodes.io to new server with real-time crawl data
 
 ## 8. advanced stats
