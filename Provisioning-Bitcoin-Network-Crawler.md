@@ -7,12 +7,6 @@
     ssh root@[IP_ADDRESS]
         [PASSWORD]
 
-## Update /root/.bash_profile
-
-    #export HISTFILESIZE=99999999
-    #export HISTSIZE=99999999
-    #export HISTCONTROL="ignoreboth"
-
 ## Change Password
 
     passwd
@@ -47,31 +41,7 @@
         [PUBLICKEY]
     chmod 600 /home/[USERNAME]/.ssh/authorized_keys; chown -R [USERNAME]:[USERNAME] /home/[USERNAME]/.ssh
 
-## Update /etc/profile
-
-    HISTFILE=~/.bash_history
-    HISTSIZE=100000
-    HISTFILESIZE=10000000
-    HISTIGNORE=""
-    HISTCONTROL=""
-    readonly HISTFILE
-    readonly HISTSIZE
-    readonly HISTFILESIZE
-    readonly HISTIGNORE
-    readonly HISTCONTROL
-    export HISTFILE HISTSIZE HISTFILESIZE HISTIGNORE HISTCONTROL
-    TMOUT=3600
-    readonly TMOUT
-    export TMOUT
-
 ## Update /home/[USERNAME]/.bashrc
-
-    #HISTCONTROL=ignoreboth
-    #HISTSIZE=1000
-    #HISTFILESIZE=2000
-
-    alias la='ls -la'
-    alias c=clear
 
     export REDIS_HOST=localhost
     export REDIS_PORT=[PORT]
