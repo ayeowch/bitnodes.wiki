@@ -41,11 +41,12 @@
 ## 7. update getaddr.bitnodes.io (2014-02-22 - 2014-02-22) (1 day) (completed)
 - resolve getaddr.bitnodes.io to new server with real-time crawl data
 
-## 8. seed.bitnodes.io
+## 8. seed.bitnodes.io (2014-03-01 - 2014-03-07) (1 week) (completed)
 - provision new DNS seeder and publish long running nodes (A and AAAA records) using data from live crawl
+  - pending pull request: https://github.com/bitcoin/bitcoin/pull/3875
 - reference pull request: https://github.com/bitcoin/bitcoin/pull/3481
 
-## 9. 30-day and 90-day chart
+## 9. 30-day and 90-day chart (2014-03-09 - 2014-03-22) (2 weeks)
 - use average hits from daily chart
 
 ## 10. advanced stats
