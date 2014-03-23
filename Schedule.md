@@ -46,8 +46,9 @@
   - pending pull request: https://github.com/bitcoin/bitcoin/pull/3875
 - reference pull request: https://github.com/bitcoin/bitcoin/pull/3481
 
-## 9. 30-day and 90-day chart (2014-03-09 - 2014-03-22) (2 weeks)
+## 9. 30-day and 90-day chart (2014-03-09 - 2014-03-22) (2 weeks) (completed)
 - use average hits from daily chart
+  - http://getaddr.bitnodes.io/dashboard/chart/?days=30
 
 ## 10. advanced stats
 - propagation time
