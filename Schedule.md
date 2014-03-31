@@ -50,10 +50,12 @@
 - use average hits from daily chart
   - http://getaddr.bitnodes.io/dashboard/chart/?days=30
 
-## 10. advanced stats
-- propagation time
-  - block
-  - transaction
+## 10. annotate chart
+- annotate 24-hour chart with maintenance notes
+
+## 11. advanced stats
+- capture unique inv messages
+- calculate block and transaction propagation time
   - http://homepages.gsd.inesc-id.pt/~ler/docencia/rcs1213/papers/P2P2013_041.pdf
 
 # Misc. Tasks
