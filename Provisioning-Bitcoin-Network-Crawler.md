@@ -43,8 +43,7 @@
 
 ## Update /home/[USERNAME]/.bashrc
 
-    export REDIS_HOST=localhost
-    export REDIS_PORT=[PORT]
+    export REDIS_SOCKET=/tmp/redis.sock
     export REDIS_PASSWORD=[PASSWORD]
 
 ## Update /etc/ssh/sshd_config
@@ -83,29 +82,30 @@
 
 ## Install Redis
 
-    cd; wget http://download.redis.io/releases/redis-2.8.4.tar.gz
-    tar xzf redis-2.8.4.tar.gz; cd redis-2.8.4; make; make test
+    cd; wget http://download.redis.io/releases/redis-2.8.8.tar.gz
+    tar xzf redis-2.8.8.tar.gz; cd redis-2.8.8; make; make test
     sudo make install
     cd utils; sudo bash install_server.sh
-    sudo vi /etc/init.d/redis_[PORT]
+    sudo vi /etc/init.d/redis_0
     *******************************************************************************
     #!/bin/sh
 
     ### BEGIN INIT INFO
-    # Provides:          redis
-    # Required-Start:    $all
-    # Required-Stop:     $all
+    # Provides:          redis_0
+    # Required-Start:    $network $remote_fs $named
+    # Required-Stop:     $network $remote_fs $named
     # Default-Start:     2 3 4 5
     # Default-Stop:      0 1 6
-    # Short-Description: redis server
-    # Description:       Starts redis using start-stop-daemon
+    # Short-Description: Starts redis_0
+    # Description:       Starts redis_0 using start-stop-daemon
     ### END INIT INFO
 
     EXEC=/usr/local/bin/redis-server
     CLIEXEC=/usr/local/bin/redis-cli
-    PIDFILE=/var/run/redis_[PORT].pid
-    CONF="/etc/redis/[PORT].conf"
-    REDISPORT="[PORT]"
+    PIDFILE=/var/run/redis_0.pid
+    CONF="/etc/redis/0.conf"
+    REDISSOCKET="/tmp/redis.sock"
+    REDISPASSWORD="[PASSWORD]"
 
     case "$1" in
         start)
@@ -124,7 +124,7 @@
             else
                 PID=$(cat $PIDFILE)
                 echo "Stopping ..."
-                $CLIEXEC -p $REDISPORT shutdown
+                $CLIEXEC -s $REDISSOCKET -a $REDISPASSWORD shutdown
                 while [ -x /proc/${PID} ]
                 do
                     echo "Waiting for Redis to shutdown ..."
@@ -138,10 +138,13 @@
             ;;
     esac
     *******************************************************************************
-    sudo update-rc.d redis_[PORT] defaults
-    sudo vi /etc/redis/[PORT].conf
-        rdbcompression no
-        rdbchecksum no
+    sudo update-rc.d redis_0 defaults
+    sudo vi /etc/redis/0.conf
+        unixsocket /tmp/redis.sock
+        unixsocketperm 777
+        #save 900 1
+        #save 300 10
+        #save 60 10000
         requirepass [PASSWORD]
         maxclients 50000
 
