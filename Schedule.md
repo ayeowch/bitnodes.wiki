@@ -50,8 +50,8 @@
 - use average hits from daily chart
   - http://getaddr.bitnodes.io/dashboard/chart/?days=30
 
-## 10. annotate chart
-- annotate 24-hour chart with maintenance notes
+## 10. annotate chart (2014-04-04 - 2014-04-06) (3 days) (completed)
+- show status message on 24-hour chart, e.g. server maintenance or crawler restart
 
 ## 11. advanced stats
 - capture unique inv messages
