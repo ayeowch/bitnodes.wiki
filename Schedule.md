@@ -60,13 +60,11 @@
 
 # Misc. Tasks
 
-## 1. group nodes by status
-- online, unreachable, timed out, etc.
+## add ASN chart
 
-## 2. claim-a-node
+## chart for connection errors from crawl.connect()
+- numbers can be used to represent upper bound size of the network, i.e. including all offline nodes
+
+## claim-a-node
 - incentive for running open node
 - option for top N nodes to register donation address
-
-## 3. visualize
-- http://d3js.org/
-- http://egweb.bcgsc.ca/
