@@ -1,6 +1,6 @@
 ## Launch Server
 
-    Hetzner EX40-SSD Dedicated Server 32GB Debian 7 64-bit (Nuremberg, DE)
+    Hetzner PX90-SSD Dedicated Server 64GB Debian 7 64-bit (Nuremberg, DE)
 
 ## Initial Login
 
@@ -12,11 +12,30 @@
     passwd
         [PASSWORD]
 
+## Configure Hostname
+
+    vi /etc/hostname
+        [HOSTNAME]
+
+    vi /etc/hosts
+        127.0.0.1 localhost
+        [IP_ADDRESS] [HOSTNAME]
+        ::1 ip6-localhost ip6-loopback
+        fe00::0 ip6-localnet
+        ff00::0 ip6-mcastprefix
+        ff02::1 ip6-allnodes
+        ff02::2 ip6-allrouters
+        ff02::3 ip6-allhosts
+        [IPV6_ADDRESS] [HOSTNAME]
+
 ## Configure Locales
 
     dpkg-reconfigure locales
         en_US.UTF-8 UTF-8
         en_US.UTF-8
+
+    vi /etc/environment
+        LC_CTYPE=en_US.UTF-8
 
 ## Configure Timezone
 
@@ -82,8 +101,8 @@
 
 ## Install Redis
 
-    cd; wget http://download.redis.io/releases/redis-2.8.8.tar.gz
-    tar xzf redis-2.8.8.tar.gz; cd redis-2.8.8; make; make test
+    cd; wget http://download.redis.io/releases/redis-2.8.9.tar.gz
+    tar xzf redis-2.8.9.tar.gz; cd redis-2.8.9; make; make test
     sudo make install
     cd utils; sudo bash install_server.sh
     sudo vi /etc/init.d/redis_0
@@ -150,8 +169,8 @@
 
 ## Install Python Packages
 
-    cd; wget --no-check-certificate https://pypi.python.org/packages/source/r/requests/requests-2.2.0.tar.gz
-    tar xzf requests-2.2.0.tar.gz; cd requests-2.2.0; python setup.py build; sudo python setup.py install
+    cd; wget --no-check-certificate https://pypi.python.org/packages/source/r/requests/requests-2.2.1.tar.gz
+    tar xzf requests-2.2.1.tar.gz; cd requests-2.2.1; python setup.py build; sudo python setup.py install
 
     cd; wget --no-check-certificate https://pypi.python.org/packages/source/g/gevent/gevent-1.0.tar.gz
     tar xzf gevent-1.0.tar.gz; cd gevent-1.0; python setup.py build; sudo python setup.py install
@@ -159,11 +178,11 @@
     cd; wget --no-check-certificate https://pypi.python.org/packages/source/g/greenlet/greenlet-0.4.2.zip
     unzip greenlet-0.4.2.zip; cd greenlet-0.4.2; python setup.py build; sudo python setup.py install
 
-    cd; wget --no-check-certificate https://pypi.python.org/packages/source/r/redis/redis-2.9.0.tar.gz
-    tar xzf redis-2.9.0.tar.gz; cd redis-2.9.0; python setup.py build; sudo python setup.py install
+    cd; wget --no-check-certificate https://pypi.python.org/packages/source/r/redis/redis-2.9.1.tar.gz
+    tar xzf redis-2.9.1.tar.gz; cd redis-2.9.1; python setup.py build; sudo python setup.py install
 
-    cd; wget --no-check-certificate https://pypi.python.org/packages/source/p/pygeoip/pygeoip-0.3.0.tar.gz
-    tar xzf pygeoip-0.3.0.tar.gz; cd pygeoip-0.3.0; python setup.py build; sudo python setup.py install
+    cd; wget --no-check-certificate https://pypi.python.org/packages/source/p/pygeoip/pygeoip-0.3.1.tar.gz
+    tar xzf pygeoip-0.3.1.tar.gz; cd pygeoip-0.3.1; python setup.py build; sudo python setup.py install
 
 ## Reboot Server
 
