@@ -1,0 +1,1 @@
+See https://github.com/ayeowch/bitnodes/wiki/_pages
