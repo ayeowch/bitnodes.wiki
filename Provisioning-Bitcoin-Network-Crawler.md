@@ -77,19 +77,26 @@
 
     net.core.rmem_max=16777216
     net.core.wmem_max=16777216
-    net.ipv4.tcp_rmem=8192 87380 16777216
-    net.ipv4.tcp_wmem=8192 87380 16777216
-    net.ipv4.ip_local_port_range=5000 65000
-    net.core.netdev_max_backlog=10000
+    net.ipv4.tcp_rmem=10240 87380 16777216
+    net.ipv4.tcp_wmem=10240 87380 16777216
+    net.ipv4.ip_local_port_range=2000 65500
+    net.core.netdev_max_backlog=65536
+    net.ipv4.tcp_max_syn_backlog=65536
+    net.ipv4.tcp_max_tw_buckets=1000000
     net.ipv4.tcp_tw_reuse=1
-    net.ipv4.tcp_fin_timeout=15
-    net.core.somaxconn=8192
+    net.ipv4.tcp_fin_timeout=10
+    net.core.somaxconn=65536
     fs.file-max=1000000
+    vm.swappiness=10
 
 ## Update /etc/security/limits.conf
 
     * soft nofile 1000000
     * hard nofile 1000000
+
+## Update /etc/rc.local
+
+    /sbin/ifconfig eth0 txqueuelen 10000
 
 ## Reboot Server
 
