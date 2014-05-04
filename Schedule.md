@@ -58,6 +58,9 @@
 - calculate block and transaction propagation time
   - http://homepages.gsd.inesc-id.pt/~ler/docencia/rcs1213/papers/P2P2013_041.pdf
 
+## 12. optimize inv capturing implementation in ping.keepalive()
+- revalidate against blockchain.info node list, e.g. https://blockchain.info/inv/1c2a0c3741674ef2504ac4c22e89b66e27ea2d0ca2b05236cff69b2293e8d850
+
 # Misc. Tasks
 
 ## add ASN chart
