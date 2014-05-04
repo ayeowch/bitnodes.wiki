@@ -59,7 +59,7 @@
   - http://homepages.gsd.inesc-id.pt/~ler/docencia/rcs1213/papers/P2P2013_041.pdf
 
 ### 12. optimize inv capturing implementation
-- netstat -s is reporintg large number of pruned packets due to socket buffer overrun
+- netstat -s is reporting large number of pruned packets due to socket buffer overrun
 - move inv capturing implementation to C
 - revalidate against blockchain.info node list, e.g. https://blockchain.info/inv/1c2a0c3741674ef2504ac4c22e89b66e27ea2d0ca2b05236cff69b2293e8d850
 
