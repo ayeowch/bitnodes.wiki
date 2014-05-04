@@ -53,7 +53,7 @@
 ## 10. annotate chart (2014-04-04 - 2014-04-06) (3 days) (completed)
 - show status message on 24-hour chart, e.g. server maintenance or crawler restart
 
-## 11. advanced stats
+## 11. advanced stats (2014-04-19 - 2014-05-04) (16 days) (completed)
 - capture unique inv messages
 - calculate block and transaction propagation time
   - http://homepages.gsd.inesc-id.pt/~ler/docencia/rcs1213/papers/P2P2013_041.pdf
