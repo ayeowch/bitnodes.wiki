@@ -58,10 +58,11 @@
 - calculate block and transaction propagation time
   - http://homepages.gsd.inesc-id.pt/~ler/docencia/rcs1213/papers/P2P2013_041.pdf
 
-### 12. fix socket recv()
-- netstat -s is reporting large number of pruned packets due to socket buffer overrun
-  - add master/slave option for crawl.py and ping.py to offload workers
-  - revalidate against blockchain.info node list, e.g. https://blockchain.info/inv/1c2a0c3741674ef2504ac4c22e89b66e27ea2d0ca2b05236cff69b2293e8d850
+### 12. add master/slave support (2014-05-05 - 2014-05-09) (5 days) (completed)
+- add support to launch crawl.py and ping.py in master/slave processes
+
+### 13. validate count and timing for captured inv messages
+  - validate subset against blockchain.info node list, e.g. https://blockchain.info/inv/1c2a0c3741674ef2504ac4c22e89b66e27ea2d0ca2b05236cff69b2293e8d850
 
 ## Misc. Tasks
 
