@@ -12,53 +12,53 @@
 
 ## Scheduled Tasks
 
-#### 1. crawl.py (2013-11-24 - 2013-12-07) (2 weeks) (completed)
+#### 1. crawl.py (2013-11-24 - 2013-12-07) (2 weeks) (done)
 - second generation Bitcoin network crawler
 - switch to greenlets
 - switch to redis store
 - connect to nodes concurrently checking version response
 
-#### 2. ipv6 (2013-12-15) (1 day) (completed)
+#### 2. ipv6 (2013-12-15) (1 day) (done)
 - add ipv6 support for crawl.py (update protocol.py)
 
-#### 3. persistent connection (2013-12-08 - 2013-12-28) (3 weeks) (completed)
+#### 3. persistent connection (2013-12-08 - 2013-12-28) (3 weeks) (done)
 - maintain open connection to reachable nodes
 
-#### 4. host (2013-12-30) (1 day) (completed)
+#### 4. host (2013-12-30) (1 day) (done)
 - provision host for crawler
 - provision host for chart
 
-#### 5. chart (2013-12-31 - 2014-01-27) (4 weeks) (completed)
+#### 5. chart (2013-12-31 - 2014-01-27) (4 weeks) (done)
 - new public dashboard: http://crawl-88-198-62-174.bitnodes.io/ (to replace getaddr.bitnodes.io)
 - provision new host for public site
 - 24 hours live graph of nodes count
 - country growth chart
 - user agent growth chart
 
-#### 6. map (2014-02-03 - 2014-02-16) (2 weeks) (completed)
+#### 6. map (2014-02-03 - 2014-02-16) (2 weeks) (done)
 - show concentration at city level on the world map
 
-#### 7. update getaddr.bitnodes.io (2014-02-22 - 2014-02-22) (1 day) (completed)
+#### 7. update getaddr.bitnodes.io (2014-02-22 - 2014-02-22) (1 day) (done)
 - resolve getaddr.bitnodes.io to new server with real-time crawl data
 
-#### 8. seed.bitnodes.io (2014-03-01 - 2014-03-07) (1 week) (completed)
+#### 8. seed.bitnodes.io (2014-03-01 - 2014-03-07) (1 week) (done)
 - provision new DNS seeder and publish long running nodes (A and AAAA records) using data from live crawl
   - pending pull request: https://github.com/bitcoin/bitcoin/pull/3875
 - reference pull request: https://github.com/bitcoin/bitcoin/pull/3481
 
-#### 9. 30-day and 90-day chart (2014-03-09 - 2014-03-22) (2 weeks) (completed)
+#### 9. 30-day and 90-day chart (2014-03-09 - 2014-03-22) (2 weeks) (done)
 - use average hits from daily chart
   - http://getaddr.bitnodes.io/dashboard/chart/?days=30
 
-#### 10. annotate chart (2014-04-04 - 2014-04-06) (3 days) (completed)
+#### 10. annotate chart (2014-04-04 - 2014-04-06) (3 days) (done)
 - show status message on 24-hour chart, e.g. server maintenance or crawler restart
 
-#### 11. advanced stats (2014-04-19 - 2014-05-04) (16 days) (completed)
+#### 11. advanced stats (2014-04-19 - 2014-05-04) (16 days) (done)
 - capture unique inv messages
 - calculate block and transaction propagation time
   - http://homepages.gsd.inesc-id.pt/~ler/docencia/rcs1213/papers/P2P2013_041.pdf
 
-#### 12. add master/slave support (2014-05-05 - 2014-05-09) (5 days) (completed)
+#### 12. add master/slave support (2014-05-05 - 2014-05-09) (5 days) (done)
 - add support to launch crawl.py and ping.py in master/slave processes
 
 #### 13. validate count and timing for captured inv messages
