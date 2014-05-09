@@ -1,18 +1,18 @@
-## Launch Server
+#### Launch Server
 
     Hetzner PX90-SSD Dedicated Server 64GB Debian 7 64-bit (Nuremberg, DE)
 
-## Initial Login
+#### Initial Login
 
     ssh root@[IP_ADDRESS]
         [PASSWORD]
 
-## Change Password
+#### Change Password
 
     passwd
         [PASSWORD]
 
-## Configure Hostname
+#### Configure Hostname
 
     vi /etc/hostname
         [HOSTNAME]
@@ -28,7 +28,7 @@
         ff02::3 ip6-allhosts
         [IPV6_ADDRESS] [HOSTNAME]
 
-## Configure Locales
+#### Configure Locales
 
     dpkg-reconfigure locales
         en_US.UTF-8 UTF-8
@@ -37,21 +37,21 @@
     vi /etc/environment
         LC_CTYPE=en_US.UTF-8
 
-## Configure Timezone
+#### Configure Timezone
 
     dpkg-reconfigure tzdata
         None of the above
         UTC
 
-## Update Packages
+#### Update Packages
 
     apt-get update; apt-get upgrade
 
-## Install Packages
+#### Install Packages
 
     apt-get -y install htop sudo unzip build-essential python-dev tcl
 
-## Add User
+#### Add User
     adduser [USERNAME]
         [PASSWORD]
     adduser [USERNAME] sudo
@@ -60,12 +60,12 @@
         [PUBLICKEY]
     chmod 600 /home/[USERNAME]/.ssh/authorized_keys; chown -R [USERNAME]:[USERNAME] /home/[USERNAME]/.ssh
 
-## Update /home/[USERNAME]/.bashrc
+#### Update /home/[USERNAME]/.bashrc
 
     export REDIS_SOCKET=/tmp/redis.sock
     export REDIS_PASSWORD=[PASSWORD]
 
-## Update /etc/ssh/sshd_config
+#### Update /etc/ssh/sshd_config
 
     Port [PORT]
     LoginGraceTime 60
@@ -73,7 +73,7 @@
     AllowUsers [USERNAME]
     PasswordAuthentication no
 
-## Update /etc/sysctl.conf
+#### Update /etc/sysctl.conf
 
     net.ipv4.conf.default.rp_filter=1
     net.ipv4.conf.all.rp_filter=1
@@ -103,24 +103,24 @@
     vm.swappiness=10
     vm.min_free_kbytes=1048576
 
-## Update /etc/security/limits.conf
+#### Update /etc/security/limits.conf
 
     * soft nofile 1000000
     * hard nofile 1000000
 
-## Update /etc/rc.local
+#### Update /etc/rc.local
 
     /sbin/ifconfig eth0 txqueuelen 5000
 
-## Reboot Server
+#### Reboot Server
 
     reboot
 
-## Normal User Login
+#### Normal User Login
 
     ssh -p [PORT] -i [PRIVATEKEY] [USERNAME]@[IP_ADDRESS]
 
-## Install Redis
+#### Install Redis
 
     cd; wget http://download.redis.io/releases/redis-2.8.9.tar.gz
     tar xzf redis-2.8.9.tar.gz; cd redis-2.8.9; make; make test
@@ -130,7 +130,7 @@
     *******************************************************************************
     #!/bin/sh
 
-    ### BEGIN INIT INFO
+    ##### BEGIN INIT INFO
     # Provides:          redis_0
     # Required-Start:    $network $remote_fs $named
     # Required-Stop:     $network $remote_fs $named
@@ -138,7 +138,7 @@
     # Default-Stop:      0 1 6
     # Short-Description: Starts redis_0
     # Description:       Starts redis_0 using start-stop-daemon
-    ### END INIT INFO
+    ##### END INIT INFO
 
     EXEC=/usr/local/bin/redis-server
     CLIEXEC=/usr/local/bin/redis-cli
@@ -192,7 +192,7 @@
         activerehashing no
         hz 30
 
-## Install Python Packages
+#### Install Python Packages
 
     cd; wget --no-check-certificate https://pypi.python.org/packages/source/g/gevent/gevent-1.0.1.tar.gz
     tar xzf gevent-1.0.1.tar.gz; cd gevent-1.0.1; python setup.py build; sudo python setup.py install
@@ -206,15 +206,15 @@
     cd; wget --no-check-certificate https://pypi.python.org/packages/source/p/pygeoip/pygeoip-0.3.1.tar.gz
     tar xzf pygeoip-0.3.1.tar.gz; cd pygeoip-0.3.1; python setup.py build; sudo python setup.py install
 
-## Reboot Server
+#### Reboot Server
 
     sudo reboot
 
-## Normal User Login
+#### Normal User Login
 
     ssh -p [PORT] -i [PRIVATEKEY] [USERNAME]@[IP_ADDRESS]
 
-## Launch Crawler
+#### Launch Crawler
 
     cd; wget --no-check-certificate https://github.com/ayeowch/bitnodes/archive/master.zip
     unzip master.zip; cd bitnodes-master
