@@ -75,19 +75,33 @@
 
 ## Update /etc/sysctl.conf
 
-    net.core.rmem_max=16777216
-    net.core.wmem_max=16777216
-    net.ipv4.tcp_rmem=10240 87380 16777216
-    net.ipv4.tcp_wmem=10240 87380 16777216
+    net.ipv4.conf.default.rp_filter=1
+    net.ipv4.conf.all.rp_filter=1
+    net.ipv4.tcp_syncookies=1
+    net.ipv4.conf.all.accept_redirects=0
+    net.ipv6.conf.all.accept_redirects=0
+    net.ipv4.conf.all.send_redirects=0
+    net.ipv4.conf.all.accept_source_route=0
+    net.ipv6.conf.all.accept_source_route=0
+    net.ipv4.conf.all.log_martians=1
+    net.core.rmem_default=33554432
+    net.core.wmem_default=33554432
+    net.core.rmem_max=33554432
+    net.core.wmem_max=33554432
+    net.core.optmem_max=33554432
+    net.ipv4.tcp_rmem=10240 87380 33554432
+    net.ipv4.tcp_wmem=10240 87380 33554432
     net.ipv4.ip_local_port_range=2000 65500
-    net.core.netdev_max_backlog=65536
-    net.ipv4.tcp_max_syn_backlog=65536
-    net.ipv4.tcp_max_tw_buckets=1000000
+    net.core.netdev_max_backlog=100000
+    net.ipv4.tcp_max_syn_backlog=80000
+    net.ipv4.tcp_max_tw_buckets=2000000
     net.ipv4.tcp_tw_reuse=1
-    net.ipv4.tcp_fin_timeout=10
-    net.core.somaxconn=65536
+    net.ipv4.tcp_fin_timeout=5
+    net.ipv4.tcp_slow_start_after_idle=0
+    net.core.somaxconn=20480
     fs.file-max=1000000
     vm.swappiness=10
+    vm.min_free_kbytes=1048576
 
 ## Update /etc/security/limits.conf
 
@@ -96,7 +110,7 @@
 
 ## Update /etc/rc.local
 
-    /sbin/ifconfig eth0 txqueuelen 10000
+    /sbin/ifconfig eth0 txqueuelen 5000
 
 ## Reboot Server
 
@@ -173,14 +187,15 @@
         #save 60 10000
         requirepass [PASSWORD]
         maxclients 50000
+        maxmemory 21474836480
+        appendfsync no
+        activerehashing no
+        hz 30
 
 ## Install Python Packages
 
-    cd; wget --no-check-certificate https://pypi.python.org/packages/source/r/requests/requests-2.2.1.tar.gz
-    tar xzf requests-2.2.1.tar.gz; cd requests-2.2.1; python setup.py build; sudo python setup.py install
-
-    cd; wget --no-check-certificate https://pypi.python.org/packages/source/g/gevent/gevent-1.0.tar.gz
-    tar xzf gevent-1.0.tar.gz; cd gevent-1.0; python setup.py build; sudo python setup.py install
+    cd; wget --no-check-certificate https://pypi.python.org/packages/source/g/gevent/gevent-1.0.1.tar.gz
+    tar xzf gevent-1.0.1.tar.gz; cd gevent-1.0.1; python setup.py build; sudo python setup.py install
 
     cd; wget --no-check-certificate https://pypi.python.org/packages/source/g/greenlet/greenlet-0.4.2.zip
     unzip greenlet-0.4.2.zip; cd greenlet-0.4.2; python setup.py build; sudo python setup.py install
@@ -204,5 +219,4 @@
     cd; wget --no-check-certificate https://github.com/ayeowch/bitnodes/archive/master.zip
     unzip master.zip; cd bitnodes-master
     bash geoip/update.sh
-    bash crawl.sh
-    bash chart.sh
+    bash start.sh
