@@ -1,14 +1,12 @@
 ## crawl.py
     [KEY]
     node:ADDRESS-PORT           field value
-                                    field = 'T'
-                                    value = '', 'G'
+                                    field = 'state'
+                                    value = '', 'up'
 
     start_height                value = HEIGHT
 
     start_height:ADDRESS-PORT   value = HEIGHT
-
-    elapsed                     value = ELAPSED (seconds)
 
     [SET]
     pending                     values = [(ADDRESS, PORT), ..]
