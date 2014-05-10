@@ -75,6 +75,5 @@
 - numbers can be used to represent upper bound size of the network, i.e. including all offline nodes
 
 #### node ownership
-- email alert to notify owner when node becomes unreachable
-- incentive for running open node
-- option for nodes to publish donation address
+- email alert to notify owner when nodes becomes unreachable
+- option for nodes to register donation address (incentive for running nodes)
