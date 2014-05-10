@@ -8,6 +8,8 @@
 
     start_height:ADDRESS-PORT   value = HEIGHT
 
+    elapsed                     value = ELAPSED (seconds)
+
     [SET]
     pending                     values = [(ADDRESS, PORT), ..]
 
@@ -21,11 +23,6 @@
     open                        values = [(ADDRESS, PORT), ..]
 
     opendata                    values = [(ADDRESS, PORT, VERSION, USER_AGENT, TIMESTAMP), ..]
-
-    [SORTED SET]
-    inv:TYPE:HASH               score values
-                                    score = TIMESTAMP (epoch in milliseconds)
-                                    values = [(ADDRESS, PORT), ..]
 
     [CHANNEL]
     snapshot                    value = TIMESTAMP (epoch in seconds)
