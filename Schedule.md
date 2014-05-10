@@ -66,11 +66,15 @@
 
 #### Misc. Tasks
 
+#### chart for synced nodes
+- nodes with latest block
+
 #### add ASN chart
 
 #### chart for connection errors from crawl.connect()
 - numbers can be used to represent upper bound size of the network, i.e. including all offline nodes
 
-#### claim-a-node
+#### node ownership
+- email alert to notify owner when node becomes unreachable
 - incentive for running open node
-- option for top N nodes to register donation address
+- option for nodes to publish donation address
