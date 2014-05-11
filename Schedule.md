@@ -61,7 +61,15 @@
 #### 12. add master/slave support (2014-05-05 - 2014-05-09) (5 days) (done)
 - add support to launch crawl.py and ping.py in master/slave processes
 
-#### 13. validate count and timing for captured inv messages
+#### 13. capture incoming inv packets with tcpdump and send to redis
+- improve timestamp accuracy
+- sudo tcpdump -i eth0 -w %s.pcap -v -n -G 60 -B 65536 'tcp[32:4] = 0xf9beb4d9 and not src host IP_ADDRESS'
+  - rotate TIMESTAMP.pcap every 60 seconds
+  - 65MB capture buffer
+  - match TCP packets for Bitcoin (0xf9beb4d9)
+  - skip outgoing packets
+
+#### 14. validate count and timing for captured inv messages
   - validate subset against blockchain.info node list, e.g. https://blockchain.info/inv/1c2a0c3741674ef2504ac4c22e89b66e27ea2d0ca2b05236cff69b2293e8d850
 
 #### Misc. Tasks
