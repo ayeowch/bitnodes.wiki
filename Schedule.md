@@ -64,12 +64,10 @@
 #### 13. crawl.py (2014-05-13) (1 day) (done)
 - handle incoming messages and respond to ping
 
-#### 14. capture incoming inv packets with tcpdump and send to redis
-- improve timestamp accuracy
+#### 14. sample incoming inv packets with tcpdump and send to redis
 - e.g. sudo tcpdump -i eth0 -w %s.pcap -v -n -G 60 -B 65536
   - rotate TIMESTAMP.pcap every 60 seconds
   - 65MB capture buffer
-- use tcpflow to extract streams
 
 #### 15. validate count and timing for captured inv messages
   - validate subset against blockchain.info node list, e.g. https://blockchain.info/inv/1c2a0c3741674ef2504ac4c22e89b66e27ea2d0ca2b05236cff69b2293e8d850
@@ -87,3 +85,6 @@
 #### node ownership
 - email alert to notify owner when nodes becomes unreachable
 - option for nodes to register donation address (incentive for running nodes)
+
+#### forensic
+- use tcpflow to archive all TCP streams
