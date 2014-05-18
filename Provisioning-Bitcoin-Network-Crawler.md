@@ -206,6 +206,9 @@
     cd; wget --no-check-certificate https://pypi.python.org/packages/source/p/pygeoip/pygeoip-0.3.1.tar.gz
     tar xzf pygeoip-0.3.1.tar.gz; cd pygeoip-0.3.1; python setup.py build; sudo python setup.py install
 
+    cd; wget https://dpkt.googlecode.com/files/dpkt-1.8.tar.gz
+    tar xzf dpkt-1.8.tar.gz; cd dpkt-1.8; python setup.py build; sudo python setup.py install
+
 #### Reboot Server
 
     sudo reboot
