@@ -90,3 +90,9 @@
 
     [CHANNEL]
     chart                       value = TICK (epoch in seconds)
+
+#### pcap.py
+    [SORTED SET]
+    inv:TYPE:HASH               score values
+                                    score = TIMESTAMP (epoch in milliseconds)
+                                    values = [(ADDRESS, PORT), ..]
