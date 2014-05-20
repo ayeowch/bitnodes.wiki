@@ -187,7 +187,7 @@
         #save 60 10000
         requirepass [PASSWORD]
         maxclients 50000
-        maxmemory 21474836480
+        maxmemory 32212254720
         appendfsync no
         activerehashing no
         hz 30
