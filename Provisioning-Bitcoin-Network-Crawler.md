@@ -188,6 +188,7 @@
         requirepass [PASSWORD]
         maxclients 50000
         maxmemory 32212254720
+        maxmemory-policy volatile-ttl
         appendfsync no
         activerehashing no
         hz 30
