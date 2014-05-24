@@ -76,7 +76,7 @@
 - cache captured inv messages in redis
 
 #### 15. normalize 24-hour chart (2014-05-24) (1 day) (done)
-- to reduce data points for faster rendering
+- to reduce data points for faster chart rendering
 - aggregate (mean) 5-minute snapshots into a single 30-minute data point
 
 #### 16. add transactions and blocks propagation chart
