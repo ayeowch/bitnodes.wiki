@@ -69,7 +69,7 @@
 - handle incoming messages and respond to ping
 
 #### 14. capture inv with tcpdump (2014-05-16 - 2014-05-18) (3 days) (done)
-- for improved timestamp accuracy on arrival of an incoming inv message from all reachable nodes
+- to improve timestamp accuracy on arrival of an inv message from all reachable nodes
 - e.g. sudo tcpdump -i eth0 -w %s.pcap -v -n -G 60 -B 65536
   - rotate TIMESTAMP.pcap every 60 seconds
   - 65MB capture buffer
