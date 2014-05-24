@@ -12,6 +12,8 @@
 
 #### Scheduled Tasks
 
+#### --- [Q1] Dec 1, 2013 - Feb 28, 2014 ---
+
 #### 1. crawl.py (2013-11-24 - 2013-12-07) (2 weeks) (done)
 - second generation Bitcoin network crawler
 - switch to greenlets
@@ -41,6 +43,8 @@
 #### 7. update getaddr.bitnodes.io (2014-02-22 - 2014-02-22) (1 day) (done)
 - resolve getaddr.bitnodes.io to new server with real-time crawl data
 
+#### --- [Q2] Mar 1, 2014 - May 31, 2014 ---
+
 #### 8. seed.bitnodes.io (2014-03-01 - 2014-03-07) (1 week) (done)
 - provision new DNS seeder and publish long running nodes (A and AAAA records) using data from live crawl
   - pending pull request: https://github.com/bitcoin/bitcoin/pull/3875
@@ -64,13 +68,17 @@
 #### 13. crawl.py (2014-05-13) (1 day) (done)
 - handle incoming messages and respond to ping
 
-#### 14. sample incoming inv packets with tcpdump and send to redis
+#### 14. sample incoming inv packets with tcpdump and send to redis (2014-05-16 - 2014-05-18) (3 days) (done)
 - e.g. sudo tcpdump -i eth0 -w %s.pcap -v -n -G 60 -B 65536
   - rotate TIMESTAMP.pcap every 60 seconds
   - 65MB capture buffer
 
-#### 15. validate count and timing for captured inv messages
-  - validate subset against blockchain.info node list, e.g. https://blockchain.info/inv/1c2a0c3741674ef2504ac4c22e89b66e27ea2d0ca2b05236cff69b2293e8d850
+#### 15. normalize 24-hour chart (2014-05-24) (1 day) (done)
+- to reduce data points for faster rendering
+- aggregate (mean) 5-minute snapshots into a single 30-minute data point
+
+#### 16. add transactions and blocks propagation chart
+- sample first 1000 announcements for each tx/block inv
 
 #### Misc. Tasks
 
@@ -85,6 +93,9 @@
 #### node ownership
 - email alert to notify owner when nodes becomes unreachable
 - option for nodes to register donation address (incentive for running nodes)
+
+#### validate timing for captured inv messages
+- periodically check subset against blockchain.info, e.g. https://blockchain.info/inv/1c2a0c3741674ef2504ac4c22e89b66e27ea2d0ca2b05236cff69b2293e8d850
 
 #### forensic
 - use tcpflow to archive all TCP streams
