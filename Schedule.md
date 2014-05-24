@@ -68,10 +68,11 @@
 #### 13. crawl.py (2014-05-13) (1 day) (done)
 - handle incoming messages and respond to ping
 
-#### 14. sample incoming inv packets with tcpdump and send to redis (2014-05-16 - 2014-05-18) (3 days) (done)
+#### 14. capture incoming inv with tcpdump (2014-05-16 - 2014-05-18) (3 days) (done)
 - e.g. sudo tcpdump -i eth0 -w %s.pcap -v -n -G 60 -B 65536
   - rotate TIMESTAMP.pcap every 60 seconds
   - 65MB capture buffer
+- cache captured inv in redis
 
 #### 15. normalize 24-hour chart (2014-05-24) (1 day) (done)
 - to reduce data points for faster rendering
@@ -79,6 +80,7 @@
 
 #### 16. add transactions and blocks propagation chart
 - sample first 1000 announcements for each tx/block inv
+- show 25/50/75-percentile count of nodes receiving a single inv
 
 #### Misc. Tasks
 
