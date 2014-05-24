@@ -12,7 +12,7 @@
 
 #### Scheduled Tasks
 
-#### --- [Q1] Dec 1, 2013 - Feb 28, 2014 ---
+#### [Q1] Dec 1, 2013 - Feb 28, 2014
 
 #### 1. crawl.py (2013-11-24 - 2013-12-07) (2 weeks) (done)
 - second generation Bitcoin network crawler
@@ -43,7 +43,7 @@
 #### 7. update getaddr.bitnodes.io (2014-02-22 - 2014-02-22) (1 day) (done)
 - resolve getaddr.bitnodes.io to new server with real-time crawl data
 
-#### --- [Q2] Mar 1, 2014 - May 31, 2014 ---
+#### [Q2] Mar 1, 2014 - May 31, 2014
 
 #### 8. seed.bitnodes.io (2014-03-01 - 2014-03-07) (1 week) (done)
 - provision new DNS seeder and publish long running nodes (A and AAAA records) using data from live crawl
