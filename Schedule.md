@@ -49,6 +49,7 @@
 - provision new DNS seeder and publish long running nodes (A and AAAA records) using data from live crawl
   - pending pull request: https://github.com/bitcoin/bitcoin/pull/3875
 - reference pull request: https://github.com/bitcoin/bitcoin/pull/3481
+- uptime report of DNS seeders is available from http://bitcoinstats.com/network/dns-servers/ (credit: Christian Decker)
 
 #### 9. 30-day and 90-day chart (2014-03-09 - 2014-03-22) (2 weeks) (done)
 - use average hits from daily chart
@@ -67,7 +68,7 @@
 
 #### 13. crawl.py (2014-05-13) (1 day) (done)
 - handle incoming messages and respond to ping
-- issue reported by sipa in https://github.com/bitcoin/bitcoin/pull/2784#issuecomment-42767220
+- issue reported in https://github.com/bitcoin/bitcoin/pull/2784#issuecomment-42767220 (credit: Pieter Wuille)
 
 #### 14. capture inv with tcpdump (2014-05-16 - 2014-05-18) (3 days) (done)
 - to improve timestamp accuracy on arrival of an inv message from all reachable nodes
