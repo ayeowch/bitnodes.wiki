@@ -49,7 +49,7 @@
 - provision new DNS seeder and publish long running nodes (A and AAAA records) using data from live crawl
   - pending pull request: https://github.com/bitcoin/bitcoin/pull/3875
 - reference pull request: https://github.com/bitcoin/bitcoin/pull/3481
-- uptime report of DNS seeders is available from http://bitcoinstats.com/network/dns-servers/ (credit: Christian Decker)
+- uptime report: http://bitcoinstats.com/network/dns-servers/ (credit: Christian Decker)
 
 #### 9. 30-day and 90-day chart (2014-03-09 - 2014-03-22) (2 weeks) (done)
 - use average hits from daily chart
