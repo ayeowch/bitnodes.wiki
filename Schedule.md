@@ -91,21 +91,18 @@
 - send email to notify owner when nodes becomes unreachable
 - enable detailed network stats for nodes with known owners
 
-#### incentivization
-- option for nodes to register donation address (incentive for running nodes)
-
 #### block height chart
 - show distribution of block heights across the network
 
 #### add ASN chart
 - show leading networks
 
-#### chart for connection errors from crawl.connect()
-- numbers can be used to represent upper bound size of the network, i.e. including all offline nodes
-
 #### 60-day chart aggregation
 - aggregate from 24-hour charts instead of parsing actual snapshots
 - add transactions and blocks propagation chart
+
+#### chart for connection errors from crawl.connect()
+- numbers can be used to represent upper bound size of the network, i.e. including all offline nodes
 
 #### validate timing for captured inv messages
 - periodically check subset against blockchain.info, e.g. https://blockchain.info/inv/1c2a0c3741674ef2504ac4c22e89b66e27ea2d0ca2b05236cff69b2293e8d850
@@ -113,3 +110,6 @@
 #### forensic
 - use tcpflow to archive all TCP streams
   - http://simson.net/ref/2013/2013-12-05_tcpflow-and-BE-update.pdf
+
+#### incentivization
+- option for nodes to register donation address (incentive for running nodes)
