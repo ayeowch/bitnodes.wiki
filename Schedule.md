@@ -68,7 +68,7 @@
 
 #### 13. crawl.py (2014-05-13) (1 day) (done)
 - handle incoming messages and respond to ping
-- issue reported in https://github.com/bitcoin/bitcoin/pull/2784#issuecomment-42767220 (credit: Pieter Wuille)
+- issue reported in https://github.com/bitcoin/bitcoin/pull/2784#issuecomment-42767220
 
 #### 14. capture inv with tcpdump (2014-05-16 - 2014-05-18) (3 days) (done)
 - to improve timestamp accuracy on arrival of an inv message from all reachable nodes
