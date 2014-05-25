@@ -80,22 +80,27 @@
 - to reduce data points for faster chart rendering
 - aggregate (mean) 5-minute snapshots into a single 30-minute data point
 
-#### 16. add transactions and blocks propagation chart
-- sample first 1000 announcements for each tx/block inv
+#### 16. add transactions and blocks propagation chart (2014-05-24 - 2014-05-25) (2 days) (done)
+- sample first half of the announcements for each tx/block inv
 - show 25/50/75-percentile count of nodes receiving a single inv
+- https://getaddr.bitnodes.io/dashboard/#transactions-and-blocks-propagation
 
 #### Misc. Tasks
 
 #### chart for synced nodes
 - nodes with latest block
 
+#### node ownership
+- email alert to notify owner when nodes becomes unreachable
+- enable detailed network stats for nodes with known owners
+
 #### add ASN chart
+- show leading networks
 
 #### chart for connection errors from crawl.connect()
 - numbers can be used to represent upper bound size of the network, i.e. including all offline nodes
 
-#### node ownership
-- email alert to notify owner when nodes becomes unreachable
+#### incentivization
 - option for nodes to register donation address (incentive for running nodes)
 
 #### validate timing for captured inv messages
