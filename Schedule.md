@@ -82,7 +82,7 @@
 - aggregate (mean) 5-minute snapshots into a single 30-minute data point
 
 #### 16. transactions and blocks propagation chart (2014-05-25) (1 day) (done)
-- sample first half of the announcements for each tx/block inv
+- sample announcements from all reachable nodes for each tx/block inv
 - show 25/50/75-percentile count of nodes receiving a single inv
 - https://getaddr.bitnodes.io/dashboard/#transactions-and-blocks-propagation
 
