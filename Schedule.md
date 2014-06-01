@@ -88,6 +88,9 @@
 
 #### Misc. Tasks
 
+#### crawl.py/ping.py
+- cooperative crawl/ping, i.e. skip new connection to currently reachable nodes in crawl.py and issue getaddr periodically in ping.py
+
 #### node ownership
 - send email to notify owner when nodes becomes unreachable
 - enable detailed network stats for nodes with known owners
