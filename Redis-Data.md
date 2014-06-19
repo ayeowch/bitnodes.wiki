@@ -6,7 +6,7 @@
 
     start_height                value = HEIGHT
 
-    start_height:ADDRESS-PORT   value = HEIGHT
+    start_height:ADDRESS-PORT   value = HEIGHT (1 day TTL)
 
     elapsed                     value = ELAPSED (seconds)
 
@@ -14,9 +14,6 @@
     pending                     values = [(ADDRESS, PORT), ..]
 
 #### ping.py
-    [KEY]
-    start_height:ADDRESS-PORT   value = HEIGHT (1 hour TTL)
-
     [SET]
     reachable                   values = [(ADDRESS, PORT, START_HEIGHT), ..]
 
