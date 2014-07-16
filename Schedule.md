@@ -86,17 +86,16 @@
 - show 25/50/75-percentile count of nodes receiving a single inv
 - https://getaddr.bitnodes.io/dashboard/#transactions-and-blocks-propagation
 
-#### Misc. Tasks
+#### [Q3] June 1, 2014 - August 31, 2014
 
-#### crawl.py/ping.py
-- cooperative crawl/ping, i.e. skip new connection to currently reachable nodes in crawl.py and issue getaddr periodically in ping.py
+#### 17. block height chart
+- show distribution of block heights across the network
+
+#### Misc. Tasks
 
 #### node ownership
 - send email to notify owner when nodes becomes unreachable
 - enable detailed network stats for nodes with known owners
-
-#### block height chart
-- show distribution of block heights across the network
 
 #### add ASN chart
 - show leading networks
@@ -104,6 +103,12 @@
 #### 60-day chart aggregation
 - aggregate from 24-hour charts instead of parsing actual snapshots
 - add transactions and blocks propagation chart
+
+#### seeder stats page
+- add public page to show usage of the DNS seeder at getaddr.bitnodes.io
+
+#### crawl.py/ping.py
+- cooperative crawl/ping, i.e. skip new connection to currently reachable nodes in crawl.py and issue getaddr periodically in ping.py
 
 #### chart for connection errors from crawl.connect()
 - numbers can be used to represent upper bound size of the network, i.e. including all offline nodes
