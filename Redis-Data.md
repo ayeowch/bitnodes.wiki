@@ -4,9 +4,9 @@
                                     field = 'state'
                                     value = '', 'up'
 
-    start_height                value = HEIGHT
+    height                      value = HEIGHT
 
-    start_height:ADDRESS-PORT   value = HEIGHT (1 day TTL)
+    height:ADDRESS-PORT         value = HEIGHT (1 day TTL)
 
     elapsed                     value = ELAPSED (seconds)
 
@@ -15,7 +15,7 @@
 
 #### ping.py
     [SET]
-    reachable                   values = [(ADDRESS, PORT, START_HEIGHT), ..]
+    reachable                   values = [(ADDRESS, PORT, HEIGHT), ..]
 
     open                        values = [(ADDRESS, PORT), ..]
 
@@ -48,42 +48,6 @@
     t:m:timestamp               score value
                                     score = TICK (epoch in seconds)
                                     value = TICK:TIMESTAMP
-
-    t:m:nodes                   score value
-                                    score = TICK (epoch in seconds)
-                                    value = TICK:NODES
-
-    t:m:ipv4                    score value
-                                    score = TICK (epoch in seconds)
-                                    value = TICK:NODES
-
-    t:m:ipv6                    score value
-                                    score = TICK (epoch in seconds)
-                                    value = TICK:NODES
-
-    t:m:user_agent:USER_AGENT   score value
-                                    score = TICK (epoch in seconds)
-                                    value = TICK:NODES
-
-    t:m:country:COUNTRY         score value
-                                    score = TICK (epoch in seconds)
-                                    value = TICK:NODES
-
-    t:m:coordinate:COORDINATE   score value
-                                    score = TICK (epoch in seconds)
-                                    value = TICK:NODES
-
-    t:m:org:ORG                 score value
-                                    score = TICK (epoch in seconds)
-                                    value = TICK:NODES
-
-    t:m:join                    score value
-                                    score = TICK (epoch in seconds)
-                                    value = TICK:NODES
-
-    t:m:leave                   score value
-                                    score = TICK (epoch in seconds)
-                                    value = TICK:NODES
 
     [CHANNEL]
     chart                       value = TICK (epoch in seconds)
