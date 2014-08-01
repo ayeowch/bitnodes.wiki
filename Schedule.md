@@ -90,6 +90,7 @@
 
 #### 17. block height chart (2014-08-02) (1 day) (done)
 - show distribution of block heights across the network
+- https://getaddr.bitnodes.io/dashboard/#block-heights
 
 #### 18. node ownership
 - send email to notify owner when nodes becomes unreachable
