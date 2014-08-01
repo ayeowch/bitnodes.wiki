@@ -88,14 +88,14 @@
 
 #### [Q3] June 1, 2014 - August 31, 2014
 
-#### 17. block height chart
+#### 17. block height chart (2014-08-02) (1 day) (done)
 - show distribution of block heights across the network
 
-#### Misc. Tasks
-
-#### node ownership
+#### 18. node ownership
 - send email to notify owner when nodes becomes unreachable
 - enable detailed network stats for nodes with known owners
+
+#### Misc. Tasks
 
 #### add ASN chart
 - show leading networks
