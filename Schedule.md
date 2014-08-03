@@ -92,18 +92,22 @@
 - show distribution of block heights across the network
 - https://getaddr.bitnodes.io/dashboard/#block-heights
 
-#### 18. node ownership
+#### 18. snapshot navigation
+- add previous/next snapshot navigation
+- move nodes summary (currently shown in latest snapshot section) into nodes listing page
+
+#### 19. node ownership
 - send email to notify owner when nodes becomes unreachable
 - enable detailed network stats for nodes with known owners
+
+#### 20. 60-day chart aggregation
+- aggregate from 24-hour charts instead of parsing actual snapshots
+- add transactions and blocks propagation chart
 
 #### Misc. Tasks
 
 #### add ASN chart
 - show leading networks
-
-#### 60-day chart aggregation
-- aggregate from 24-hour charts instead of parsing actual snapshots
-- add transactions and blocks propagation chart
 
 #### seeder stats page
 - add public page to show usage of the DNS seeder at getaddr.bitnodes.io
