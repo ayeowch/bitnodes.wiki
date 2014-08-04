@@ -92,7 +92,7 @@
 - show distribution of block heights across the network
 - https://getaddr.bitnodes.io/dashboard/#block-heights
 
-#### 18. snapshot navigation
+#### 18. snapshot navigation (2014-08-03 - 2014-08-04) (2 days) (done)
 - add previous/next snapshot navigation
 - move nodes summary (currently shown in latest snapshot section) into nodes listing page
 
