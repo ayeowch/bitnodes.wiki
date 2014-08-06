@@ -42,6 +42,6 @@
 
 #### pcap.py
     [SORTED SET]
-    inv:TYPE:HASH               score values (5 hours TTL)
+    inv:TYPE:HASH               score values (3 hours TTL)
                                     score = TIMESTAMP (epoch in milliseconds)
                                     values = [(ADDRESS, PORT), ..]
