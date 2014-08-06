@@ -187,7 +187,7 @@
         #save 60 10000
         requirepass [PASSWORD]
         maxclients 50000
-        maxmemory 32212254720
+        maxmemory 21474836480
         maxmemory-policy volatile-ttl
         appendfsync no
         activerehashing no
