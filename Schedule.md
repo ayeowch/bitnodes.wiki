@@ -96,15 +96,17 @@
 - add previous/next snapshot navigation
 - move nodes summary (currently shown in latest snapshot section) into nodes listing page
 
-#### 19. node ownership
+#### 19. 60-day chart aggregation (2014-08-05 - 2014-08-07) (3 days) (done)
+- aggregate from 24-hour charts instead of parsing actual snapshots
+
+#### 20. node ownership
 - send email to notify owner when nodes becomes unreachable
 - enable detailed network stats for nodes with known owners
 
-#### 20. 60-day chart aggregation
-- aggregate from 24-hour charts instead of parsing actual snapshots
-- add transactions and blocks propagation chart
-
 #### Misc. Tasks
+
+#### 60-day chart
+- add transactions and blocks propagation chart
 
 #### add ASN chart
 - show leading networks
