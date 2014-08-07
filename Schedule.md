@@ -129,3 +129,6 @@
 
 #### incentivization
 - option for nodes to register donation address (incentive for running nodes)
+
+#### sybil attack detection
+- see similar report at https://lists.torproject.org/pipermail/tor-consensus-health/2014-January/004134.html
