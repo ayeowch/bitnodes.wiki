@@ -123,12 +123,15 @@
 #### validate timing for captured inv messages
 - periodically check subset against blockchain.info, e.g. https://blockchain.info/inv/1c2a0c3741674ef2504ac4c22e89b66e27ea2d0ca2b05236cff69b2293e8d850
 
+#### sybil attack detection
+- see similar report at https://lists.torproject.org/pipermail/tor-consensus-health/2014-January/004134.html
+
+#### node degree
+- see http://arxiv.org/abs/1405.7418 (section 9.2)
+
 #### forensic
 - use tcpflow to archive all TCP streams
   - http://simson.net/ref/2013/2013-12-05_tcpflow-and-BE-update.pdf
 
 #### incentivization
 - option for nodes to register donation address (incentive for running nodes)
-
-#### sybil attack detection
-- see similar report at https://lists.torproject.org/pipermail/tor-consensus-health/2014-January/004134.html
