@@ -201,8 +201,8 @@
     cd; wget --no-check-certificate https://pypi.python.org/packages/source/g/greenlet/greenlet-0.4.2.zip
     unzip greenlet-0.4.2.zip; cd greenlet-0.4.2; python setup.py build; sudo python setup.py install
 
-    cd; wget --no-check-certificate https://pypi.python.org/packages/source/r/redis/redis-2.9.1.tar.gz
-    tar xzf redis-2.9.1.tar.gz; cd redis-2.9.1; python setup.py build; sudo python setup.py install
+    cd; wget --no-check-certificate https://pypi.python.org/packages/source/r/redis/redis-2.10.1.tar.gz
+    tar xzf redis-2.10.1.tar.gz; cd redis-2.10.1; python setup.py build; sudo python setup.py install
 
     cd; wget --no-check-certificate https://pypi.python.org/packages/source/p/pygeoip/pygeoip-0.3.1.tar.gz
     tar xzf pygeoip-0.3.1.tar.gz; cd pygeoip-0.3.1; python setup.py build; sudo python setup.py install
