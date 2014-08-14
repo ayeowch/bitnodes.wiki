@@ -99,14 +99,16 @@
 #### 19. 60-day chart aggregation (2014-08-05 - 2014-08-07) (3 days) (done)
 - aggregate from 24-hour charts instead of parsing actual snapshots
 
-#### 20. node ownership
-- send email to notify owner when nodes becomes unreachable
-- enable detailed network stats for nodes with known owners
+#### 20. node status and alert activation (2014-08-11 - 2014-08-14) (4 days) (done)
+- send alert to associated emails when node becomes unreachable
 
 #### Misc. Tasks
 
 #### 60-day chart
 - add transactions and blocks propagation chart
+
+#### node status
+- 90-day uptime report
 
 #### add ASN chart
 - show leading networks
