@@ -13,11 +13,6 @@
     [SET]
     pending                     values = [(ADDRESS, PORT), ..]
 
-    [SORTED SET]
-    peers                       score values
-                                    score = TIMESTAMP (epoch in seconds)
-                                    values = [(ADDRESS, PORT), ..]
-
 #### ping.py
     [SET]
     reachable                   values = [(ADDRESS, PORT, HEIGHT), ..]
