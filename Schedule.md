@@ -102,6 +102,9 @@
 #### 20. node status and alert activation (2014-08-11 - 2014-08-14) (4 days) (done)
 - send alert to associated emails when node becomes unreachable
 
+#### 21. network map (2014-08-15 - 2014-08-28) (14 days) (done)
+- visualize nodes distribution by ASN
+
 #### Misc. Tasks
 
 #### 60-day chart
