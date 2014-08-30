@@ -113,6 +113,9 @@
 #### node status
 - 90-day uptime report
 
+#### add latency chart
+- use response (pong) time for ping request
+
 #### add ASN chart
 - show leading networks
 
