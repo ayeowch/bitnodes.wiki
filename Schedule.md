@@ -104,6 +104,7 @@
 
 #### 21. network map (2014-08-15 - 2014-08-28) (14 days) (done)
 - visualize nodes distribution by ASN
+- https://getaddr.bitnodes.io/nodes/network-map/
 
 #### Misc. Tasks
 
