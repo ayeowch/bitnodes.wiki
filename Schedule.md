@@ -124,7 +124,7 @@
 #### Misc. Tasks
 
 #### archival
-- periodically export raw snapshots from export directory to external storage
+- periodically export raw snapshots from export directory to external storage, http://www.tarsnap.com/
 - 2MB per snapshot x 288 snapshots per day = 576MB per day = 205GB per year
 
 #### sybil attack detection
