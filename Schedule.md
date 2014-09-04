@@ -123,6 +123,10 @@
 
 #### Misc. Tasks
 
+#### archival
+- periodically export raw snapshots from export directory to external storage
+- 2MB per snapshot x 288 snapshots per day = 576MB per day = 205GB per year
+
 #### sybil attack detection
 - add new chart series to track reachable nodes from crawl.py
 - see similar report at https://lists.torproject.org/pipermail/tor-consensus-health/2014-January/004134.html
