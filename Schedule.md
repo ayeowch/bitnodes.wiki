@@ -112,6 +112,7 @@
 - add transactions and blocks propagation chart
 
 #### node status
+- activate tracking of sync status if node is behind the consensus block
 - 90-day uptime report
 
 #### add latency chart
