@@ -106,35 +106,35 @@
 - visualize nodes distribution by ASN
 - https://getaddr.bitnodes.io/nodes/network-map/
 
-#### Misc. Tasks
+#### [Q4] Sep 1, 2014 - Nov 30, 2014
 
-#### 60-day chart
-- add transactions and blocks propagation chart
-
-#### node status
+#### 22. node status
 - activate tracking of sync status if node is behind the consensus block
 - 90-day uptime report
 
-#### add latency chart
+#### 23. 60-day chart
+- add transactions and blocks propagation chart
+
+#### 24. add latency chart
 - use response (pong) time for ping request
 
-#### add ASN chart
+#### 25. add ASN chart
 - show leading networks
+
+#### Misc. Tasks
+
+#### sybil attack detection
+- add new chart series to track reachable nodes from crawl.py
+- see similar report at https://lists.torproject.org/pipermail/tor-consensus-health/2014-January/004134.html
 
 #### seeder stats page
 - add public page to show usage of the DNS seeder at getaddr.bitnodes.io
-
-#### crawl.py/ping.py
-- cooperative crawl/ping, i.e. skip new connection to currently reachable nodes in crawl.py and issue getaddr periodically in ping.py
 
 #### chart for connection errors from crawl.connect()
 - numbers can be used to represent upper bound size of the network, i.e. including all offline nodes
 
 #### validate timing for captured inv messages
 - periodically check subset against blockchain.info, e.g. https://blockchain.info/inv/1c2a0c3741674ef2504ac4c22e89b66e27ea2d0ca2b05236cff69b2293e8d850
-
-#### sybil attack detection
-- see similar report at https://lists.torproject.org/pipermail/tor-consensus-health/2014-January/004134.html
 
 #### node degree
 - see http://arxiv.org/abs/1405.7418 (section 9.2)
