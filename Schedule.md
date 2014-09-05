@@ -115,9 +115,8 @@
 - daily export of raw snapshots from export directory to external storage, http://www.tarsnap.com/
 - 2MB per snapshot x 288 snapshots per day = 576MB per day = 205GB per year uncompressed
 
-#### 24. node status
+#### 24. node status (2014-09-05) (1 day) (done)
 - activate tracking of sync status if node is behind the consensus block
-- 90-day uptime report
 
 #### 25. 60-day chart
 - add transactions and blocks propagation chart
@@ -129,6 +128,9 @@
 - show leading networks
 
 #### Misc. Tasks
+
+#### node status
+- 90-day uptime report
 
 #### sybil attack detection
 - add new chart series to track reachable nodes from crawl.py
