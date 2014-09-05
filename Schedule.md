@@ -108,24 +108,27 @@
 
 #### [Q4] Sep 1, 2014 - Nov 30, 2014
 
-#### 22. node status
+#### 22. filter unknown value for country/org/asn (2014-09-04) (1 day) (done)
+- https://getaddr.bitnodes.io/nodes/?q=unknown-org
+
+#### 23. archival (2014-09-05) (1 day) (done)
+- daily export of raw snapshots from export directory to external storage, http://www.tarsnap.com/
+- 2MB per snapshot x 288 snapshots per day = 576MB per day = 205GB per year uncompressed
+
+#### 24. node status
 - activate tracking of sync status if node is behind the consensus block
 - 90-day uptime report
 
-#### 23. 60-day chart
+#### 25. 60-day chart
 - add transactions and blocks propagation chart
 
-#### 24. add latency chart
+#### 26. add latency chart
 - use response (pong) time for ping request
 
-#### 25. add ASN chart
+#### 27. add ASN chart
 - show leading networks
 
 #### Misc. Tasks
-
-#### archival
-- periodically export raw snapshots from export directory to external storage, http://www.tarsnap.com/
-- 2MB per snapshot x 288 snapshots per day = 576MB per day = 205GB per year
 
 #### sybil attack detection
 - add new chart series to track reachable nodes from crawl.py
