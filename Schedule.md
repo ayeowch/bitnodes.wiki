@@ -114,6 +114,7 @@
 #### 23. archival (2014-09-05) (1 day) (done)
 - daily export of raw snapshots from export directory to external storage, http://www.tarsnap.com/
 - 2MB per snapshot x 288 snapshots per day = 576MB per day = 205GB per year uncompressed
+- 3 years retention
 
 #### 24. node status (2014-09-05) (1 day) (done)
 - activate tracking of sync status if node is behind the consensus block
