@@ -148,6 +148,10 @@
 ##### seeder stats page
 - add public page to show usage of the DNS seeder at getaddr.bitnodes.io
 
+#### seed.bitnodes.io zonefile
+- sign zonefile with dnssec
+- verify seed.bitnodes.io externally http://dnssec-debugger.verisignlabs.com/
+
 ##### chart for connection errors from crawl.connect()
 - numbers can be used to represent upper bound size of the network, i.e. including all offline nodes
 
