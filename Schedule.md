@@ -14,152 +14,152 @@
 
 #### [Q1] Dec 1, 2013 - Feb 28, 2014
 
-#### 1. crawl.py (2013-11-24 - 2013-12-07) (2 weeks) (done)
+##### 1. crawl.py (2013-11-24 - 2013-12-07) (2 weeks) (done)
 - second generation Bitcoin network crawler
 - switch to greenlets
 - switch to redis store
 - connect to nodes concurrently checking version response
 
-#### 2. ipv6 (2013-12-15) (1 day) (done)
+##### 2. ipv6 (2013-12-15) (1 day) (done)
 - add ipv6 support for crawl.py (update protocol.py)
 
-#### 3. persistent connection (2013-12-08 - 2013-12-28) (3 weeks) (done)
+##### 3. persistent connection (2013-12-08 - 2013-12-28) (3 weeks) (done)
 - maintain open connection to reachable nodes
 
-#### 4. host (2013-12-30) (1 day) (done)
+##### 4. host (2013-12-30) (1 day) (done)
 - provision host for crawler
 - provision host for chart
 
-#### 5. chart (2013-12-31 - 2014-01-27) (4 weeks) (done)
+##### 5. chart (2013-12-31 - 2014-01-27) (4 weeks) (done)
 - new public dashboard: http://crawl-88-198-62-174.bitnodes.io/ (to replace getaddr.bitnodes.io)
 - provision new host for public site
 - 24 hours live graph of nodes count
 - country growth chart
 - user agent growth chart
 
-#### 6. map (2014-02-03 - 2014-02-16) (2 weeks) (done)
+##### 6. map (2014-02-03 - 2014-02-16) (2 weeks) (done)
 - show concentration at city level on the world map
 
-#### 7. update getaddr.bitnodes.io (2014-02-22 - 2014-02-22) (1 day) (done)
+##### 7. update getaddr.bitnodes.io (2014-02-22 - 2014-02-22) (1 day) (done)
 - resolve getaddr.bitnodes.io to new server with real-time crawl data
 
 #### [Q2] Mar 1, 2014 - May 31, 2014
 
-#### 8. seed.bitnodes.io (2014-03-01 - 2014-03-07) (1 week) (done)
+##### 8. seed.bitnodes.io (2014-03-01 - 2014-03-07) (1 week) (done)
 - provision new DNS seeder and publish long running nodes (A and AAAA records) using data from live crawl
   - pending pull request: https://github.com/bitcoin/bitcoin/pull/3875
 - reference pull request: https://github.com/bitcoin/bitcoin/pull/3481
 - uptime report: http://bitcoinstats.com/network/dns-servers/ (credit: Christian Decker)
 
-#### 9. 30-day and 90-day chart (2014-03-09 - 2014-03-22) (2 weeks) (done)
+##### 9. 30-day and 90-day chart (2014-03-09 - 2014-03-22) (2 weeks) (done)
 - use average hits from daily chart
   - http://getaddr.bitnodes.io/dashboard/chart/?days=30
 
-#### 10. annotate chart (2014-04-04 - 2014-04-06) (3 days) (done)
+##### 10. annotate chart (2014-04-04 - 2014-04-06) (3 days) (done)
 - show status message on 24-hour chart, e.g. server maintenance or crawler restart
 
-#### 11. advanced stats (2014-04-19 - 2014-05-04) (16 days) (done)
+##### 11. advanced stats (2014-04-19 - 2014-05-04) (16 days) (done)
 - capture unique inv messages
 - calculate block and transaction propagation time
   - http://homepages.gsd.inesc-id.pt/~ler/docencia/rcs1213/papers/P2P2013_041.pdf
 
-#### 12. add master/slave support (2014-05-05 - 2014-05-09) (5 days) (done)
+##### 12. add master/slave support (2014-05-05 - 2014-05-09) (5 days) (done)
 - add support to launch crawl.py and ping.py in master/slave processes
 
-#### 13. crawl.py (2014-05-13) (1 day) (done)
+##### 13. crawl.py (2014-05-13) (1 day) (done)
 - handle incoming messages and respond to ping
 - issue reported in https://github.com/bitcoin/bitcoin/pull/2784#issuecomment-42767220
 
-#### 14. capture inv with tcpdump (2014-05-16 - 2014-05-18) (3 days) (done)
+##### 14. capture inv with tcpdump (2014-05-16 - 2014-05-18) (3 days) (done)
 - to improve timestamp accuracy on arrival of an inv message from all reachable nodes
 - e.g. sudo tcpdump -i eth0 -w %s.pcap -v -n -G 60 -B 65536
   - rotate TIMESTAMP.pcap every 60 seconds
   - 65MB capture buffer
 - cache captured inv messages in redis
 
-#### 15. normalize 24-hour chart (2014-05-24) (1 day) (done)
+##### 15. normalize 24-hour chart (2014-05-24) (1 day) (done)
 - to reduce data points for faster chart rendering
 - aggregate (mean) 5-minute snapshots into a single 30-minute data point
 
-#### 16. transactions and blocks propagation chart (2014-05-25) (1 day) (done)
+##### 16. transactions and blocks propagation chart (2014-05-25) (1 day) (done)
 - sample announcements from all reachable nodes for each tx/block inv
 - show 25/50/75-percentile count of nodes receiving a single inv
 - https://getaddr.bitnodes.io/dashboard/#transactions-and-blocks-propagation
 
 #### [Q3] June 1, 2014 - August 31, 2014
 
-#### 17. block height chart (2014-08-02) (1 day) (done)
+##### 17. block height chart (2014-08-02) (1 day) (done)
 - show distribution of block heights across the network
 - https://getaddr.bitnodes.io/dashboard/#block-heights
 
-#### 18. snapshot navigation (2014-08-03 - 2014-08-04) (2 days) (done)
+##### 18. snapshot navigation (2014-08-03 - 2014-08-04) (2 days) (done)
 - add previous/next snapshot navigation
 - move nodes summary (currently shown in latest snapshot section) into nodes listing page
 
-#### 19. 60-day chart aggregation (2014-08-05 - 2014-08-07) (3 days) (done)
+##### 19. 60-day chart aggregation (2014-08-05 - 2014-08-07) (3 days) (done)
 - aggregate from 24-hour charts instead of parsing actual snapshots
 
-#### 20. node status and alert activation (2014-08-11 - 2014-08-14) (4 days) (done)
+##### 20. node status and alert activation (2014-08-11 - 2014-08-14) (4 days) (done)
 - send alert to associated emails when node becomes unreachable
 
-#### 21. network map (2014-08-15 - 2014-08-28) (14 days) (done)
+##### 21. network map (2014-08-15 - 2014-08-28) (14 days) (done)
 - visualize nodes distribution by ASN
 - https://getaddr.bitnodes.io/nodes/network-map/
 
 #### [Q4] Sep 1, 2014 - Nov 30, 2014
 
-#### 22. filter unknown value for country/org/asn (2014-09-04) (1 day) (done)
+##### 22. filter unknown value for country/org/asn (2014-09-04) (1 day) (done)
 - https://getaddr.bitnodes.io/nodes/?q=unknown-org
 
-#### 23. archival (2014-09-05) (1 day) (done)
+##### 23. archival (2014-09-05) (1 day) (done)
 - daily export of raw snapshots from export directory to external storage, http://www.tarsnap.com/
 - 2MB per snapshot x 288 snapshots per day = 576MB per day = 205GB per year uncompressed
 - 3 years retention
 
-#### 24. node status (2014-09-05) (1 day) (done)
+##### 24. node status (2014-09-05) (1 day) (done)
 - activate tracking of sync status if node is behind the consensus block
 
-#### 25. 60-day chart
+##### 25. 60-day chart
 - add transactions and blocks propagation chart
 
-#### 26. add latency chart
+##### 26. add latency chart
 - use response (pong) time for ping request
 
-#### 27. add ASN chart
+##### 27. add ASN chart
 - show leading networks
 
-#### Misc. Tasks
+#### Open Tasks
 
-#### api endpoints
+##### api endpoints
 - nodes/snapshots
 - node
 - invs
 
-#### 90-day charts
+##### 90-day charts
 - replace 60-day charts with 90-day charts
 
-#### node status
+##### node status
 - 90-day uptime report
 
-#### sybil attack detection
+##### sybil attack detection
 - add new chart series to track reachable nodes from crawl.py
 - see similar report at https://lists.torproject.org/pipermail/tor-consensus-health/2014-January/004134.html
 
-#### seeder stats page
+##### seeder stats page
 - add public page to show usage of the DNS seeder at getaddr.bitnodes.io
 
-#### chart for connection errors from crawl.connect()
+##### chart for connection errors from crawl.connect()
 - numbers can be used to represent upper bound size of the network, i.e. including all offline nodes
 
-#### validate timing for captured inv messages
+##### validate timing for captured inv messages
 - periodically check subset against blockchain.info, e.g. https://blockchain.info/inv/1c2a0c3741674ef2504ac4c22e89b66e27ea2d0ca2b05236cff69b2293e8d850
 
-#### node degree
+##### node degree
 - see http://arxiv.org/abs/1405.7418 (section 9.2)
 
-#### forensic
+##### forensic
 - use tcpflow to archive all TCP streams
   - http://simson.net/ref/2013/2013-12-05_tcpflow-and-BE-update.pdf
 
-#### incentivization
+##### incentivization
 - option for nodes to register donation address (incentive for running nodes)
