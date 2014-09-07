@@ -148,8 +148,9 @@
 ##### seeder stats page
 - add public page to show usage of the DNS seeder at getaddr.bitnodes.io
 
-##### seed.bitnodes.io dnssec enabled zonefile
-- see http://whyscream.net/wiki/index.php/Dnssec_howto_with_NSD_and_ldns on signing zonefile
+##### enable dnssec for seed.bitnodes.io zonefile
+- signing zonefile
+  - http://whyscream.net/wiki/index.php/Dnssec_howto_with_NSD_and_ldns
 - verify seed.bitnodes.io externally at http://dnssec-debugger.verisignlabs.com/
 
 ##### chart for connection errors from crawl.connect()
