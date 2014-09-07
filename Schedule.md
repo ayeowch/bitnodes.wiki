@@ -148,7 +148,7 @@
 ##### seeder stats page
 - add public page to show usage of the DNS seeder at getaddr.bitnodes.io
 
-#### seed.bitnodes.io zonefile
+##### seed.bitnodes.io zonefile
 - sign zonefile with dnssec
 - verify seed.bitnodes.io externally http://dnssec-debugger.verisignlabs.com/
 
