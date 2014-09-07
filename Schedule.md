@@ -135,6 +135,9 @@
 - node
 - invs
 
+#### 90-day charts
+- replace 60-day charts with 90-day charts
+
 #### node status
 - 90-day uptime report
 
