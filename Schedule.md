@@ -130,6 +130,11 @@
 
 #### Misc. Tasks
 
+#### api endpoints
+- nodes/snapshots
+- node
+- invs
+
 #### node status
 - 90-day uptime report
 
