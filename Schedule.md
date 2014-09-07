@@ -1,8 +1,8 @@
 #### 2013/14
-- [[Q1] Dec 1, 2013 - Feb 28, 2014](#q1-dec-1-2013---feb-28-2014)
-- [[Q2] Mar 1, 2014 - May 31, 2014](#q2-mar-1-2014---may-31-2014)
-- [[Q3] Jun 1, 2014 - Aug 31, 2014](#q3-jun-1-2014---aug-31-2014)
-- [[Q4] Sep 1, 2014 - Nov 30, 2014](#q4-sep-1-2014---nov-30-2014)
+- [[Q1] Dec 1, 2013 - Feb 28, 2014](#q1-december-1-2013---february-28-2014)
+- [[Q2] Mar 1, 2014 - May 31, 2014](#q2-march-1-2014---may-31-2014)
+- [[Q3] Jun 1, 2014 - Aug 31, 2014](#q3-june-1-2014---august-31-2014)
+- [[Q4] Sep 1, 2014 - Nov 30, 2014](#q4-september-1-2014---november-30-2014)
 
 #### 2014/15
 - [Q1] Dec 1, 2014 - Feb 28, 2015
@@ -12,7 +12,7 @@
 
 #### Scheduled Tasks
 
-#### [Q1] Dec 1, 2013 - Feb 28, 2014
+#### [Q1] December 1, 2013 - February 28, 2014
 
 ##### 1. crawl.py (2013-11-24 - 2013-12-07) (2 weeks) (done)
 - second generation Bitcoin network crawler
@@ -43,7 +43,7 @@
 ##### 7. update getaddr.bitnodes.io (2014-02-22 - 2014-02-22) (1 day) (done)
 - resolve getaddr.bitnodes.io to new server with real-time crawl data
 
-#### [Q2] Mar 1, 2014 - May 31, 2014
+#### [Q2] March 1, 2014 - May 31, 2014
 
 ##### 1. seed.bitnodes.io (2014-03-01 - 2014-03-07) (1 week) (done)
 - provision new DNS seeder and publish long running nodes (A and AAAA records) using data from live crawl
@@ -86,7 +86,7 @@
 - show 25/50/75-percentile count of nodes receiving a single inv
 - https://getaddr.bitnodes.io/dashboard/#transactions-and-blocks-propagation
 
-#### [Q3] Jun 1, 2014 - Aug 31, 2014
+#### [Q3] June 1, 2014 - August 31, 2014
 
 ##### 1. block height chart (2014-08-02) (1 day) (done)
 - show distribution of block heights across the network
@@ -106,7 +106,7 @@
 - visualize nodes distribution by ASN
 - https://getaddr.bitnodes.io/nodes/network-map/
 
-#### [Q4] Sep 1, 2014 - Nov 30, 2014
+#### [Q4] September 1, 2014 - November 30, 2014
 
 ##### 1. filter unknown value for country/org/asn (2014-09-04) (1 day) (done)
 - https://getaddr.bitnodes.io/nodes/?q=unknown-org
