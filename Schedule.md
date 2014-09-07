@@ -86,7 +86,7 @@
 - show 25/50/75-percentile count of nodes receiving a single inv
 - https://getaddr.bitnodes.io/dashboard/#transactions-and-blocks-propagation
 
-#### [Q3] June 1, 2014 - August 31, 2014
+#### [Q3] Jun 1, 2014 - Aug 31, 2014
 
 ##### 1. block height chart (2014-08-02) (1 day) (done)
 - show distribution of block heights across the network
