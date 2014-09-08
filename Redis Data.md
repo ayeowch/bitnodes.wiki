@@ -17,7 +17,7 @@
     [KEY]
     ping:ADDRESS-PORT:NONCE     field value (1 hour TTL)
                                     field = 'ping'
-                                    value = TIMESTAMP
+                                    value = TIMESTAMP (epoch in milliseconds)
 
     [SET]
     reachable                   values = [(ADDRESS, PORT, HEIGHT), ..]
@@ -49,7 +49,7 @@
     [KEY]
     ping:ADDRESS-PORT:NONCE     field value (key must already exist, i.e. created by ping.py)
                                     field = 'pong'
-                                    value = TIMESTAMP
+                                    value = TIMESTAMP (epoch in milliseconds)
 
     [SORTED SET]
     inv:TYPE:HASH               score values (3 hours TTL)
