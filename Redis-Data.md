@@ -14,10 +14,8 @@
     pending                     values = [(ADDRESS, PORT), ..]
 
 #### ping.py
-    [KEY]
-    ping:ADDRESS-PORT:NONCE     field value (1 hour TTL)
-                                    field = 'ping'
-                                    value = TIMESTAMP (epoch in milliseconds)
+    [LIST]
+    ping:ADDRESS-PORT:NONCE     value = TIMESTAMP (epoch for ping in milliseconds, 1 hour TTL)
 
     [SET]
     reachable                   values = [(ADDRESS, PORT, HEIGHT), ..]
@@ -47,14 +45,12 @@
 
 #### pcap.py
     [KEY]
-    ping:ADDRESS-PORT:NONCE     field value (key must already exist, i.e. created by ping.py)
-                                    field = 'pong'
-                                    value = TIMESTAMP (epoch in milliseconds)
+    rinv:TYPE:HASH              value = TIMESTAMP (epoch in milliseconds)
+
+    [LIST]
+    ping:ADDRESS-PORT:NONCE     value = TIMESTAMP (epoch for pong in milliseconds, key must already exist)
 
     [SORTED SET]
     inv:TYPE:HASH               score values (3 hours TTL)
                                     score = TIMESTAMP (epoch in milliseconds)
                                     values = [(ADDRESS, PORT), ..]
-
-    [KEY]
-    rinv:TYPE:HASH              value = TIMESTAMP (epoch in milliseconds)
