@@ -15,9 +15,11 @@
 
 #### ping.py
     [LIST]
-    ping:ADDRESS-PORT:NONCE     value = TIMESTAMP (epoch for ping in milliseconds, 1 hour TTL)
+    ping:ADDRESS-PORT:NONCE     value = TIMESTAMP (epoch for ping in milliseconds, 3 hours TTL)
 
     [SET]
+    ping:ADDRESS-PORT           values = [NONCE, ..] (3 hours TTL)
+
     reachable                   values = [(ADDRESS, PORT, HEIGHT), ..]
 
     open                        values = [(ADDRESS, PORT), ..]
