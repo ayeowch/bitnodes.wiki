@@ -132,6 +132,7 @@
 
 ##### pcap.py
 - parse messages from tcp streams instead of packets to include messages from out-of-order tcp packets
+- see http://simson.net/ref/2013/tcpflow.pdf
 
 ##### api endpoints
 - nodes/snapshots
