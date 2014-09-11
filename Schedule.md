@@ -123,8 +123,8 @@
 - latency (in ms) is calculated based on 3 best RTT (pong - ping) for a reachable node in the past 3 hours
 
 ##### 5. handle tcp streams in pcap.py (2014-09-09 - 2014-09-11) (3 days) (done)
-- parse messages from tcp streams instead of packets to include messages from out-of-order tcp packets
-- to recover previously missing pongs from btcd
+- extract messages from TCP streams instead of individual packets to include messages from out-of-order packets
+- to recover previously missing pongs from [btcd](https://getaddr.bitnodes.io/nodes/?q=btcwire)
 
 ##### 6. 60-day chart
 - add transactions and blocks propagation chart
