@@ -122,17 +122,17 @@
 ##### 4. add latency information (2014-09-08 - 2014-09-09) (2 days) (done)
 - latency (in ms) is calculated based on 3 best RTT (pong - ping) for a reachable node in the past 3 hours
 
-##### 5. 60-day chart
+##### 5. handle tcp streams in pcap.py (2014-09-09 - 2014-09-11) (3 days) (done)
+- parse messages from tcp streams instead of packets to include messages from out-of-order tcp packets
+- to recover previously missing pongs from btcd
+
+##### 6. 60-day chart
 - add transactions and blocks propagation chart
 
-##### 6. add ASN chart
+##### 7. add ASN chart
 - show leading networks
 
 #### Open Tasks
-
-##### pcap.py
-- parse messages from tcp streams instead of packets to include messages from out-of-order tcp packets
-- see http://simson.net/ref/2013/tcpflow.pdf
 
 ##### api endpoints
 - nodes/snapshots
@@ -164,10 +164,6 @@
 
 ##### node degree
 - see http://arxiv.org/abs/1405.7418 (section 9.2)
-
-##### forensic
-- use tcpflow to archive all TCP streams
-  - http://simson.net/ref/2013/2013-12-05_tcpflow-and-BE-update.pdf
 
 ##### incentivization
 - option for nodes to register donation address (incentive for running nodes)
