@@ -143,9 +143,9 @@
 - replace 60-day charts with 90-day charts
 
 ##### node status
-- 90-day uptime report
 - add option to opt-in/out from UP/DOWN/SYNCED alert
 - add option to configure number of tries before sending an alert
+- 90-day uptime report
 
 ##### sybil attack detection
 - add new chart series to track reachable nodes from crawl.py
