@@ -126,18 +126,16 @@
 - extract messages from TCP streams instead of individual packets to include messages from out-of-order packets
 - to recover previously missing pongs from [btcd](https://getaddr.bitnodes.io/nodes/?q=btcwire)
 
-##### 6. 60-day chart
+##### 6. api endpoints for snapshots, nodes and node status (2014-09-16 - 2014-10-03) (18 days) (done)
+- https://getaddr.bitnodes.io/api/#bitnodes-api-v1.0
+
+##### 7. 60-day chart
 - add transactions and blocks propagation chart
 
-##### 7. add ASN chart
+##### 8. add ASN chart
 - show leading networks
 
 #### Open Tasks
-
-##### api endpoints
-- nodes/snapshots
-- node
-- invs
 
 ##### 90-day charts
 - replace 60-day charts with 90-day charts
