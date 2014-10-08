@@ -140,6 +140,9 @@
 ##### 90-day charts
 - replace 60-day charts with 90-day charts
 
+##### all-time charts
+- consolidate from 90-day charts
+
 ##### node status
 - add option to opt-in/out from UP/DOWN/SYNCED alert
 - add option to configure number of tries before sending an alert
