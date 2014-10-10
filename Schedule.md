@@ -137,6 +137,9 @@
 
 #### Open Tasks
 
+##### include clients using protocol version < 70001
+- 0.7.2, 0.6.3, 0.6.2 (available branches in https://github.com/bitcoin/bitcoin)
+
 ##### 90-day charts
 - replace 60-day charts with 90-day charts
 
