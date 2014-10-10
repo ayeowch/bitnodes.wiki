@@ -50,6 +50,8 @@
     [LIST]
     ping:ADDRESS-PORT:NONCE     value = TIMESTAMP (epoch for pong in milliseconds, key must already exist)
 
+    rtt:ADDRESS-PORT            value = RTT (round-trip time in milliseconds, 3 hours TTL)
+
     [SORTED SET]
     inv:TYPE:HASH               score values (3 hours TTL)
                                     score = TIMESTAMP (epoch in milliseconds)
