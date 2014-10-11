@@ -129,7 +129,7 @@
 ##### 6. api endpoints for snapshots, nodes and node status (2014-09-16 - 2014-10-03) (18 days) (done)
 - https://getaddr.bitnodes.io/api/#bitnodes-api-v1.0
 
-##### 7. 60-day chart
+##### 7. 60-day chart (2014-10-11 - 2014-10-11) (1 day) (done)
 - add transactions and blocks propagation chart
 
 ##### 8. add ASN chart
