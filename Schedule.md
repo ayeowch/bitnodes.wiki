@@ -156,7 +156,7 @@
 - see similar report at https://lists.torproject.org/pipermail/tor-consensus-health/2014-January/004134.html
 
 ##### seeder stats page
-- add public page to show usage of the DNS seeder at getaddr.bitnodes.io
+- add public page to show usage of seed.bitnodes.io
 
 ##### enable dnssec for seed.bitnodes.io zonefile
 - see http://whyscream.net/wiki/index.php/Dnssec_howto_with_NSD_and_ldns
