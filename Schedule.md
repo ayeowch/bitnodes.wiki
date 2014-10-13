@@ -132,7 +132,11 @@
 ##### 7. 60-day chart (2014-10-11 - 2014-10-11) (1 day) (done)
 - add transactions and blocks propagation chart
 
-##### 8. add ASN chart
+##### 8. enable dnssec for seed.bitnodes.io zonefile (2014-10-13 - 2014-10-13) (1 day) (done)
+- https://www.knot-dns.cz/static/documentation/html/configuration.html#automatic-dnssec-signing
+- http://dnssec-debugger.verisignlabs.com/seed.bitnodes.io
+
+##### 9. add ASN chart
 - show leading networks
 
 #### Open Tasks
@@ -157,10 +161,6 @@
 
 ##### seeder stats page
 - add public page to show usage of seed.bitnodes.io
-
-##### enable dnssec for seed.bitnodes.io zonefile
-- see http://whyscream.net/wiki/index.php/Dnssec_howto_with_NSD_and_ldns
-- verify seed.bitnodes.io externally at http://dnssec-debugger.verisignlabs.com/
 
 ##### chart for connection errors from crawl.connect()
 - numbers can be used to represent upper bound size of the network, i.e. including all offline nodes
