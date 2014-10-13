@@ -132,8 +132,9 @@
 ##### 7. 60-day chart (2014-10-11 - 2014-10-11) (1 day) (done)
 - add transactions and blocks propagation chart
 
-##### 8. enable dnssec for seed.bitnodes.io zonefile (2014-10-13 - 2014-10-13) (1 day) (done)
-- https://www.knot-dns.cz/static/documentation/html/configuration.html#automatic-dnssec-signing
+##### 8. signed zone file (2014-10-13 - 2014-10-13) (1 day) (done)
+- switched from NSD to Knot DNS (https://www.knot-dns.cz/)
+- enable automatic DNSSEC signing
 - http://dnssec-debugger.verisignlabs.com/seed.bitnodes.io
 
 ##### 9. add ASN chart
