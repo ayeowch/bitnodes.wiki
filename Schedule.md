@@ -134,8 +134,8 @@
 
 ##### 8. signed zone file (2014-10-13 - 2014-10-13) (1 day) (done)
 - switched from NSD to Knot DNS (https://www.knot-dns.cz/)
-- enable automatic DNSSEC signing
-- http://dnssec-debugger.verisignlabs.com/seed.bitnodes.io
+- enable automatic DNSSEC signing for bitnodes.io zone file
+- http://dnssec-debugger.verisignlabs.com/bitnodes.io
 
 ##### 9. add ASN chart
 - show leading networks
