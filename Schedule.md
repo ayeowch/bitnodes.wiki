@@ -136,6 +136,7 @@
 - switched from NSD to Knot DNS (https://www.knot-dns.cz/)
 - enable automatic DNSSEC signing for bitnodes.io zone file
 - http://dnssec-debugger.verisignlabs.com/bitnodes.io
+- http://dnsviz.net/d/bitnodes.io/dnssec/
 
 ##### 9. add ASN chart
 - show leading networks
