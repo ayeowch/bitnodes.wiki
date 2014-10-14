@@ -133,13 +133,13 @@
 - add transactions and blocks propagation chart
 
 ##### 8. signed zone file (2014-10-13 - 2014-10-13) (1 day) (done)
-- switched from NSD to Knot DNS (https://www.knot-dns.cz/)
+- switch from NSD to Knot DNS (https://www.knot-dns.cz/)
 - enable automatic DNSSEC signing for bitnodes.io zone file
 - http://dnssec-debugger.verisignlabs.com/bitnodes.io
 - http://dnsviz.net/d/bitnodes.io/dnssec/
 
-##### 9. add ASN chart
-- show leading networks
+#### 9. dashboard charts
+- switch to C3.js
 
 #### Open Tasks
 
@@ -151,6 +151,9 @@
 
 ##### all-time charts
 - consolidate from 90-day charts
+
+##### add ASN chart
+- show leading networks
 
 ##### node status
 - add option to opt-in/out from UP/DOWN/SYNCED alert
