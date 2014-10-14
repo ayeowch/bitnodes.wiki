@@ -138,7 +138,7 @@
 - http://dnssec-debugger.verisignlabs.com/bitnodes.io
 - http://dnsviz.net/d/bitnodes.io/dnssec/
 
-#### 9. dashboard charts
+##### 9. dashboard charts
 - switch to C3.js
 
 #### Open Tasks
