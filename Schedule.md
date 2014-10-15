@@ -143,8 +143,12 @@
 
 #### Open Tasks
 
-##### include clients using protocol version < 70001
-- 0.7.2, 0.6.3, 0.6.2 (available branches in https://github.com/bitcoin/bitcoin)
+##### seeder stats page
+- add public page to show usage of seed.bitnodes.io
+
+##### sybil attack detection
+- add new chart series to track reachable nodes from crawl.py
+- see similar report at https://lists.torproject.org/pipermail/tor-consensus-health/2014-January/004134.html
 
 ##### 90-day charts
 - replace 60-day charts with 90-day charts
@@ -155,23 +159,16 @@
 ##### add ASN chart
 - show leading networks
 
+##### include clients using protocol version < 70001
+- 0.7.2, 0.6.3, 0.6.2 (available branches in https://github.com/bitcoin/bitcoin)
+
 ##### node status
 - add option to opt-in/out from UP/DOWN/SYNCED alert
 - add option to configure number of tries before sending an alert
 - 90-day uptime report
 
-##### sybil attack detection
-- add new chart series to track reachable nodes from crawl.py
-- see similar report at https://lists.torproject.org/pipermail/tor-consensus-health/2014-January/004134.html
-
-##### seeder stats page
-- add public page to show usage of seed.bitnodes.io
-
 ##### chart for connection errors from crawl.connect()
 - numbers can be used to represent upper bound size of the network, i.e. including all offline nodes
-
-##### validate timing for captured inv messages
-- periodically check subset against blockchain.info, e.g. https://blockchain.info/inv/1c2a0c3741674ef2504ac4c22e89b66e27ea2d0ca2b05236cff69b2293e8d850
 
 ##### node degree
 - see http://arxiv.org/abs/1405.7418 (section 9.2)
