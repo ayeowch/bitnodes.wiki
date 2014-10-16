@@ -175,3 +175,6 @@
 
 ##### incentivization
 - option for nodes to register donation address (incentive for running nodes)
+
+##### network health index
+- see http://www.google.com/patents/US8645102
