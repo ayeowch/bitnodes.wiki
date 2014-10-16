@@ -4,7 +4,9 @@
                                     field = 'state'
                                     value = '', 'up'
 
-    height                      value = HEIGHT
+    nodes                       value = REACHABLE_NODES
+
+    height                      value = HEIGHT (most common height)
 
     height:ADDRESS-PORT         value = HEIGHT (1 day TTL)
 
