@@ -4,8 +4,6 @@
                                     field = 'state'
                                     value = '', 'up'
 
-    nodes                       value = REACHABLE_NODES
-
     height                      value = HEIGHT (most common height)
 
     height:ADDRESS-PORT         value = HEIGHT (1 day TTL)
@@ -14,6 +12,11 @@
 
     [SET]
     pending                     values = [(ADDRESS, PORT), ..]
+
+    [SORTED SET]
+    nodes                       score value
+                                    score = TIMESTAMP (epoch in seconds, max. 24 hours ago)
+                                    value = REACHABLE_NODES
 
 #### ping.py
     [LIST]
