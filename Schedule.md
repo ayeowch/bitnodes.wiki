@@ -159,6 +159,9 @@
 ##### add ASN chart
 - show leading networks
 
+##### tor nodes
+- spawn a separate crawler to crawl .onion nodes
+
 ##### include clients using protocol version < 70001
 - 0.7.2, 0.6.3, 0.6.2 (available branches in https://github.com/bitcoin/bitcoin)
 
