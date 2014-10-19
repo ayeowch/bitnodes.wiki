@@ -49,7 +49,7 @@
 
 #### Install Packages
 
-    apt-get -y install htop sudo unzip build-essential python-dev tcl
+    apt-get -y install htop sudo unzip build-essential python-dev tcl subversion
 
 #### Add User
     adduser [USERNAME]
@@ -193,23 +193,6 @@
         activerehashing no
         hz 30
 
-#### Install Python Packages
-
-    cd; wget --no-check-certificate https://pypi.python.org/packages/source/g/gevent/gevent-1.0.1.tar.gz
-    tar xzf gevent-1.0.1.tar.gz; cd gevent-1.0.1; python setup.py build; sudo python setup.py install
-
-    cd; wget --no-check-certificate https://pypi.python.org/packages/source/g/greenlet/greenlet-0.4.3.zip
-    unzip greenlet-0.4.3.zip; cd greenlet-0.4.3; python setup.py build; sudo python setup.py install
-
-    cd; wget --no-check-certificate https://pypi.python.org/packages/source/r/redis/redis-2.10.3.tar.gz
-    tar xzf redis-2.10.3.tar.gz; cd redis-2.10.3; python setup.py build; sudo python setup.py install
-
-    cd; wget --no-check-certificate https://pypi.python.org/packages/source/p/pygeoip/pygeoip-0.3.1.tar.gz
-    tar xzf pygeoip-0.3.1.tar.gz; cd pygeoip-0.3.1; python setup.py build; sudo python setup.py install
-
-    cd; wget https://dpkt.googlecode.com/files/dpkt-1.8.tar.gz
-    tar xzf dpkt-1.8.tar.gz; cd dpkt-1.8; python setup.py build; sudo python setup.py install
-
 #### Reboot Server
 
     sudo reboot
@@ -221,9 +204,16 @@
 #### Launch Crawler
 
     cd; wget --no-check-certificate https://github.com/ayeowch/bitnodes/archive/master.zip
-    unzip master.zip; cd bitnodes-master
+    unzip master.zip
+
+    virtualenv ~/.virtualenvs/bitnodes
+    source ~/.virtualenvs/bitnodes/bin/activate
+    cd bitnodes-master
+    pip install -r requirements.txt
+
     bash geoip/update.sh
     bash start.sh
+
     cd data/pcap
     sudo ls
         [PASSWORD]
