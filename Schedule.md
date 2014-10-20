@@ -141,6 +141,9 @@
 ##### 9. dashboard charts (2014-10-14 - 2014-10-15) (2 days) (done)
 - switch to C3.js
 
+##### 10. tor node (2014-10-18 - 2014-10-20) (3 days) (done)
+- check node with .onion address (https://getaddr.bitnodes.io/#join-the-network)
+
 #### Open Tasks
 
 ##### seeder stats page
@@ -158,10 +161,6 @@
 
 ##### add ASN chart
 - show leading networks
-
-##### tor nodes
-- spawn a separate crawler to crawl .onion nodes
-- see http://sourceforge.net/p/bitcoin/mailman/message/29459572/
 
 ##### include clients using protocol version < 70001
 - 0.7.2, 0.6.3, 0.6.2 (available branches in https://github.com/bitcoin/bitcoin)
