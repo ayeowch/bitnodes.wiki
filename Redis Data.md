@@ -10,17 +10,15 @@
 
     elapsed                     value = ELAPSED (seconds)
 
+    [LIST]
+    nodes                       values = [(TIMESTAMP, REACHABLE_NODES), ..]
+
     [SET]
     pending                     values = [(ADDRESS, PORT), ..]
 
-    [SORTED SET]
-    nodes                       score value
-                                    score = TIMESTAMP (epoch in seconds)
-                                    value = REACHABLE_NODES
-
 #### ping.py
     [LIST]
-    ping:ADDRESS-PORT:NONCE     value = TIMESTAMP (epoch for ping in milliseconds, 3 hours TTL)
+    ping:ADDRESS-PORT:NONCE     values = [TIMESTAMP, ..] (epoch for ping in milliseconds, 3 hours TTL)
 
     [SET]
     reachable                   values = [(ADDRESS, PORT, HEIGHT), ..]
@@ -53,7 +51,7 @@
     rinv:TYPE:HASH              value = TIMESTAMP (epoch in milliseconds)
 
     [LIST]
-    ping:ADDRESS-PORT:NONCE     value = TIMESTAMP (epoch for pong in milliseconds, key must already exist)
+    ping:ADDRESS-PORT:NONCE     values = [.., TIMESTAMP, ..] (epoch for pong in milliseconds, key must already exist)
 
     rtt:ADDRESS-PORT            value = RTT (round-trip time in milliseconds, 3 hours TTL)
 
