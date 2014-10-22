@@ -15,7 +15,7 @@
 
     [SORTED SET]
     nodes                       score value
-                                    score = TIMESTAMP (epoch in seconds, max. 24 hours ago)
+                                    score = TIMESTAMP (epoch in seconds)
                                     value = REACHABLE_NODES
 
 #### ping.py
