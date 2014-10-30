@@ -185,3 +185,4 @@
 
 ##### network health index
 - see http://www.google.com/patents/US8645102
+- https://atlas.ripe.net/results/maps/
