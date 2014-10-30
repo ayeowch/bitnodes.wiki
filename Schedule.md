@@ -146,6 +146,10 @@
 
 #### Open Tasks
 
+##### node with non-standard port
+- cache reachable nodes with non-standard port for faster rediscoverability
+- see https://github.com/bitcoin/bitcoin/issues/5150
+
 ##### seeder stats page
 - add public page to show usage of seed.bitnodes.io
 
