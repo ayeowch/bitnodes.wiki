@@ -144,6 +144,10 @@
 ##### 10. tor node (2014-10-18 - 2014-10-20) (3 days) (done)
 - check node with .onion address (https://getaddr.bitnodes.io/#join-the-network)
 
+##### 11. network availability (2014-11-06 - 2014-11-06) (1 day) (done)
+- add new chart series to track available nodes, i.e. reachable nodes from crawl.py
+- https://getaddr.bitnodes.io/dashboard/#network-availability
+
 #### Open Tasks
 
 ##### node with non-standard port
@@ -154,7 +158,6 @@
 - add public page to show usage of seed.bitnodes.io
 
 ##### sybil attack detection
-- add new chart series to track reachable nodes from crawl.py
 - see similar report at https://lists.torproject.org/pipermail/tor-consensus-health/2014-January/004134.html
 
 ##### 90-day charts
