@@ -148,6 +148,9 @@
 - add new chart series to track available nodes, i.e. reachable nodes from crawl.py
 - https://getaddr.bitnodes.io/dashboard/#network-availability
 
+##### 12. dashboard charts (2014-11-27 - 2014-11-28) (2 days) (done)
+- switch to highcharts; C3.js does not work on touch devices
+
 #### Open Tasks
 
 ##### node with non-standard port
