@@ -153,8 +153,9 @@
 
 #### [Q1] December 1, 2014 - February 28, 2015
 
-# 1. 90-day charts (2014-12-04 - 2014-12-04) (1 day) (done)
+##### 1. 90-day charts (2014-12-04 - 2014-12-04) (1 day) (done)
 - replace 60-day charts with 90-day charts
+- https://getaddr.bitnodes.io/dashboard/?days=90
 
 #### Open Tasks
 
