@@ -5,7 +5,7 @@
 - [[Q4] Sep 1, 2014 - Nov 30, 2014](#q4-september-1-2014---november-30-2014)
 
 #### 2014/15
-- [Q1] Dec 1, 2014 - Feb 28, 2015
+- [[Q1] Dec 1, 2014 - Feb 28, 2015](#q1-december-1-2014---february-28-2015)
 - [Q2] Mar 1, 2015 - May 31, 2015
 - [Q3] Jun 1, 2015 - Aug 31, 2015
 - [Q4] Sep 1, 2015 - Nov 30, 2015
@@ -151,6 +151,11 @@
 ##### 12. dashboard charts (2014-11-27 - 2014-11-28) (2 days) (done)
 - switch to highcharts; C3.js does not work on touch devices
 
+#### [Q1] December 1, 2014 - February 28, 2015
+
+# 1. 90-day charts (2014-12-04 - 2014-12-04) (1 day) (done)
+- replace 60-day charts with 90-day charts
+
 #### Open Tasks
 
 ##### node with non-standard port
@@ -162,9 +167,6 @@
 
 ##### sybil attack detection
 - see similar report at https://lists.torproject.org/pipermail/tor-consensus-health/2014-January/004134.html
-
-##### 90-day charts
-- replace 60-day charts with 90-day charts
 
 ##### all-time charts
 - consolidate from 90-day charts
