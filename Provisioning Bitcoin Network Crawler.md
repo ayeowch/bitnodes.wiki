@@ -217,4 +217,4 @@
     cd data/pcap
     sudo ls
         [PASSWORD]
-    sudo tcpdump -i eth0 -w %s.pcap -v -n -G 60 -B 65536 -Z [USERNAME] 'tcp and not src host [IP_ADDRESS] and not src host [IPV6_ADDRESS]' > out 2>&1 &
+    sudo tcpdump -i eth0 -w %s.pcap -v -n -G 5 -B 65536 -Z [USERNAME] 'tcp and not src host [IP_ADDRESS] and not src host [IPV6_ADDRESS]' > out 2>&1 &
