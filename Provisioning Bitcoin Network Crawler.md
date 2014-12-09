@@ -122,8 +122,8 @@
 
 #### Install Redis
 
-    cd; wget http://download.redis.io/releases/redis-2.8.13.tar.gz
-    tar xzf redis-2.8.13.tar.gz; cd redis-2.8.13; make; make test
+    cd; wget http://download.redis.io/releases/redis-2.8.18.tar.gz
+    tar xzf redis-2.8.18.tar.gz; cd redis-2.8.18; make; make test
     sudo make install
     cd utils; sudo bash install_server.sh
     sudo vi /etc/init.d/redis_0
@@ -186,10 +186,10 @@
         #save 300 10
         #save 60 10000
         requirepass [PASSWORD]
-        maxclients 50000
-        maxmemory 21474836480
-        maxmemory-policy volatile-ttl
+        maxclients 30000
+        maxmemory 17179869184
         appendfsync no
+        notify-keyspace-events Kz
         activerehashing no
         hz 30
 
