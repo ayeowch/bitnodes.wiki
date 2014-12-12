@@ -157,6 +157,10 @@
 - replace 60-day charts with 90-day charts
 - https://getaddr.bitnodes.io/dashboard/?days=90
 
+##### 2. new transactions (2014-12-05 - 2014-12-12) (8 days) (done)
+- list new transactions announced by reachable nodes in real time
+- https://getaddr.bitnodes.io/dashboard/transactions/#new-transactions
+
 #### Open Tasks
 
 ##### node with non-standard port
