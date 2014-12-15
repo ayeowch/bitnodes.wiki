@@ -163,6 +163,9 @@
 
 #### Open Tasks
 
+##### new transactions
+- add map on https://getaddr.bitnodes.io/dashboard/transactions/
+
 ##### node with non-standard port
 - cache reachable nodes with non-standard port for faster rediscoverability
 - see https://github.com/bitcoin/bitcoin/issues/5150
