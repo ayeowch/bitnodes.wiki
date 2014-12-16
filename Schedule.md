@@ -164,6 +164,7 @@
 #### Open Tasks
 
 ##### new transactions
+- plot tps on 24-hour chart
 - add map on https://getaddr.bitnodes.io/dashboard/transactions/
 
 ##### node with non-standard port
