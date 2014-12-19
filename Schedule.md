@@ -159,10 +159,12 @@
 
 ##### 2. new transactions (2014-12-05 - 2014-12-16) (12 days) (done)
 - list new transactions announced by reachable nodes in real time
-- https://getaddr.bitnodes.io/dashboard/transactions/#new-transactions
-- 2014-12-16: this feature has been removed due to privacy concerns from the core developers
+- https://getaddr.bitnodes.io/dashboard/transactions/
 
 #### Open Tasks
+
+##### weekly email report
+- accept subscribers
 
 ##### node with non-standard port
 - cache reachable nodes with non-standard port for faster rediscoverability
