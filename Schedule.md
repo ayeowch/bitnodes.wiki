@@ -171,7 +171,7 @@
 - see https://github.com/bitcoin/bitcoin/issues/5150
 
 ##### dns seeder
-- do not publish nodes that are listed in DNSBL, i.e. Spamhaus, SpamCop
+- do not publish nodes that are listed in http://www.spamhaus.org/drop/
 - add public page to show usage of seed.bitnodes.io
 
 ##### sybil attack detection
