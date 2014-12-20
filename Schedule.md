@@ -170,7 +170,8 @@
 - cache reachable nodes with non-standard port for faster rediscoverability
 - see https://github.com/bitcoin/bitcoin/issues/5150
 
-##### seeder stats page
+##### dns seeder
+- do not publish nodes that are listed in DNSBL, i.e. Spamhaus, SpamCop
 - add public page to show usage of seed.bitnodes.io
 
 ##### sybil attack detection
