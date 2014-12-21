@@ -161,6 +161,9 @@
 - list new transactions announced by reachable nodes in real time
 - https://getaddr.bitnodes.io/dashboard/transactions/
 
+##### 3. dns seeder (2014-12-21 - 2014-12-21) (1 day) (done)
+- do not publish nodes that are listed in http://www.spamhaus.org/drop/
+
 #### Open Tasks
 
 ##### weekly email report
@@ -171,7 +174,6 @@
 - see https://github.com/bitcoin/bitcoin/issues/5150
 
 ##### dns seeder
-- do not publish nodes that are listed in http://www.spamhaus.org/drop/
 - add public page to show usage of seed.bitnodes.io
 
 ##### sybil attack detection
