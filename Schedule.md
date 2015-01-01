@@ -166,8 +166,12 @@
 
 #### Open Tasks
 
-##### weekly email report
-- accept subscribers
+##### subscription
+- weekly email report
+- network alert, e.g. reachable nodes drops below a set threshold
+
+##### bitnodes guide
+- compile a how-to for getaddr.bitnodes.io
 
 ##### node with non-standard port
 - cache reachable nodes with non-standard port for faster rediscoverability
