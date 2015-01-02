@@ -25,7 +25,7 @@
 
     open                        values = [(ADDRESS, PORT), ..]
 
-    opendata                    values = [(ADDRESS, PORT, VERSION, USER_AGENT, TIMESTAMP), ..]
+    opendata                    values = [(ADDRESS, PORT, VERSION, USER_AGENT, TIMESTAMP, SERVICES), ..]
 
     [CHANNEL]
     snapshot                    value = TIMESTAMP (epoch in seconds)
