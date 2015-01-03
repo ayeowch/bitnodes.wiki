@@ -1,6 +1,6 @@
 #### crawl.py
     [KEY]
-    node:ADDRESS-PORT           field value
+    node:ADDRESS-PORT-SERVICES  field value
                                     field = 'state'
                                     value = '', 'up'
 
@@ -14,14 +14,14 @@
     nodes                       values = [(TIMESTAMP, REACHABLE_NODES), ..]
 
     [SET]
-    pending                     values = [(ADDRESS, PORT), ..]
+    pending                     values = [(ADDRESS, PORT, SERVICES), ..]
 
 #### ping.py
     [LIST]
     ping:ADDRESS-PORT:NONCE     values = [TIMESTAMP, ..] (epoch for ping in milliseconds, 3 hours TTL)
 
     [SET]
-    reachable                   values = [(ADDRESS, PORT, HEIGHT), ..]
+    reachable                   values = [(ADDRESS, PORT, SERVICES, HEIGHT), ..]
 
     open                        values = [(ADDRESS, PORT), ..]
 
