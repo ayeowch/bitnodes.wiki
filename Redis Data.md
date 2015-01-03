@@ -32,7 +32,7 @@
 
 #### resolve.py
     [KEY]
-    resolve:ADDRESS             field value (1 day +/- 2 hours TTL)
+    resolve:ADDRESS             field value (1 day TTL)
                                     field = 'hostname'
                                     value = HOSTNAME
 
