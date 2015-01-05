@@ -1,5 +1,7 @@
 #### crawl.py
     [KEY]
+    crawl:master:state          value = 'starting', 'running'
+
     node:ADDRESS-PORT-SERVICES  field value
                                     field = 'state'
                                     value = '', 'up'
