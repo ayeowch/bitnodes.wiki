@@ -52,6 +52,8 @@
     [KEY]
     rinv:TYPE:HASH              value = TIMESTAMP (epoch in milliseconds)
 
+    lastblockhash               value = HASH
+
     [LIST]
     ping:ADDRESS-PORT:NONCE     values = [.., TIMESTAMP, ..] (epoch for pong in milliseconds, key must already exist)
 
