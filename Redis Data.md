@@ -19,6 +19,9 @@
     pending                     values = [(ADDRESS, PORT, SERVICES), ..]
 
 #### ping.py
+    [KEY]
+    bestblockhash               value = HASH
+
     [LIST]
     ping:ADDRESS-PORT:NONCE     values = [TIMESTAMP, ..] (epoch for ping in milliseconds, 3 hours TTL)
 
