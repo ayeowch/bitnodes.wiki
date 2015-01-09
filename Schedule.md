@@ -164,11 +164,26 @@
 ##### 3. dns seeder (2014-12-21 - 2014-12-21) (1 day) (done)
 - do not publish nodes that are listed in http://www.spamhaus.org/drop/
 
+##### 4. publish services information in network snapshot page (2014-12-31 - 2014-12-31) (1 day) (done)
+- https://getaddr.bitnodes.io/nodes/
+
+##### 5. consensus block and addr propagation (2014-01-03 - 2014-01-08) (6 days) (done)
+- periodically broadcast inv for consensus block and addr to reachable nodes
+
+##### 6. node status (2015-01-09 - 2015-01-09) (1 day) (done)
+- send up/down alert after 3 (instead of 1) consecutive snapshots
+
 #### Open Tasks
 
 ##### subscription
 - weekly email report
 - network alert, e.g. reachable nodes drops below a set threshold
+
+##### node status
+- 90-day uptime report/percentage
+
+##### incentivization
+- option for nodes to register donation address (incentive for running nodes)
 
 ##### bitnodes guide
 - compile a how-to for getaddr.bitnodes.io
@@ -176,9 +191,6 @@
 ##### node with non-standard port
 - cache reachable nodes with non-standard port for faster rediscoverability
 - see https://github.com/bitcoin/bitcoin/issues/5150
-
-##### dns seeder
-- add public page to show usage of seed.bitnodes.io
 
 ##### sybil attack detection
 - see similar report at https://lists.torproject.org/pipermail/tor-consensus-health/2014-January/004134.html
@@ -192,19 +204,11 @@
 ##### include clients using protocol version < 70001
 - 0.7.2, 0.6.3, 0.6.2 (available branches in https://github.com/bitcoin/bitcoin)
 
-##### node status
-- add option to opt-in/out from UP/DOWN/SYNCED alert
-- add option to configure number of tries before sending an alert
-- 90-day uptime report
-
 ##### chart for connection errors from crawl.connect()
 - numbers can be used to represent upper bound size of the network, i.e. including all offline nodes
 
 ##### node degree
 - see http://arxiv.org/abs/1405.7418 (section 9.2)
-
-##### incentivization
-- option for nodes to register donation address (incentive for running nodes)
 
 ##### network health index
 - see http://www.google.com/patents/US8645102
