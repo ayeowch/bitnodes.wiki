@@ -164,7 +164,7 @@
 ##### 3. dns seeder (2014-12-21 - 2014-12-21) (1 day) (done)
 - do not publish nodes that are listed in http://www.spamhaus.org/drop/
 
-##### 4. publish services information in network snapshot page (2014-12-31 - 2014-12-31) (1 day) (done)
+##### 4. publish services in snapshot page (2014-12-31 - 2014-12-31) (1 day) (done)
 - https://getaddr.bitnodes.io/nodes/
 
 ##### 5. consensus block and addr propagation (2014-01-03 - 2014-01-08) (6 days) (done)
