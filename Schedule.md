@@ -173,6 +173,10 @@
 ##### 6. node status (2015-01-09 - 2015-01-09) (1 day) (done)
 - send up/down alert after 3 (instead of 1) consecutive snapshots
 
+##### 7. leaderboard (2015-01-12 - 2015-01-16) (5 days) (done)
+- rank reachable nodes by Peer Index (PIX)
+- https://getaddr.bitnodes.io/nodes/leaderboard/
+
 #### Open Tasks
 
 ##### subscription
