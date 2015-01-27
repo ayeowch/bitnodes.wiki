@@ -177,6 +177,10 @@
 - rank reachable nodes by Peer Index (PIX)
 - https://getaddr.bitnodes.io/nodes/leaderboard/
 
+##### 8. node status (2015-01-27 - 2015-01-27) (1 day) (done)
+- activate tracking of stalled node, i.e. node that does not appear to be downloading newer blocks from its peers
+- related issues: https://github.com/bitcoin/bitcoin/issues/5660, https://github.com/bitcoin/bitcoin/issues/5588, https://github.com/bitcoin/bitcoin/issues/4125
+
 #### Open Tasks
 
 ##### opt-out
