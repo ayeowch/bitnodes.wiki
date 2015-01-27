@@ -213,6 +213,7 @@
 
 ##### node degree
 - see http://arxiv.org/abs/1405.7418 (section 9.2)
+- compile graph data, e.g. http://snap.stanford.edu/data/p2p-Gnutella08.html
 
 ##### network health index
 - see http://www.google.com/patents/US8645102
