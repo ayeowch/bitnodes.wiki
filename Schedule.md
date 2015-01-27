@@ -181,6 +181,7 @@
 
 ##### opt-out
 - add opt-out mechanic to allow node to be excluded from being crawled
+- https://github.com/ayeowch/bitnodes/blob/master/crawl.conf.default#L55
 
 ##### subscription
 - weekly email report
