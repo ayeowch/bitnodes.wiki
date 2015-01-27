@@ -180,8 +180,9 @@
 #### Open Tasks
 
 ##### opt-out
-- add opt-out mechanic to allow node to be excluded from being crawled
-- https://github.com/ayeowch/bitnodes/blob/master/crawl.conf.default#L55
+- add opt-out api call to allow node to send POST request to exclude its ip address from being crawled
+- show number of excluded nodes
+- extends hardcoded list in https://github.com/ayeowch/bitnodes/blob/master/crawl.conf.default#L55
 
 ##### subscription
 - weekly email report
