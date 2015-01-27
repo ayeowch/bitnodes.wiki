@@ -179,6 +179,9 @@
 
 #### Open Tasks
 
+##### opt-out
+- add opt-out mechanic to allow node to be excluded from being crawled
+
 ##### subscription
 - weekly email report
 - network alert, e.g. reachable nodes drops below a set threshold
