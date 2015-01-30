@@ -183,6 +183,10 @@
 
 #### Open Tasks
 
+##### world map
+- fit world map within the visible div
+- alternatively add an action button to transform div to take up the viewport
+
 ##### opt-out
 - add opt-out api call to allow node to send POST request to exclude its ip address from being crawled
 - show number of excluded nodes
