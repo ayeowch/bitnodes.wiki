@@ -181,6 +181,11 @@
 - activate tracking of stalled node, i.e. node that does not appear to be downloading newer blocks from its peers
 - related issues: https://github.com/bitcoin/bitcoin/issues/5660, https://github.com/bitcoin/bitcoin/issues/5588, https://github.com/bitcoin/bitcoin/issues/4125
 
+##### 9. api endpoints (2015-02-02, 2015-02-06) (2 days) (done)
+- https://getaddr.bitnodes.io/api/#node-latency
+- https://getaddr.bitnodes.io/api/#node-bitcoin-address
+- https://getaddr.bitnodes.io/api/#leaderboard
+
 #### Open Tasks
 
 ##### world map
