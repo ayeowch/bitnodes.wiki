@@ -186,6 +186,9 @@
 - https://getaddr.bitnodes.io/api/#node-bitcoin-address
 - https://getaddr.bitnodes.io/api/#leaderboard
 
+##### 10. bitnodes incentive program (2015-02-07 - 2015-02-12) (6 days) (done)
+- https://getaddr.bitnodes.io/nodes/incentive/
+
 #### Open Tasks
 
 ##### world map
