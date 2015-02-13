@@ -191,6 +191,12 @@
 
 #### Open Tasks
 
+##### bitnodes incentive program
+- show list of eligible and verified nodes
+- use a provable random node selection instead of Python random()
+- add interface in node status page to submit Bitcoin address
+- accept public donations, see Lighthouse
+
 ##### world map
 - fit world map within the visible div
 - alternatively add an action button to transform div to take up the viewport
