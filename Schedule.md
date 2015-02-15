@@ -191,6 +191,9 @@
 
 #### Open Tasks
 
+##### nodes list
+- search nodes with non-standard services by bits
+
 ##### bitnodes incentive program
 - show list of eligible and verified nodes
 - use a provable random node selection instead of Python random()
