@@ -191,9 +191,6 @@
 
 #### Open Tasks
 
-##### nodes list
-- search nodes with non-standard services by bits
-
 ##### bitnodes incentive program
 - show list of eligible and verified nodes
 - use a provable random node selection instead of Python random()
@@ -215,9 +212,6 @@
 
 ##### node status
 - 90-day uptime report/percentage
-
-##### incentivization
-- option for nodes to register donation address (incentive for running nodes)
 
 ##### bitnodes guide
 - compile a how-to for getaddr.bitnodes.io
