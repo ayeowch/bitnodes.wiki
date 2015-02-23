@@ -196,6 +196,7 @@
 - use a provable random node selection instead of Python random()
 - add interface in node status page to submit Bitcoin address
 - accept public donations, see Lighthouse
+- accept additional URLs, see https://tools.ietf.org/html/rfc5785
 
 ##### world map
 - fit world map within the visible div
