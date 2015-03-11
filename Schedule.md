@@ -6,7 +6,7 @@
 
 #### 2014/15
 - [[Q1] Dec 1, 2014 - Feb 28, 2015](#q1-december-1-2014---february-28-2015)
-- [Q2] Mar 1, 2015 - May 31, 2015
+- [[Q2] Mar 1, 2015 - May 31, 2015](#q2-march-1-2015---may-31-2015)
 - [Q3] Jun 1, 2015 - Aug 31, 2015
 - [Q4] Sep 1, 2015 - Nov 30, 2015
 
@@ -188,6 +188,11 @@
 
 ##### 10. bitnodes incentive program (2015-02-07 - 2015-02-12) (6 days) (done)
 - https://getaddr.bitnodes.io/nodes/incentive/
+
+#### [Q2] March 1, 2015 - May 31, 2015
+
+##### 1. crawl set (2015-03-11 - 2015-03-11) (1 day) (done)
+- include reachable nodes checked from https://getaddr.bitnodes.io/#join-the-network in crawl set
 
 #### Open Tasks
 
