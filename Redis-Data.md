@@ -18,6 +18,12 @@
     [SET]
     pending                     values = [(ADDRESS, PORT, SERVICES), ..]
 
+    [SORTED SET]
+    check                       score values
+                                    score = TIMESTAMP (epoch in seconds)
+                                    values = [(ADDRESS, PORT, SERVICES), ..]
+                                This key is currently set by https://getaddr.bitnodes.io/#join-the-network
+
 #### ping.py
     [KEY]
     bestblockhash               value = HASH
