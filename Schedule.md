@@ -193,6 +193,7 @@
 
 ##### 1. crawl set (2015-03-11 - 2015-03-11) (1 day) (done)
 - include reachable nodes checked from https://getaddr.bitnodes.io/#join-the-network in crawl set
+- useful for nodes such as https://github.com/ayeowch/bitnodes/issues/13 and https://github.com/bitcoin/bitcoin/issues/5150
 
 #### Open Tasks
 
@@ -221,10 +222,6 @@
 
 ##### bitnodes guide
 - compile a how-to for getaddr.bitnodes.io
-
-##### node with non-standard port
-- cache reachable nodes with non-standard port for faster rediscoverability
-- see https://github.com/bitcoin/bitcoin/issues/5150
 
 ##### sybil attack detection
 - see similar report at https://lists.torproject.org/pipermail/tor-consensus-health/2014-January/004134.html
