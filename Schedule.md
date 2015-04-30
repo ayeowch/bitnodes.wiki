@@ -195,6 +195,10 @@
 - include reachable nodes checked from https://getaddr.bitnodes.io/#join-the-network in crawl set
 - useful for nodes such as https://github.com/ayeowch/bitnodes/issues/13 and https://github.com/bitcoin/bitcoin/issues/5150
 
+##### 2. bitnodes hardware (2015-03-23 - 2015-04-30) (39 days) (done)
+- administration interface and public status page
+- https://github.com/ayeowch/hardware
+
 #### Open Tasks
 
 ##### bitnodes incentive program
