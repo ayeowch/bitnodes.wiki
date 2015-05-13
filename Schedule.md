@@ -201,6 +201,9 @@
 
 #### Open Tasks
 
+##### 1-year chart
+- https://github.com/ayeowch/bitnodes/issues/14
+
 ##### bitnodes incentive program
 - show list of eligible and verified nodes
 - use a provable random node selection instead of Python random()
