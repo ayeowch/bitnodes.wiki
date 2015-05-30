@@ -199,6 +199,11 @@
 - administration interface and public status page
 - https://github.com/ayeowch/hardware
 
+##### 3. bitnodes hardware (2015-05-04 - 2015-05-27) (24 days) (done)
+- project moved to https://github.com/ayeowch/bitnodes-hardware
+- release prep and configuration
+- https://getaddr.bitnodes.io/hardware/
+
 #### Open Tasks
 
 ##### 1-year chart
