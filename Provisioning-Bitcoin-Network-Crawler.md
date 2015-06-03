@@ -49,7 +49,7 @@
 
 #### Install Packages
 
-    apt-get -y install htop sudo unzip build-essential python-dev tcl subversion
+    apt-get -y install htop sudo unzip build-essential python-dev tcl subversion python-virtualenv
 
 #### Add User
     adduser [USERNAME]
