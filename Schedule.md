@@ -7,7 +7,7 @@
 #### 2014/15
 - [[Q1] Dec 1, 2014 - Feb 28, 2015](#q1-december-1-2014---february-28-2015)
 - [[Q2] Mar 1, 2015 - May 31, 2015](#q2-march-1-2015---may-31-2015)
-- [Q3] Jun 1, 2015 - Aug 31, 2015
+- [[Q3] Jun 1, 2015 - Aug 31, 2015](#q3-june-1-2015---august-31-2015)
 - [Q4] Sep 1, 2015 - Nov 30, 2015
 
 #### Scheduled Tasks
@@ -199,15 +199,21 @@
 - administration interface and public status page
 - https://github.com/ayeowch/hardware
 
-##### 3. bitnodes hardware (2015-05-04 - 2015-05-27) (24 days) (done)
-- project moved to https://github.com/ayeowch/bitnodes-hardware
+##### 3. bitnodes forum (2015-05-04 - 2015-05-08) (5 days) (done)
+- for discussions related to the bitnodes project
+- https://forum.bitnodes.io
+
+##### 4. bitnodes hardware (2015-05-09 - 2015-05-27) (19 days) (done)
+- project repository moved to https://github.com/ayeowch/bitnodes-hardware
 - release prep and configuration
 - https://getaddr.bitnodes.io/hardware/
 
-#### Open Tasks
+#### [Q3] June 1, 2015 - August 31, 2015
 
-##### 1-year chart
+##### 1. 1-year charts (2015-06-07 - 2015-06-08) (2 days) (done)
 - https://github.com/ayeowch/bitnodes/issues/14
+
+#### Open Tasks
 
 ##### bitnodes incentive program
 - show list of eligible and verified nodes
