@@ -49,7 +49,7 @@
 
 #### Install Packages
 
-    apt-get -y install htop sudo unzip build-essential python-dev tcl subversion python-virtualenv
+    apt-get -y install htop sudo unzip build-essential python-dev python-virtualenv tcl subversion
 
 #### Add User
     adduser [USERNAME]
@@ -122,8 +122,8 @@
 
 #### Install Redis
 
-    cd; wget http://download.redis.io/releases/redis-2.8.19.tar.gz
-    tar xzf redis-2.8.19.tar.gz; cd redis-2.8.19; make; make test
+    cd; wget http://download.redis.io/releases/redis-3.0.3.tar.gz
+    tar xzf redis-3.0.3.tar.gz; cd redis-3.0.3; make; make test
     sudo make install
     cd utils; sudo bash install_server.sh
     sudo vi /etc/init.d/redis_0
@@ -132,10 +132,12 @@
 
     ##### BEGIN INIT INFO
     # Provides:          redis_0
-    # Required-Start:    $network $remote_fs $named
-    # Required-Stop:     $network $remote_fs $named
+    # Required-Start:    $network $local_fs $remote_fs
+    # Required-Stop:     $network $local_fs $remote_fs
     # Default-Start:     2 3 4 5
     # Default-Stop:      0 1 6
+    # Should-Start:      $syslog $named
+    # Should-Stop:       $syslog $named
     # Short-Description: Starts redis_0
     # Description:       Starts redis_0 using start-stop-daemon
     ##### END INIT INFO
@@ -186,11 +188,9 @@
         #save 300 10
         #save 60 10000
         requirepass [PASSWORD]
-        maxclients 30000
-        maxmemory 17179869184
-        appendfsync no
+        maxclients 50000
+        maxmemory 25769803776
         notify-keyspace-events Kz
-        activerehashing no
         hz 30
 
 #### Reboot Server
@@ -199,22 +199,17 @@
 
 #### Normal User Login
 
-    ssh -p [443] -i [PRIVATEKEY] [megamyfunlife@gmail.com]@[42.117.216.167]
+    ssh -p [PORT] -i [PRIVATEKEY] [USERNAME]@[IP_ADDRESS]
 
 #### Launch Crawler
 
     cd; wget --no-check-certificate https://github.com/ayeowch/bitnodes/archive/master.zip
     unzip master.zip
-
     virtualenv ~/.virtualenvs/bitnodes
     source ~/.virtualenvs/bitnodes/bin/activate
     cd bitnodes-master
     pip install -r requirements.txt
-
     bash geoip/update.sh
     bash start.sh
-
     cd data/pcap
-    sudo ls
-        [admin]
-    sudo tcpdump -i eth0 -w %s.pcap -v -n -G 5 -B 65536 -Z [USERNAME] 'tcp and not src host [IP_ADDRESS] and not src host [IPV6_ADDRESS]' > out 2>&1 &
+    sudo rm *.pcap; sudo tcpdump -i eth0 -w %s.pcap -v -n -G 5 -B 65536 -Z [USERNAME] 'tcp and not src host [IP_ADDRESS] and not src host [IPV6_ADDRESS]' > out 2>&1 &
