@@ -8,7 +8,7 @@
 - [[Q1] Dec 1, 2014 - Feb 28, 2015](#q1-december-1-2014---february-28-2015)
 - [[Q2] Mar 1, 2015 - May 31, 2015](#q2-march-1-2015---may-31-2015)
 - [[Q3] Jun 1, 2015 - Aug 31, 2015](#q3-june-1-2015---august-31-2015)
-- [Q4] Sep 1, 2015 - Nov 30, 2015
+- [[Q4] Sep 1, 2015 - Nov 30, 2015](#q4-september-1-2015---november-30-2015)
 
 #### Scheduled Tasks
 
@@ -212,6 +212,17 @@
 
 ##### 1. 1-year charts (2015-06-07 - 2015-06-08) (2 days) (done)
 - https://github.com/ayeowch/bitnodes/issues/14
+
+##### 2. crawl .onion nodes (2015-08-21 - 2015-08-25) (6 days) (done)
+- crawl .onion nodes starting from seeds in https://github.com/bitcoin/bitcoin/blob/master/contrib/seeds/nodes_main.txt
+
+##### 3. crawl .onion nodes (2015-08-26 - 2015-08-26) (1 day) (done)
+- isolated reachable nodes checked from https://getaddr.bitnodes.io/#join-the-network are no longer included in crawl set to prevent trivial spoofed nodes (credit: Andy Chase)
+
+##### 4. bitnodes hardware (2015-08-21 - 2015-08-31) (11 days) (done)
+- upgraded to use odroid-c1+
+
+#### [Q4] September 1, 2015 - November 30, 2015
 
 #### Open Tasks
 
