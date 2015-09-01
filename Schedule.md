@@ -213,13 +213,16 @@
 ##### 1. 1-year charts (2015-06-07 - 2015-06-08) (2 days) (done)
 - https://github.com/ayeowch/bitnodes/issues/14
 
-##### 2. crawl .onion nodes (2015-08-21 - 2015-08-25) (6 days) (done)
+##### 2. storage upgrade (2 days) (done)
+- added 2TB SATA 6Gb/s HDD Enterprise for data retention
+
+##### 3. crawl .onion nodes (2015-08-21 - 2015-08-25) (6 days) (done)
 - crawl .onion nodes starting from seeds in https://github.com/bitcoin/bitcoin/blob/master/contrib/seeds/nodes_main.txt
 
-##### 3. crawl .onion nodes (2015-08-26 - 2015-08-26) (1 day) (done)
+##### 4. crawl .onion nodes (2015-08-26 - 2015-08-26) (1 day) (done)
 - isolated reachable nodes checked from https://getaddr.bitnodes.io/#join-the-network are no longer included in crawl set to prevent trivial spoofed nodes (credit: Andy Chase)
 
-##### 4. bitnodes hardware (2015-08-21 - 2015-08-31) (11 days) (done)
+##### 5. bitnodes hardware (2015-08-21 - 2015-08-31) (11 days) (done)
 - upgraded to use odroid-c1+
 
 #### [Q4] September 1, 2015 - November 30, 2015
