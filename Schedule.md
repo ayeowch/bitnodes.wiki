@@ -227,6 +227,9 @@
 
 #### [Q4] September 1, 2015 - November 30, 2015
 
+##### 1. bitnodes is now part of 21.co (2015-10-03 - 2015-10-04) (2 days) (done)
+- permanent redirect getaddr.bitnodes.io to bitnodes.21.co
+
 #### Open Tasks
 
 ##### bitnodes incentive program
