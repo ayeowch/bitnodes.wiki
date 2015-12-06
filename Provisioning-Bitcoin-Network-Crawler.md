@@ -102,6 +102,7 @@
     fs.file-max=1000000
     vm.swappiness=10
     vm.min_free_kbytes=1048576
+    vm.overcommit_memory=1
 
 #### Update /etc/security/limits.conf
 
@@ -110,6 +111,8 @@
 
 #### Update /etc/rc.local
 
+    echo never > /sys/kernel/mm/transparent_hugepage/enabled
+    echo never > /sys/kernel/mm/transparent_hugepage/defrag
     /sbin/ifconfig eth0 txqueuelen 5000
 
 #### Reboot Server
@@ -189,8 +192,9 @@
         #save 60 10000
         requirepass [PASSWORD]
         maxclients 50000
-        maxmemory 25769803776
-        notify-keyspace-events Kz
+        maxmemory 32212254720
+        maxmemory-policy volatile-ttl
+        notify-keyspace-events K$z
         hz 30
 
 #### Reboot Server
