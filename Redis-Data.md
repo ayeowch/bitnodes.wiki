@@ -22,7 +22,7 @@
     check                       score values
                                     score = TIMESTAMP (epoch in seconds)
                                     values = [(ADDRESS, PORT, SERVICES), ..]
-                                This key is currently set by https://getaddr.bitnodes.io/#join-the-network
+                                This key is currently set by https://bitnodes.21.co/#join-the-network
 
 #### ping.py
     [KEY]
