@@ -195,7 +195,8 @@
         maxmemory 32212254720
         maxmemory-policy volatile-ttl
         notify-keyspace-events K$z
-        client-output-buffer-limit pubsub 256mb 64mb 60
+        client-output-buffer-limit slave 512mb 256mb 300
+        client-output-buffer-limit pubsub 512mb 256mb 300
         hz 20
 
 #### Reboot Server
