@@ -192,9 +192,10 @@
         #save 60 10000
         requirepass [PASSWORD]
         maxclients 50000
-        maxmemory 32212254720
+        maxmemory 42949672960
         maxmemory-policy volatile-ttl
         notify-keyspace-events K$z
+        activerehashing no
         client-output-buffer-limit slave 512mb 256mb 300
         client-output-buffer-limit pubsub 512mb 256mb 300
         hz 20
