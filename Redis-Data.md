@@ -46,6 +46,7 @@
     resolve:ADDRESS               field value (1 day TTL)
                                       field = 'hostname'
                                       value = HOSTNAME
+                                      This key can be updated by https://bitnodes.21.co/#join-the-network to allow e.g. A record to take precedence over PTR record
 
                                       field = 'geoip'
                                       value = (CITY, COUNTRY, LATITUDE, LONGITUDE, TIMEZONE, ASN, ORG)
