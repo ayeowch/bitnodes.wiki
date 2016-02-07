@@ -27,6 +27,7 @@
 #### ping.py
     [KEY]
     bestblockhash                 value = HASH
+    onion:PORT                    value = (ADDRESS, PORT) (mapping of local port to .onion node)
 
     [LIST]
     ping:ADDRESS-PORT:NONCE       values = [TIMESTAMP, ..] (epoch for ping in milliseconds, 3 hours TTL)
