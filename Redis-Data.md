@@ -12,6 +12,8 @@
 
     elapsed                       value = ELAPSED (seconds)
 
+    crawl:cidr:CIDR               value = NODES
+
     [LIST]
     nodes                         values = [(TIMESTAMP, REACHABLE_NODES), ..]
 
@@ -27,7 +29,10 @@
 #### ping.py
     [KEY]
     bestblockhash                 value = HASH
+
     onion:PORT                    value = (ADDRESS, PORT) (mapping of local port to .onion node)
+
+    ping:cidr:CIDR                value = NODES
 
     [LIST]
     ping:ADDRESS-PORT:NONCE       values = [TIMESTAMP, ..] (epoch for ping in milliseconds, 3 hours TTL)
