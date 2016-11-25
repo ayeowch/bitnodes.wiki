@@ -1,6 +1,6 @@
 #### Launch Server
 
-    Hetzner PX90-SSD Dedicated Server 64GB Debian 7 64-bit (Nuremberg, DE)
+    Hetzner PX91-SSD Dedicated Server 128GB Debian 8 64-bit (Nuremberg, DE)
 
 #### Initial Login
 
@@ -125,8 +125,8 @@
 
 #### Install Redis
 
-    cd; wget http://download.redis.io/releases/redis-3.0.6.tar.gz
-    tar xzf redis-3.0.6.tar.gz; cd redis-3.0.6; make; make test
+    cd; wget http://download.redis.io/releases/redis-3.2.5.tar.gz
+    tar xzf redis-3.2.5.tar.gz; cd redis-3.2.5; make; make test
     sudo make install
     cd utils; sudo bash install_server.sh
     sudo vi /etc/init.d/redis_0
@@ -192,7 +192,7 @@
         #save 60 10000
         requirepass [PASSWORD]
         maxclients 50000
-        maxmemory 42949672960
+        maxmemory 68719476736
         maxmemory-policy volatile-ttl
         notify-keyspace-events K$z
         activerehashing no
