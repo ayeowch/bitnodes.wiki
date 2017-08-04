@@ -98,7 +98,7 @@
     net.ipv4.tcp_tw_reuse=1
     net.ipv4.tcp_fin_timeout=5
     net.ipv4.tcp_slow_start_after_idle=0
-    net.core.somaxconn=20480
+    net.core.somaxconn=60000
     fs.file-max=1000000
     vm.swappiness=10
     vm.min_free_kbytes=1048576
