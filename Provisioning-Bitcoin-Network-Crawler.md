@@ -218,6 +218,6 @@
     pip install -r requirements.txt
     bash geoip/update.sh
     bash start.sh
-    cd data/pcap
+    cd data/pcap/f9beb4d9
     sudo rm *.pcap; sudo tcpdump -i eth0 -w %s.eth0.pcap -v -n -G 2 -B 65536 -Z [USERNAME] 'tcp and not src host [IP_ADDRESS] and not src host [IPV6_ADDRESS]' > eth0 2>&1 &
     sudo tcpdump -i lo -w %s.lo.pcap -v -n -G 2 -B 65536 -Z [USERNAME] 'tcp and port 9050' > lo 2>&1 &
