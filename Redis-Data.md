@@ -2,9 +2,7 @@
     [KEY]
     crawl:master:state            value = 'starting', 'running'
 
-    node:ADDRESS-PORT-SERVICES    field value
-                                      field = 'state'
-                                      value = '', 'up'
+    node:ADDRESS-PORT-SERVICES    value = ''
 
     height                        value = HEIGHT (most common height)
 
@@ -19,6 +17,8 @@
 
     [SET]
     pending                       values = [(ADDRESS, PORT, SERVICES), ..]
+
+    up                            values = [node:ADDRESS-PORT-SERVICES, ..]
 
     [SORTED SET]
     check                         score values
