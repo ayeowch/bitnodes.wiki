@@ -1,6 +1,6 @@
 #### Launch Server
 
-    Hetzner PX91-SSD Dedicated Server 128GB Debian 8 64-bit (Nuremberg, DE)
+    Hetzner PX61-NVMe Dedicated Server 64GB Debian 9 64-bit (Falkenstein, DE)
 
 #### Initial Login
 
@@ -49,7 +49,7 @@
 
 #### Install Packages
 
-    apt-get -y install htop sudo unzip build-essential python-dev python-virtualenv tcl subversion
+    apt-get -y install apt-transport-https build-essential dirmngr htop python-dev python-virtualenv sudo tcl tcpdump unzip
 
 #### Add User
     adduser [USERNAME]
@@ -109,11 +109,38 @@
     * soft nofile 1000000
     * hard nofile 1000000
 
-#### Update /etc/rc.local
+#### Disable THP
 
-    echo never > /sys/kernel/mm/transparent_hugepage/enabled
-    echo never > /sys/kernel/mm/transparent_hugepage/defrag
-    /sbin/ifconfig eth0 txqueuelen 5000
+    vi /etc/systemd/system/disable-transparent-huge-pages.service
+        [Unit]
+        Description=disable-transparent-huge-pages
+
+        [Service]
+        Type=oneshot
+        ExecStart=/bin/sh -c "echo "never" | tee /sys/kernel/mm/transparent_hugepage/enabled"
+        ExecStart=/bin/sh -c "echo "never" | tee /sys/kernel/mm/transparent_hugepage/defrag"
+
+        [Install]
+        WantedBy=multi-user.target
+
+    systemctl enable disable-transparent-huge-pages.service
+    systemctl start disable-transparent-huge-pages.service
+
+#### Set txqueuelen
+
+    vi /etc/systemd/system/set-txqueuelen.service
+        [Unit]
+        Description=set-txqueuelen
+
+        [Service]
+        Type=oneshot
+        ExecStart=/sbin/ifconfig [INTERFACE] txqueuelen 5000
+
+        [Install]
+        WantedBy=multi-user.target
+
+    systemctl enable set-txqueuelen.service
+    systemctl start set-txqueuelen.service
 
 #### Reboot Server
 
@@ -123,34 +150,54 @@
 
     ssh -p [PORT] -i [PRIVATEKEY] [USERNAME]@[IP_ADDRESS]
 
+#### Install tor
+
+    sudo vi /etc/apt/sources.list.d/tor.list
+        deb https://deb.torproject.org/torproject.org stretch main
+        deb-src https://deb.torproject.org/torproject.org stretch main
+
+    sudo gpg --recv A3C4F0F979CAA22CDBA8F512EE8CBC9E886DDD89
+    sudo gpg --export A3C4F0F979CAA22CDBA8F512EE8CBC9E886DDD89 | sudo apt-key add -
+    sudo apt-get update
+    sudo apt-get install tor deb.torproject.org-keyring
+
+    sudo vi /etc/tor/torrc
+        Log notice file /var/log/tor/notices.log
+
+    sudo service tor reload
+
 #### Install Redis
 
-    cd; wget http://download.redis.io/releases/redis-3.2.8.tar.gz
-    tar xzf redis-3.2.8.tar.gz; cd redis-3.2.8; make; make test
+    cd; wget http://download.redis.io/releases/redis-5.0.3.tar.gz
+    tar xzf redis-5.0.3.tar.gz; cd redis-5.0.3; make; make test
     sudo make install
     cd utils; sudo bash install_server.sh
+
     sudo vi /etc/init.d/redis_0
-    *******************************************************************************
+    ***************************************************************************
     #!/bin/sh
-
-    ##### BEGIN INIT INFO
-    # Provides:          redis_0
-    # Required-Start:    $network $local_fs $remote_fs
-    # Required-Stop:     $network $local_fs $remote_fs
-    # Default-Start:     2 3 4 5
-    # Default-Stop:      0 1 6
-    # Should-Start:      $syslog $named
-    # Should-Stop:       $syslog $named
-    # Short-Description: Starts redis_0
-    # Description:       Starts redis_0 using start-stop-daemon
-    ##### END INIT INFO
-
     EXEC=/usr/local/bin/redis-server
     CLIEXEC=/usr/local/bin/redis-cli
     PIDFILE=/var/run/redis_0.pid
     CONF="/etc/redis/0.conf"
     REDISSOCKET="/tmp/redis.sock"
     REDISPASSWORD="[PASSWORD]"
+
+    ###############
+    # SysV Init Information
+    # chkconfig: - 58 74
+    # description: redis_0 is the redis daemon.
+    ### BEGIN INIT INFO
+    # Provides: redis_0
+    # Required-Start: $network $local_fs $remote_fs
+    # Required-Stop: $network $local_fs $remote_fs
+    # Default-Start: 2 3 4 5
+    # Default-Stop: 0 1 6
+    # Should-Start: $syslog $named
+    # Should-Stop: $syslog $named
+    # Short-Description: start and stop redis_0
+    # Description: Redis daemon
+    ### END INIT INFO
 
     case "$1" in
         start)
@@ -178,12 +225,27 @@
                 echo "Redis stopped"
             fi
             ;;
+        status)
+            PID=$(cat $PIDFILE)
+            if [ ! -x /proc/${PID} ]
+            then
+                echo 'Redis is not running'
+            else
+                echo "Redis is running ($PID)"
+            fi
+            ;;
+        restart)
+            $0 stop
+            $0 start
+            ;;
         *)
-            echo "Please use start or stop as first argument"
+            echo "Please use start, stop, restart or status as first argument"
             ;;
     esac
-    *******************************************************************************
+    ***************************************************************************
+
     sudo update-rc.d redis_0 defaults
+
     sudo vi /etc/redis/0.conf
         unixsocket /tmp/redis.sock
         unixsocketperm 777
@@ -192,13 +254,13 @@
         #save 60 10000
         requirepass [PASSWORD]
         maxclients 50000
-        maxmemory 68719476736
-        maxmemory-policy volatile-ttl
+        maxmemory 34326183936
+        maxmemory-policy volatile-lru
         notify-keyspace-events K$z
         activerehashing no
-        client-output-buffer-limit slave 512mb 256mb 300
+        client-output-buffer-limit normal 512mb 256mb 300
+        client-output-buffer-limit replica 512mb 256mb 300
         client-output-buffer-limit pubsub 512mb 256mb 300
-        hz 20
 
 #### Reboot Server
 
@@ -219,5 +281,5 @@
     bash geoip/update.sh
     bash start.sh
     cd data/pcap/f9beb4d9
-    sudo rm *.pcap; sudo tcpdump -i eth0 -w %s.eth0.pcap -v -n -G 2 -B 65536 -Z [USERNAME] 'tcp and not src host [IP_ADDRESS] and not src host [IPV6_ADDRESS]' > eth0 2>&1 &
+    sudo rm *.pcap; sudo tcpdump -i [INTERFACE] -w %s.[INTERFACE.pcap -v -n -G 2 -B 65536 -Z [USERNAME] 'tcp and not src host [IP_ADDRESS] and not src host [IPV6_ADDRESS]' > [INTERFACE] 2>&1 &
     sudo tcpdump -i lo -w %s.lo.pcap -v -n -G 2 -B 65536 -Z [USERNAME] 'tcp and port 9050' > lo 2>&1 &
