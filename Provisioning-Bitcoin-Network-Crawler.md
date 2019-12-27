@@ -278,6 +278,7 @@
     source ~/.virtualenvs/bitnodes/bin/activate
     cd bitnodes-master
     pip install -r requirements.txt
+    export MAXMIND_LICENSE_KEY=[MAXMIND_LICENSE_KEY]
     bash geoip/update.sh
     bash start.sh
     cd data/pcap/f9beb4d9
