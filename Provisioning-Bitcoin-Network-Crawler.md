@@ -150,22 +150,6 @@
 
     ssh -p [PORT] -i [PRIVATEKEY] [USERNAME]@[IP_ADDRESS]
 
-#### Install tor
-
-    sudo vi /etc/apt/sources.list.d/tor.list
-        deb https://deb.torproject.org/torproject.org stretch main
-        deb-src https://deb.torproject.org/torproject.org stretch main
-
-    sudo gpg --recv A3C4F0F979CAA22CDBA8F512EE8CBC9E886DDD89
-    sudo gpg --export A3C4F0F979CAA22CDBA8F512EE8CBC9E886DDD89 | sudo apt-key add -
-    sudo apt-get update
-    sudo apt-get install tor deb.torproject.org-keyring
-
-    sudo vi /etc/tor/torrc
-        Log notice file /var/log/tor/notices.log
-
-    sudo service tor reload
-
 #### Install Redis
 
     cd; wget http://download.redis.io/releases/redis-5.0.3.tar.gz
