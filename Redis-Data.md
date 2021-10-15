@@ -24,7 +24,7 @@
     check                         score values
                                       score = TIMESTAMP (epoch in seconds)
                                       values = [(ADDRESS, PORT, SERVICES), ..]
-                                  This key is currently set by https://bitnodes.earn.com/#join-the-network
+                                  This key is currently set by https://bitnodes.io/#join-the-network
 
 #### ping.py
     [KEY]
@@ -52,7 +52,7 @@
     resolve:ADDRESS               field value (1 day TTL)
                                       field = 'hostname'
                                       value = HOSTNAME
-                                      This key can be updated by https://bitnodes.earn.com/#join-the-network to allow e.g. A record to take precedence over PTR record
+                                      This key can be updated by https://bitnodes.io/#join-the-network to allow e.g. A record to take precedence over PTR record
 
                                       field = 'geoip'
                                       value = (CITY, COUNTRY, LATITUDE, LONGITUDE, TIMEZONE, ASN, ORG)
