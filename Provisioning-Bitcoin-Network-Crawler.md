@@ -262,8 +262,15 @@
     source ~/.virtualenvs/bitnodes/bin/activate
     cd bitnodes-master
     pip install -r requirements.txt
-    export MAXMIND_LICENSE_KEY=[MAXMIND_LICENSE_KEY]
+    vi geoip/.maxmind_license_key
+        [MAXMIND_LICENSE_KEY]
     bash geoip/update.sh
+    cp conf/crawl.conf.default conf/crawl.conf
+    cp conf/export.conf.default conf/export.conf
+    cp conf/pcap.conf.default conf/pcap.conf
+    cp conf/ping.conf.default conf/ping.conf
+    cp conf/resolve.conf.default conf/resolve.conf
+    cp conf/seeder.conf.default conf/seeder.conf
     bash start.sh
     cd data/pcap/f9beb4d9
     sudo rm *.pcap; sudo tcpdump -i [INTERFACE] -w %s.[INTERFACE.pcap -v -n -G 2 -B 65536 -Z [USERNAME] 'tcp and not src host [IP_ADDRESS] and not src host [IPV6_ADDRESS]' > [INTERFACE] 2>&1 &
