@@ -152,10 +152,10 @@
 
 #### Install Redis
 
-    cd; wget http://download.redis.io/releases/redis-5.0.3.tar.gz
-    tar xzf redis-5.0.3.tar.gz; cd redis-5.0.3; make; make test
+    cd; wget http://download.redis.io/releases/redis-6.2.6.tar.gz
+    tar xzf redis-6.2.6.tar.gz; cd redis-6.2.6; make; make test
     sudo make install
-    cd utils; sudo bash install_server.sh
+    cd utils; sudo bash install_server.sh (works for 5.x only; if upgrading to 6.x, continue below)
 
     sudo vi /etc/init.d/redis_0
     ***************************************************************************
@@ -233,9 +233,7 @@
     sudo vi /etc/redis/0.conf
         unixsocket /tmp/redis.sock
         unixsocketperm 777
-        #save 900 1
-        #save 300 10
-        #save 60 10000
+        save ""
         requirepass [PASSWORD]
         maxclients 50000
         maxmemory 34326183936
