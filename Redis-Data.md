@@ -12,6 +12,8 @@
 
     crawl:cidr:CIDR               value = NODES
 
+    version:ADDRESS-PORT          values = (VERSION, USER_AGENT, SERVICES) (1 day TTL)
+
     [LIST]
     nodes                         values = [(TIMESTAMP, REACHABLE_NODES), ..]
 
