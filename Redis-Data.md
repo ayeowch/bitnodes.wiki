@@ -64,7 +64,7 @@
     [CHANNEL]
     export                        value = TIMESTAMP (epoch in seconds)
 
-#### pcap.py
+#### cache_inv.py
     [KEY]
     rinv:TYPE:HASH                value = TIMESTAMP (epoch in milliseconds)
 
@@ -79,3 +79,10 @@
     inv:TYPE:HASH                 score values (3 hours TTL)
                                       score = TIMESTAMP (epoch in milliseconds)
                                       values = [(ADDRESS, PORT), ..]
+
+#### cache_addr.py
+    [SORTED SET]
+    addr:NETWORK_ID               score values
+                                      score = TIMESTAMP (epoch in seconds)
+                                      values = [(ADDRESS, PORT), ..]
+                                  Scores are kept at less than 24 hours old
