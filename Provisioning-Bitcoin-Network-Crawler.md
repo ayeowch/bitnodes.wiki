@@ -228,9 +228,13 @@
     esac
     ***************************************************************************
 
+    sudo chmod 755 /etc/init.d/redis_0
+    
     sudo update-rc.d redis_0 defaults
 
     sudo vi /etc/redis/0.conf
+        pidfile /var/run/redis_0.pid
+        daemonize yes
         unixsocket /tmp/redis.sock
         unixsocketperm 777
         save ""
