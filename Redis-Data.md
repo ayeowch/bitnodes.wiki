@@ -84,5 +84,5 @@
     [SORTED SET]
     addr:NETWORK_ID               score values
                                       score = TIMESTAMP (epoch in seconds)
-                                      values = [(ADDRESS, PORT), ..]
-                                  Scores are kept at less than 24 hours old
+                                      values = [ADDRESS-PORT-SERVICES, ..]
+                                  Scores are kept at less than 31 days old
