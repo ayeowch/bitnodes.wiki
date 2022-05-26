@@ -44,6 +44,11 @@
 
     opendata                      values = [(ADDRESS, PORT, VERSION, USER_AGENT, TIMESTAMP, SERVICES), ..]
 
+    [SORTED SET]
+    binv:HASH                     score values (3 hours TTL)
+                                      score = TIMESTAMP (epoch in milliseconds)
+                                      values = [ADDRESS-PORT, ..]
+
     [CHANNEL]
     snapshot                      value = TIMESTAMP (epoch in seconds)
 
