@@ -4,8 +4,6 @@
 
     node:ADDRESS-PORT-SERVICES    value = ''
 
-    height                        value = HEIGHT (most common height)
-
     height:ADDRESS-PORT-SERVICES  value = HEIGHT (1 day TTL)
 
     elapsed                       value = ELAPSED (seconds)
@@ -66,6 +64,9 @@
     resolve                       value = TIMESTAMP (epoch in seconds)
 
 #### export.py
+    [KEY]
+    height                        value = HEIGHT (most common height)
+
     [CHANNEL]
     export                        value = TIMESTAMP (epoch in seconds)
 
