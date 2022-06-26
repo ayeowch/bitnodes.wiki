@@ -92,3 +92,8 @@
                                       score = TIMESTAMP (epoch in seconds)
                                       values = [ADDRESS-PORT-SERVICES, ..]
                                   Scores are kept at less than 31 days old
+
+    addr:NETWORK_ID:ADDRESS-PORT  score values
+                                      score = TIMESTAMP (epoch in seconds)
+                                      values = [ADDRESS-PORT-SERVICES, ..]
+                                  Scores are kept at less than 31 days old
