@@ -49,7 +49,42 @@
 
 #### Install Packages
 
-    apt-get -y install apt-transport-https build-essential dirmngr htop python-dev python-virtualenv sudo tcl tcpdump unzip
+    apt-get -y install \
+    apache2-utils \
+    apt-transport-https \
+    build-essential \
+    curl \
+    dirmngr \
+    dnsutils \
+    git \
+    htop \
+    libbz2-dev \
+    libevent-dev \
+    libffi-dev \
+    liblzma-dev \
+    libncursesw5-dev \
+    libreadline-dev \
+    libsqlite3-dev \
+    libssl-dev \
+    libxml2-dev \
+    libxmlsec1-dev \
+    libzstd-dev \
+    llvm \
+    lsof \
+    make \
+    mtr-tiny \
+    openjdk-8-jdk-headless \
+    pkg-config \
+    python-dev \
+    python-virtualenv \
+    sudo \
+    tcl \
+    tcpdump \
+    tk-dev \
+    unzip \
+    wget \
+    xz-utils \
+    zlib1g-dev
 
 #### Add User
     adduser [USERNAME]
@@ -149,6 +184,18 @@
 #### Normal User Login
 
     ssh -p [PORT] -i [PRIVATEKEY] [USERNAME]@[IP_ADDRESS]
+
+#### Install pyenv
+
+    git clone https://github.com/pyenv/pyenv.git ~/.pyenv
+    cd ~/.pyenv && src/configure && make -C src
+
+    vi ~/.bashrc (append to file)
+        export PYENV_ROOT=$HOME/.pyenv
+        export PATH=$PYENV_ROOT/bin:$PATH
+        if command -v pyenv 1>/dev/null 2>&1; then
+            eval "$(pyenv init -)"
+        fi
 
 #### Install Redis
 
@@ -258,11 +305,10 @@
 
 #### Launch Crawler
 
-    cd; wget --no-check-certificate https://github.com/ayeowch/bitnodes/archive/master.zip
-    unzip master.zip
-    virtualenv ~/.virtualenvs/bitnodes
-    source ~/.virtualenvs/bitnodes/bin/activate
-    cd bitnodes-master
+    pyenv install 3.9.14
+    cd && git clone https://github.com/ayeowch/bitnodes.git && cd bitnodes
+    ~/.pyenv/versions/3.9.14/bin/python -m venv venv
+    source venv/bin/activate
     pip install -r requirements.txt
     vi geoip/.maxmind_license_key
         [MAXMIND_LICENSE_KEY]
