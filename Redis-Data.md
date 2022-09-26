@@ -12,7 +12,7 @@
 
     version:ADDRESS-PORT          values = (VERSION, USER_AGENT, SERVICES) (1 day TTL)
 
-    peer:ADDRESS-PORT             value = "set([('ADDRESS', PORT, SERVICES), ..])" (1 to 3 hours TTL)
+    peer:ADDRESS-PORT             value = "set([('ADDRESS', PORT, SERVICES, TIMESTAMP), ..])" (2 to 6 hours TTL)
 
     [LIST]
     nodes                         values = [(TIMESTAMP, REACHABLE_NODES), ..]
