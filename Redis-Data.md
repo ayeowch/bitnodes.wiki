@@ -2,6 +2,12 @@
     [KEY]
     crawl:master:state            value = 'starting', 'running'
 
+    include-asns                  value = "{'ASN', ..}"
+
+    exclude-ipv4-networks         value = "{(INT_NETADDR, INT_NETMASK), ..}"
+
+    exclude-ipv6-networks         value = "{(INT_NETADDR, INT_NETMASK), ..}"
+
     node:ADDRESS-PORT-SERVICES    value = ''
 
     height:ADDRESS-PORT-SERVICES  value = HEIGHT (1 day TTL)
