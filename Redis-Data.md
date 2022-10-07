@@ -93,15 +93,3 @@
     inv:TYPE:HASH                 score values (3 hours TTL)
                                       score = TIMESTAMP (epoch in milliseconds)
                                       values = [(ADDRESS, PORT), ..]
-
-#### cache_addr.py
-    [SORTED SET]
-    addr:NETWORK_ID               score values
-                                      score = TIMESTAMP (epoch in seconds)
-                                      values = [ADDRESS-PORT-SERVICES, ..]
-                                  Scores are kept at less than 31 days old
-
-    addr:NETWORK_ID:ADDRESS-PORT  score values
-                                      score = TIMESTAMP (epoch in seconds)
-                                      values = [ADDRESS-PORT-SERVICES, ..]
-                                  Scores are kept at less than 31 days old
