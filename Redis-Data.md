@@ -92,4 +92,4 @@
     [SORTED SET]
     inv:TYPE:HASH                 score values (3 hours TTL)
                                       score = TIMESTAMP (epoch in milliseconds)
-                                      values = [(ADDRESS, PORT), ..]
+                                      values = [NODE_KEY, ..]
