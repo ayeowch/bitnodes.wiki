@@ -38,6 +38,8 @@
     [KEY]
     onion:PORT                    value = (ADDRESS, PORT) (mapping of local port to .onion node)
 
+    cidr-limits                   value = "{(INT_NETADDR, INT_NETMASK): LIMIT, ..}"
+
     ping:cidr:CIDR                value = NODES
 
     [LIST]
