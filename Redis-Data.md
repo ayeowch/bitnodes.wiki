@@ -48,11 +48,15 @@
     [SET]
     reachable                     values = [(ADDRESS, PORT, SERVICES, HEIGHT), ..]
 
-    open                          values = [(ADDRESS, PORT), ..]
-
-    opendata                      values = [(ADDRESS, PORT, VERSION, USER_AGENT, TIMESTAMP, SERVICES), ..]
-
     [SORTED SET]
+    open                          score values
+                                      score = TIMESTAMP (epoch in seconds)
+                                      values = [(ADDRESS, PORT), ..]
+
+    opendata                      score values
+                                      score = TIMESTAMP (epoch in seconds)
+                                      values = [(ADDRESS, PORT, VERSION, USER_AGENT, TIMESTAMP, SERVICES), ..]
+
     binv:HASH                     score values (3 hours TTL)
                                       score = TIMESTAMP (epoch in milliseconds)
                                       values = [ADDRESS-PORT, ..]
