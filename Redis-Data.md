@@ -12,8 +12,6 @@
 
     height:ADDRESS-PORT-SERVICES  value = HEIGHT (1 day TTL)
 
-    elapsed                       value = ELAPSED (seconds)
-
     crawl:cidr:CIDR               value = NODES
 
     version:ADDRESS-PORT          values = (VERSION, USER_AGENT, SERVICES) (1 day TTL)
@@ -21,6 +19,8 @@
     peer:ADDRESS-PORT             value = "set([('ADDRESS', PORT, SERVICES, TIMESTAMP), ..])" (2 to 6 hours TTL)
 
     [LIST]
+    elapsed                       values = [(TIMESTAMP, ELAPSED), ..]
+
     nodes                         values = [(TIMESTAMP, REACHABLE_NODES), ..]
 
     [SET]
