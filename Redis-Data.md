@@ -62,7 +62,7 @@
                                       values = [ADDRESS-PORT, ..]
 
     [CHANNEL]
-    snapshot                      value = TIMESTAMP (epoch in seconds)
+    snapshot:MAGIC_NUMBER         value = TIMESTAMP (epoch in seconds)
 
 #### resolve.py
     [KEY]
@@ -75,14 +75,14 @@
                                       value = (CITY, COUNTRY, LATITUDE, LONGITUDE, TIMEZONE, ASN, ORG)
 
     [CHANNEL]
-    resolve                       value = TIMESTAMP (epoch in seconds)
+    resolve:MAGIC_NUMBER          value = TIMESTAMP (epoch in seconds)
 
 #### export.py
     [KEY]
     height                        value = HEIGHT (most common height)
 
     [CHANNEL]
-    export                        value = TIMESTAMP (epoch in seconds)
+    export:MAGIC_NUMBER           value = TIMESTAMP (epoch in seconds)
 
 #### cache_inv.py
     [KEY]
