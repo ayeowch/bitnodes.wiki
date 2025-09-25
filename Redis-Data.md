@@ -42,6 +42,8 @@
 
     ping:cidr:CIDR                value = NODES
 
+    open:ADDRESS-PORT             value = TIMESTAMP (epoch in seconds)
+
     [LIST]
     ping:ADDRESS-PORT:NONCE       values = [TIMESTAMP, ..] (epoch for ping in milliseconds, 3 hours TTL)
 
@@ -49,10 +51,6 @@
     reachable                     values = [(ADDRESS, PORT, SERVICES, HEIGHT), ..]
 
     [SORTED SET]
-    open                          score values
-                                      score = TIMESTAMP (epoch in seconds)
-                                      values = [(ADDRESS, PORT), ..]
-
     opendata                      score values
                                       score = TIMESTAMP (epoch in seconds)
                                       values = [(ADDRESS, PORT, VERSION, USER_AGENT, TIMESTAMP, SERVICES), ..]
