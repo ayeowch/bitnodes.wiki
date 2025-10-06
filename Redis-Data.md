@@ -94,6 +94,10 @@
     rtt:ADDRESS-PORT              values = [RTT, ..] (round-trip time in milliseconds, 3 hours TTL, max. 36 values)
 
     [SORTED SET]
-    inv:TYPE:HASH                 score values (3 hours TTL)
+    inv:1:BUCKET:HASH             score values
+                                      score = TIMESTAMP (epoch in milliseconds)
+                                      values = [NODE_KEY, ..]
+
+    inv:2:HASH                    score values (3 hours TTL)
                                       score = TIMESTAMP (epoch in milliseconds)
                                       values = [NODE_KEY, ..]
