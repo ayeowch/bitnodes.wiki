@@ -8,8 +8,6 @@
 
     exclude-ipv6-networks         value = "{(INT_NETADDR, INT_NETMASK), ..}"
 
-    error:ADDRESS-PORT-SERVICES   value = ERROR (10 minutes to 1 day TTL)
-
     node:ADDRESS-PORT-SERVICES    value = ''
 
     height:ADDRESS-PORT-SERVICES  value = HEIGHT (1 day TTL)
