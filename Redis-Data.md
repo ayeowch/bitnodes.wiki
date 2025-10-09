@@ -8,6 +8,8 @@
 
     exclude-ipv6-networks         value = "{(INT_NETADDR, INT_NETMASK), ..}"
 
+    error:ADDRESS-PORT-SERVICES   value = ERROR (10 minutes to 1 day TTL)
+
     node:ADDRESS-PORT-SERVICES    value = ''
 
     height:ADDRESS-PORT-SERVICES  value = HEIGHT (1 day TTL)
@@ -16,7 +18,7 @@
 
     version:ADDRESS-PORT          values = (VERSION, USER_AGENT, SERVICES) (1 day TTL)
 
-    peer:ADDRESS-PORT             value = "set([('ADDRESS', PORT, SERVICES, TIMESTAMP), ..])" (2 to 6 hours TTL)
+    peer:ADDRESS-PORT             value = "set([('ADDRESS', PORT, SERVICES, TIMESTAMP), ..])" (1 to 6 hours TTL)
 
     [LIST]
     elapsed                       values = [(TIMESTAMP, ELAPSED), ..]
