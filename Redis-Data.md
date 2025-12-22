@@ -36,7 +36,7 @@
 
 #### ping.py
     [KEY]
-    onion:LOCAL_PORT:REMOTE_PORT  value = (ADDRESS, PORT) (mapping of local port to .onion node)
+    onion:LOCAL_PORT:REMOTE_PORT  value = (ADDRESS, PORT) (mapping of local port to .onion node, 20 minutes TTL)
 
     cidr-limits                   value = "{(INT_NETADDR, INT_NETMASK): LIMIT, ..}"
 
